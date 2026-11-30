@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>김비서 AI 현황판</title>
+<meta name="description" content="김비서 AI 현황판 — 부수입·체험단 일정·할 일·관심 증시를 한 화면에.">
+<meta name="theme-color" content="#F97316" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16120F" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="김비서">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<script>
+  /* 다크 모드 깜빡임 방지 — 화면을 그리기 전에 테마를 정한다 */
+  (function(){
+    var t = null;
+    try { t = localStorage.getItem('kb-theme'); } catch(e){}
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<style>
+  :root{
+    --bg:#FFF9F3;
+    --bg-grad:#FFF3E6;
+    --card:#FFFFFF;
+    --text:#2B2118;
+    --muted:#8A7A6D;
+    --accent:#F97316;
+    --accent-2:#FB923C;
+    --accent-soft:#FFF0E0;
+    --line:#F2E6DA;
+    --up:#E5484D;
+    --down:#2F6FEB;
+    --shadow:0 1px 2px rgba(90,60,30,.06), 0 8px 24px rgba(90,60,30,.06);
+    --radius:20px;
+  }
+  html[data-theme="dark"]{
+    --bg:#151109;
+    --bg-grad:#1B1509;
+    --card:#221B16;
+    --text:#F6EDE4;
+    --muted:#AE9C8C;
+    --accent:#FB923C;
+    --accent-2:#FDBA74;
+    --accent-soft:#3A2513;
+    --line:#332720;
+    --up:#FF6B70;
+    --down:#6FA8FF;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:linear-gradient(180deg,var(--bg-grad) 0%,var(--bg) 46%,var(--bg) 100%);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    font-size:15px;line-height:1.5;
+    padding-bottom:calc(28px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+  }
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    padding:calc(14px + env(safe-area-inset-top)) 18px 14px;
+    background:linear-gradient(135deg,#F97316 0%,#FB923C 52%,#FBBF24 100%);
+    color:#fff;
+    border-radius:0 0 26px 26px;
+    box-shadow:0 8px 24px rgba(249,115,22,.24);
+  }
+  html[data-theme="dark"] header{
+    background:linear-gradient(135deg,#C2410C 0%,#EA7C1C 55%,#B45309 100%);
+    box-shadow:0 8px 24px rgba(0,0,0,.45);
+  }
+  .hrow{display:flex;align-items:center;gap:10px}
+  .hrow h1{margin:0;font-size:19px;font-weight:800;letter-spacing:-.3px;flex:1}
+  .icon-btn{
+    border:0;background:rgba(255,255,255,.22);color:#fff;
+    width:36px;height:36px;border-radius:12px;font-size:16px;
+    display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
+    backdrop-filter:blur(4px);
+  }
+  .icon-btn:active{transform:scale(.94)}
+  .sub{margin:6px 0 0;font-size:12.5px;opacity:.92;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .dot{width:6px;height:6px;border-radius:50%;background:#fff;opacity:.85;display:inline-block}
+  /* ---------- layout ---------- */
+  main{padding:16px 14px 0;display:flex;flex-direction:column;gap:14px;max-width:560px;margin:0 auto}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:16px 16px 14px;
+  }
+  .card h2{
+    margin:0 0 12px;font-size:15.5px;font-weight:800;letter-spacing:-.2px;
+    display:flex;align-items:center;gap:7px;
+  }
+  .card h2 .tag{
+    margin-left:auto;font-size:11px;font-weight:700;color:var(--accent);
+    background:var(--accent-soft);border-radius:999px;padding:3px 9px;letter-spacing:0;
+  }
+  .muted{color:var(--muted)}
+  .small{font-size:12.5px}
+  /* ---------- income ---------- */
+  .big{display:flex;align-items:flex-end;gap:8px;margin-bottom:2px}
+  .big .amount{font-size:29px;font-weight:900;letter-spacing:-1px;line-height:1.05}
+  .big .of{font-size:13px;color:var(--muted);padding-bottom:5px}
+  .pct{font-size:13px;font-weight:800;color:var(--accent);padding-bottom:5px;margin-left:auto}
+  .bar{height:12px;border-radius:999px;background:var(--accent-soft);overflow:hidden;margin:10px 0 8px}
+  .bar > i{
+    display:block;height:100%;width:0;border-radius:999px;
+    background:linear-gradient(90deg,#F97316,#FBBF24);
+    transition:width 1s cubic-bezier(.22,1,.36,1);
+  }
+  .barmeta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted)}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+  .stat{background:var(--accent-soft);border-radius:14px;padding:10px 12px}
+  .stat .k{font-size:11.5px;color:var(--muted);margin-bottom:3px}
+  .stat .v{font-size:15px;font-weight:800;letter-spacing:-.3px}
+  .stat .v em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--accent);margin-left:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+  .chip{
+    font-size:11.5px;font-weight:700;color:var(--text);
+    background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 10px;
+  }
+  .chip b{color:var(--accent)}
+  /* ---------- schedule ---------- */
+  ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+  .item{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .item:last-child{border-bottom:0;padding-bottom:2px}
+  .date{
+    flex:0 0 46px;text-align:center;border-radius:12px;background:var(--accent-soft);
+    padding:5px 0 6px;line-height:1.15;
+  }
+  .date .d{font-size:16px;font-weight:900;color:var(--accent);letter-spacing:-.5px}
+  .date .w{font-size:10.5px;color:var(--muted);font-weight:700}
+  .body{flex:1;min-width:0}
+  .title{font-size:14.5px;font-weight:700;letter-spacing:-.2px}
+  .meta{font-size:12px;color:var(--muted);margin-top:2px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .badge{
+    font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;letter-spacing:0;
+    background:var(--accent-soft);color:var(--accent);white-space:nowrap;
+  }
+  .badge.urgent{background:#FEE2E2;color:#DC2626}
+  html[data-theme="dark"] .badge.urgent{background:#4A1D1D;color:#FCA5A5}
+  .badge.done{background:#E7F6EC;color:#15803D}
+  html[data-theme="dark"] .badge.done{background:#14321F;color:#86EFAC}
+  .dday{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--muted);white-space:nowrap}
+  .dday.today{color:#DC2626}
+  /* ---------- todo ---------- */
+  .todo{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .todo:last-child{border-bottom:0;padding-bottom:0}
+  .todo .ic{flex:0 0 22px;text-align:center;font-size:14px;line-height:1.35}
+  .todo .tx{flex:1;font-size:14px;letter-spacing:-.1px}
+  .todo .tx small{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px}
+  /* ---------- stocks ---------- */
+  .stk{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .stk:last-child{border-bottom:0;padding-bottom:0}
+  .stk .nm{flex:1;font-size:14px;font-weight:600;min-width:0}
+  .stk .nm small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+  .stk .px{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.2px;text-align:right}
+  .stk .ch{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;width:62px;text-align:right}
+  .ch.up{color:var(--up)} .ch.down{color:var(--down)}
+  /* ---------- channels ---------- */
+  .chan{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .chan:last-child{border-bottom:0;padding-bottom:0}
+  .chan .ic{width:34px;height:34px;border-radius:11px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:16px;flex:0 0 34px}
+  .chan .nm{flex:1;font-size:13.5px;font-weight:700}
+  .chan .nm small{display:block;font-size:11.5px;color:var(--muted);font-weight:500}
+  .chan .val{font-size:12.5px;font-weight:800;color:var(--accent);white-space:nowrap}
+  /* ---------- footer ---------- */
+  footer{max-width:560px;margin:16px auto 0;padding:0 22px;text-align:center;color:var(--muted);font-size:11.5px;line-height:1.7}
+  footer .stamp{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;color:var(--text);font-size:11.5px}
+  .install{
+    position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));
+    max-width:536px;margin:0 auto;display:none;gap:10px;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.18);
+    padding:11px 13px;z-index:30;font-size:12.5px;
+  }
+  .install.show{display:flex}
+  .install p{margin:0;flex:1;line-height:1.45}
+  .install button{border:0;border-radius:10px;padding:8px 12px;font-size:12.5px;font-weight:800;background:var(--accent);color:#fff;cursor:pointer}
+  .install .x{border:0;background:transparent;color:var(--muted);font-size:16px;padding:4px 2px;cursor:pointer}
+  @media (prefers-reduced-motion:reduce){ .bar > i{transition:none} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hrow">
+    <h1>🤖 김비서 AI 현황판</h1>
+    <button class="icon-btn" id="themeBtn" aria-label="다크 모드 전환" title="다크 모드">🌙</button>
+    <button class="icon-btn" id="reloadBtn" aria-label="새로고침" title="새로고침">⟳</button>
+  </div>
+  <p class="sub"><span class="dot"></span>최종 업데이트 <b>2026-12-01 08:45</b> · 장원 님 전용</p>
+</header>
+
+<main>
+
+  <!-- 1. 부수입 -->
+  <section class="card">
+    <h2>💰 12월 부수입 현황 <span class="tag" id="todayTag">12월</span></h2>
+    <div class="big">
+      <span class="amount">182,000<span style="font-size:15px;font-weight:800">원</span></span>
+      <span class="of">/ 300,000원</span>
+      <span class="pct">60.7%</span>
+    </div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="barmeta"><span>12월 확정·예정</span><span>목표까지 <b style="color:var(--text)">118,000원</b> 남음</span></div>
+
+    <div class="stat-grid">
+      <div class="stat">
+        <div class="k">11월 최종 확정</div>
+        <div class="v">130,000원 <em>43.3%</em></div>
+      </div>
+      <div class="stat">
+        <div class="k">12/1 신규 신청</div>
+        <div class="v">32건 <em>신규</em></div>
+      </div>
+    </div>
+
+    <div class="chips" aria-label="12월 확정 내역">
+      <span class="chip">야화 혼술바 <b>3.0만</b></span>
+      <span class="chip">로스터버거 <b>3.2만</b></span>
+      <span class="chip">강호식당 <b>4.0만</b></span>
+      <span class="chip">고매마루 <b>3.0만</b></span>
+      <span class="chip">강경불고기 <b>5.0만</b></span>
+    </div>
+  </section>
+
+  <!-- 2. 일정 -->
+  <section class="card">
+    <h2>🍽️ 12월 확정 체험단 일정 <span class="tag">6곳</span></h2>
+    <ul class="list" id="sched">
+      <li class="item" data-date="2026-12-02T19:00">
+        <div class="date"><div class="d">2</div><div class="w">수</div></div>
+        <div class="body">
+          <div class="title">돈돈대패 용인시청점</div>
+          <div class="meta">19:00 · 예약 완료</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-04T21:00">
+        <div class="date"><div class="d">4</div><div class="w">금</div></div>
+        <div class="body">
+          <div class="title">야화 혼술바 <span class="badge urgent">리뷰 12/5 마감!</span></div>
+          <div class="meta">21:00 · 인스타 + 블로그 필수</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-08T18:30">
+        <div class="date"><div class="d">8</div><div class="w">화</div></div>
+        <div class="body">
+          <div class="title">로스터버거</div>
+          <div class="meta">18:30 · 예약 완료</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-10T19:00">
+        <div class="date"><div class="d">10</div><div class="w">목</div></div>
+        <div class="body">
+          <div class="title">강호식당</div>
+          <div class="meta">19:00 · 예약 완료</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-12T11:30">
+        <div class="date"><div class="d">12</div><div class="w">토</div></div>
+        <div class="body">
+          <div class="title">고매마루</div>
+          <div class="meta">11:30 · 예약 완료</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-15T19:00">
+        <div class="date"><div class="d">15</div><div class="w">화</div></div>
+        <div class="body">
+          <div class="title">강경불고기</div>
+          <div class="meta">19:00 · 리뷰 1/2 마감</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 3. 할 일 -->
+  <section class="card">
+    <h2>📌 진행 중 &amp; 할 일 <span class="tag" id="todoTag">7건</span></h2>
+    <div class="todo"><div class="ic">🏊</div><div class="tx">수영 첫 수업 <small>12/2(수) 06:05 · 볼디스트1반</small></div><span class="badge" data-dday="2026-12-02">D-1</span></div>
+    <div class="todo"><div class="ic">📦</div><div class="tx">펜필드 베스트 배송 <small>12/2 도착 예정</small></div><span class="badge">배송중</span></div>
+    <div class="todo"><div class="ic">📘</div><div class="tx">크몽 전자책 심사 <small>#883405 · 심사 대기</small></div><span class="badge">대기</span></div>
+    <div class="todo"><div class="ic">📈</div><div class="tx">엔키화이트햇 공모주 청약 <small>12/1~2 · 신영증권 단독</small></div><span class="badge urgent">오늘</span></div>
+    <div class="todo"><div class="ic">📰</div><div class="tx">애드포스트 가입 <small>진행 중</small></div><span class="badge">진행</span></div>
+    <div class="todo"><div class="ic">✈️</div><div class="tx">여기어때 트립홀릭 지원 <small>지원 완료</small></div><span class="badge done">완료</span></div>
+    <div class="todo"><div class="ic">🇪🇸</div><div class="tx">스페인 여행 <small>2027/1/21~30 · 9박 10일</small></div><span class="badge" data-dday="2027-01-21">D-51</span></div>
+  </section>
+
+  <!-- 4. 증시 -->
+  <section class="card">
+    <h2>📈 주요 관심 증시 <span class="tag">12/1 아침</span></h2>
+    <div class="stk">
+      <div class="nm">코스피 <small>11/30 종가</small></div>
+      <div class="px">5,221.17</div><div class="ch up">+6.21%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">TIGER 코스닥150 <small>232080</small></div>
+      <div class="px">12,615원</div><div class="ch up">+3.87%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">테슬라 <small>TSLA</small></div>
+      <div class="px">$413.73</div><div class="ch up">+3.43%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">스페이스X <small>SPCX</small></div>
+      <div class="px">$137.92</div><div class="ch up">+3.24%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">앤트로픽 <small>ANT · 상장 후 최고가</small></div>
+      <div class="px">$106.45</div><div class="ch up">+15.86%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">ACE 미국AI TOP6 Plus <small>알파벳·앤트로픽 각 20%</small></div>
+      <div class="px">12/1</div><div class="ch"><span class="badge">신규 상장</span></div>
+    </div>
+    <p class="small muted" style="margin:10px 0 0">※ 12/1(화) 아침 브리핑 기준 · 국내 지수는 11/30(월) 종가</p>
+  </section>
+
+  <!-- 5. 채널 -->
+  <section class="card">
+    <h2>📣 운영 채널 <span class="tag">자동 운영</span></h2>
+    <div class="chan">
+      <div class="ic">📝</div>
+      <div class="nm">네이버 블로그 <small>rgo369</small></div>
+      <div class="val">22편</div>
+    </div>
+    <div class="chan">
+      <div class="ic">📷</div>
+      <div class="nm">인스타그램 <small>@db_salim99un</small></div>
+      <div class="val">6피드</div>
+    </div>
+    <div class="chan">
+      <div class="ic">🎁</div>
+      <div class="nm">체험단 플랫폼 <small>매일 새벽 자동 탐색·신청</small></div>
+      <div class="val">17개</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="stamp">🤖 김비서가 매일 아침 자동 업데이트</div>
+  <p style="margin:8px 0 0">부수입 목표 30만 원 · 최종 업데이트 2026-12-01 08:45 KST</p>
+</footer>
+
+<div class="install" id="installBar">
+  <p><b>홈 화면에 추가</b>하면 앱처럼 바로 열 수 있어요.</p>
+  <button id="installBtn">추가</button>
+  <button class="x" id="installX" aria-label="닫기">✕</button>
+</div>
+
+<script>
+(function(){
+  // ── 다크 모드 ─────────────────────────────
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('kb-theme'); } catch(e){}
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function apply(t){
+    root.setAttribute('data-theme', t);
+    document.getElementById('themeBtn').textContent = (t === 'dark') ? '☀️' : '🌙';
+  }
+  apply(saved || (mq.matches ? 'dark' : 'light'));
+  document.getElementById('themeBtn').addEventListener('click', function(){
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    apply(next);
+    try { localStorage.setItem('kb-theme', next); } catch(e){}
+  });
+
+  // ── 새로고침 ──────────────────────────────
+  document.getElementById('reloadBtn').addEventListener('click', function(){
+    location.reload();
+  });
+
+  // ── 프로그레스 바 ─────────────────────────
+  var pct = Math.min(100, 182000 / 300000 * 100);
+  setTimeout(function(){ document.getElementById('bar').style.width = pct.toFixed(1) + '%'; }, 120);
+
+  // ── D-day 계산 ────────────────────────────
+  function startOfDay(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  var now = new Date();
+  var today = startOfDay(now);
+  function label(el, diff){
+    if (diff < 0)       { el.textContent = '지남'; el.style.opacity = .45; }
+    else if (diff === 0){ el.textContent = '오늘'; el.classList.add('today'); }
+    else if (diff === 1){ el.textContent = '내일'; el.classList.add('today'); }
+    else                { el.textContent = 'D-' + diff; }
+  }
+  document.querySelectorAll('#sched .item').forEach(function(li){
+    var at = new Date(li.getAttribute('data-date'));
+    label(li.querySelector('.dday'), Math.round((startOfDay(at) - today) / 86400000));
+  });
+  document.querySelectorAll('[data-dday]').forEach(function(el){
+    var at = new Date(el.getAttribute('data-dday') + 'T00:00');
+    label(el, Math.round((startOfDay(at) - today) / 86400000));
+  });
+
+  // ── PWA 설치 배너 ─────────────────────────
+  var deferred = null;
+  var bar = document.getElementById('installBar');
+  var dismissed = false;
+  try { dismissed = localStorage.getItem('kb-install-x') === '1'; } catch(e){}
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault(); deferred = e;
+    if (!dismissed && !standalone) bar.classList.add('show');
+  });
+  document.getElementById('installBtn').addEventListener('click', function(){
+    if (deferred){ deferred.prompt(); deferred = null; }
+    bar.classList.remove('show');
+  });
+  document.getElementById('installX').addEventListener('click', function(){
+    bar.classList.remove('show');
+    try { localStorage.setItem('kb-install-x', '1'); } catch(e){}
+  });
+
+  // ── 서비스 워커 ───────────────────────────
+  if ('serviceWorker' in navigator && location.protocol === 'https:'){
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('./sw.js').catch(function(){});
+    });
+  }
+})();
+</script>
+</body>
+</html>
