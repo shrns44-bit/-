@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>김비서 AI 현황판</title>
-<meta name="description" content="김비서 AI 현황판 — 부수입·체험단 일정·할 일·관심 증시를 한 화면에.">
+<meta name="description" content="김비서 AI 현황판 — 부수입·체험단 일정·할 일·포인트·관심 증시를 한 화면에.">
 <meta name="theme-color" content="#F97316" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16120F" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -56,6 +56,7 @@
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
   body{
     background:linear-gradient(180deg,var(--bg-grad) 0%,var(--bg) 46%,var(--bg) 100%);
     color:var(--text);
@@ -68,7 +69,7 @@
   /* ---------- header ---------- */
   header{
     position:sticky;top:0;z-index:20;
-    padding:calc(14px + env(safe-area-inset-top)) 18px 14px;
+    padding:calc(14px + env(safe-area-inset-top)) 18px 0;
     background:linear-gradient(135deg,#F97316 0%,#FB923C 52%,#FBBF24 100%);
     color:#fff;
     border-radius:0 0 26px 26px;
@@ -89,15 +90,29 @@
   .icon-btn:active{transform:scale(.94)}
   .sub{margin:6px 0 0;font-size:12.5px;opacity:.92;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   .dot{width:6px;height:6px;border-radius:50%;background:#fff;opacity:.85;display:inline-block}
+  /* ---------- quick nav ---------- */
+  .quick{
+    display:flex;gap:7px;overflow-x:auto;padding:11px 2px 12px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .quick::-webkit-scrollbar{display:none}
+  .quick a{
+    flex:0 0 auto;text-decoration:none;color:#fff;
+    background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.28);
+    border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:-.1px;
+    white-space:nowrap;
+  }
+  .quick a:active{transform:scale(.96)}
   /* ---------- layout ---------- */
   main{padding:16px 14px 0;display:flex;flex-direction:column;gap:14px;max-width:560px;margin:0 auto}
   .card{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
     box-shadow:var(--shadow);padding:16px 16px 14px;
+    scroll-margin-top:104px;
   }
   .card h2{
     margin:0 0 12px;font-size:15.5px;font-weight:800;letter-spacing:-.2px;
-    display:flex;align-items:center;gap:7px;
+    display:flex;align-items:center;gap:7px;flex-wrap:wrap;
   }
   .card h2 .tag{
     margin-left:auto;font-size:11px;font-weight:700;color:var(--accent);
@@ -105,8 +120,13 @@
   }
   .muted{color:var(--muted)}
   .small{font-size:12.5px}
+  .note{
+    margin:10px 0 0;font-size:11.5px;line-height:1.55;color:var(--muted);
+    background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 10px;
+  }
+  .note b{color:var(--text);font-weight:700}
   /* ---------- income ---------- */
-  .big{display:flex;align-items:flex-end;gap:8px;margin-bottom:2px}
+  .big{display:flex;align-items:flex-end;gap:8px;margin-bottom:2px;flex-wrap:wrap}
   .big .amount{font-size:29px;font-weight:900;letter-spacing:-1px;line-height:1.05}
   .big .of{font-size:13px;color:var(--muted);padding-bottom:5px}
   .pct{font-size:13px;font-weight:800;color:var(--accent);padding-bottom:5px;margin-left:auto}
@@ -116,7 +136,7 @@
     background:linear-gradient(90deg,#F97316,#FBBF24);
     transition:width 1s cubic-bezier(.22,1,.36,1);
   }
-  .barmeta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted)}
+  .barmeta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);gap:8px}
   .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
   .stat{background:var(--accent-soft);border-radius:14px;padding:10px 12px}
   .stat .k{font-size:11.5px;color:var(--muted);margin-bottom:3px}
@@ -128,36 +148,70 @@
     background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 10px;
   }
   .chip b{color:var(--accent)}
-  /* ---------- schedule ---------- */
+  /* ---------- schedule / timeline ---------- */
   ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
   .item{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}
   .item:last-child{border-bottom:0;padding-bottom:2px}
+  .item.is-today{background:var(--accent-soft);border-radius:14px;padding:9px 10px;margin:2px -4px;border-bottom-color:transparent}
+  .item.is-today + .item{border-top:1px dashed var(--line)}
   .date{
     flex:0 0 46px;text-align:center;border-radius:12px;background:var(--accent-soft);
     padding:5px 0 6px;line-height:1.15;
   }
+  .item.is-today .date{background:var(--card)}
   .date .d{font-size:16px;font-weight:900;color:var(--accent);letter-spacing:-.5px}
   .date .w{font-size:10.5px;color:var(--muted);font-weight:700}
   .body{flex:1;min-width:0}
   .title{font-size:14.5px;font-weight:700;letter-spacing:-.2px}
   .meta{font-size:12px;color:var(--muted);margin-top:2px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
   .badge{
-    font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;letter-spacing:0;
+    display:inline-block;font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;letter-spacing:0;
     background:var(--accent-soft);color:var(--accent);white-space:nowrap;
+    line-height:1.45;vertical-align:middle;
   }
   .badge.urgent{background:#FEE2E2;color:#DC2626}
   html[data-theme="dark"] .badge.urgent{background:#4A1D1D;color:#FCA5A5}
   .badge.done{background:#E7F6EC;color:#15803D}
   html[data-theme="dark"] .badge.done{background:#14321F;color:#86EFAC}
-  .dday{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--muted);white-space:nowrap}
+  .badge.hold{background:#EEF2FF;color:#4F46E5}
+  html[data-theme="dark"] .badge.hold{background:#1E2450;color:#A5B4FC}
+  .badge.wait{background:#F4F4F5;color:#6B7280}
+  html[data-theme="dark"] .badge.wait{background:#2A2A2E;color:#A1A1AA}
+  .dday{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--muted);white-space:nowrap;align-self:center}
   .dday.today{color:#DC2626}
   /* ---------- todo ---------- */
-  .todo{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .todo{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}
   .todo:last-child{border-bottom:0;padding-bottom:0}
-  .todo .ic{flex:0 0 22px;text-align:center;font-size:14px;line-height:1.35}
-  .todo .tx{flex:1;font-size:14px;letter-spacing:-.1px}
-  .todo .tx small{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px}
+  .todo .ic{flex:0 0 24px;text-align:center;font-size:15px;line-height:1.3}
+  .todo .tx{flex:1;font-size:14px;letter-spacing:-.1px;font-weight:600}
+  .todo .tx small{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px;line-height:1.45}
+  /* ---------- points ---------- */
+  .pt-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .pt{
+    display:flex;align-items:center;gap:8px;
+    background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:9px 11px;
+  }
+  .pt .pi{font-size:15px;flex:0 0 auto}
+  .pt .pn{font-size:11.5px;color:var(--muted);font-weight:600;line-height:1.2}
+  .pt .pv{font-size:13.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.3px;margin-left:auto;white-space:nowrap}
+  .pt.total{
+    grid-column:1 / -1;background:linear-gradient(100deg,var(--accent-soft),var(--bg));
+    border-color:var(--accent-soft);margin-top:2px;
+  }
+  .pt.total .pn{color:var(--text);font-weight:800;font-size:12.5px}
+  .pt.total .pv{font-size:17px;color:var(--accent)}
   /* ---------- stocks ---------- */
+  .idx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:4px}
+  .idxbox{background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:9px 11px}
+  .idxbox .k{font-size:11px;color:var(--muted);font-weight:700}
+  .idxbox .v{font-size:15px;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.3px;margin-top:1px}
+  .idxbox .c{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
+  .c.up{color:var(--up)} .c.down{color:var(--down)}
+  .grp{
+    margin:14px 0 2px;font-size:11px;font-weight:800;color:var(--muted);
+    letter-spacing:.4px;display:flex;align-items:center;gap:6px;
+  }
+  .grp::after{content:"";flex:1;height:1px;background:var(--line)}
   .stk{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line)}
   .stk:last-child{border-bottom:0;padding-bottom:0}
   .stk .nm{flex:1;font-size:14px;font-weight:600;min-width:0}
@@ -165,6 +219,10 @@
   .stk .px{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.2px;text-align:right}
   .stk .ch{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;width:62px;text-align:right}
   .ch.up{color:var(--up)} .ch.down{color:var(--down)}
+  .own{
+    font-size:9.5px;font-weight:900;color:#fff;background:var(--accent);
+    border-radius:5px;padding:1px 5px;margin-left:5px;vertical-align:1px;letter-spacing:0;
+  }
   /* ---------- channels ---------- */
   .chan{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px dashed var(--line)}
   .chan:last-child{border-bottom:0;padding-bottom:0}
@@ -185,7 +243,11 @@
   .install p{margin:0;flex:1;line-height:1.45}
   .install button{border:0;border-radius:10px;padding:8px 12px;font-size:12.5px;font-weight:800;background:var(--accent);color:#fff;cursor:pointer}
   .install .x{border:0;background:transparent;color:var(--muted);font-size:16px;padding:4px 2px;cursor:pointer}
-  @media (prefers-reduced-motion:reduce){ .bar > i{transition:none} }
+  @media (max-width:360px){
+    .pt-grid,.stat-grid,.idx{grid-template-columns:1fr}
+    .stk .ch{width:56px}
+  }
+  @media (prefers-reduced-motion:reduce){ .bar > i{transition:none} html{scroll-behavior:auto} }
 </style>
 </head>
 <body>
@@ -196,21 +258,28 @@
     <button class="icon-btn" id="themeBtn" aria-label="다크 모드 전환" title="다크 모드">🌙</button>
     <button class="icon-btn" id="reloadBtn" aria-label="새로고침" title="새로고침">⟳</button>
   </div>
-  <p class="sub"><span class="dot"></span>최종 업데이트 <b>2026-12-01 08:45</b> · 장원 님 전용</p>
+  <p class="sub"><span class="dot"></span>최종 업데이트 <b>2026-12-02 05:35</b> · 장원 님 전용</p>
+  <nav class="quick" aria-label="바로가기">
+    <a href="#income">💰 부수입</a>
+    <a href="#today">📅 일정</a>
+    <a href="#todo">✅ 챙길 일</a>
+    <a href="#points">💳 포인트</a>
+    <a href="#market">📈 증시</a>
+  </nav>
 </header>
 
 <main>
 
   <!-- 1. 부수입 -->
-  <section class="card">
+  <section class="card" id="income">
     <h2>💰 12월 부수입 현황 <span class="tag" id="todayTag">12월</span></h2>
     <div class="big">
-      <span class="amount">182,000<span style="font-size:15px;font-weight:800">원</span></span>
+      <span class="amount">253,840<span style="font-size:15px;font-weight:800">원</span></span>
       <span class="of">/ 300,000원</span>
-      <span class="pct">60.7%</span>
+      <span class="pct">84.6%</span>
     </div>
     <div class="bar"><i id="bar"></i></div>
-    <div class="barmeta"><span>12월 확정·예정</span><span>목표까지 <b style="color:var(--text)">118,000원</b> 남음</span></div>
+    <div class="barmeta"><span>방문형 182,000 + 무신사 71,840</span><span>목표까지 <b style="color:var(--text)">46,160원</b> 남음</span></div>
 
     <div class="stat-grid">
       <div class="stat">
@@ -229,25 +298,44 @@
       <span class="chip">강호식당 <b>4.0만</b></span>
       <span class="chip">고매마루 <b>3.0만</b></span>
       <span class="chip">강경불고기 <b>5.0만</b></span>
+      <span class="chip">무신사 테노 <b>71,840</b></span>
+      <span class="chip">타임리스커피 <b>신규</b></span>
+      <span class="chip">원고료 기자단 <b>추가</b></span>
     </div>
   </section>
 
-  <!-- 2. 일정 -->
-  <section class="card">
-    <h2>🍽️ 12월 확정 체험단 일정 <span class="tag">6곳</span></h2>
+  <!-- 2. 오늘 일정 & D-Day -->
+  <section class="card" id="today">
+    <h2>📅 오늘 일정 &amp; 다가오는 D-Day <span class="tag">12월</span></h2>
     <ul class="list" id="sched">
+      <li class="item" data-date="2026-12-02T06:05">
+        <div class="date"><div class="d">2</div><div class="w">수</div></div>
+        <div class="body">
+          <div class="title">🏊 수영 첫 수업 <span class="badge urgent">오늘</span></div>
+          <div class="meta">06:05~06:55 · 볼디스트1반 (월·수·금)</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-02T09:05">
+        <div class="date"><div class="d">2</div><div class="w">수</div></div>
+        <div class="body">
+          <div class="title">✈️ 세시간전 스페인 eSIM 신청</div>
+          <div class="meta">09:05 · 제휴링크 12개 확보 → ROOKIE 승급 조건</div>
+        </div>
+        <span class="dday"></span>
+      </li>
       <li class="item" data-date="2026-12-02T19:00">
         <div class="date"><div class="d">2</div><div class="w">수</div></div>
         <div class="body">
-          <div class="title">돈돈대패 용인시청점</div>
-          <div class="meta">19:00 · 예약 완료</div>
+          <div class="title">🍖 돈돈대패 용인시청점</div>
+          <div class="meta">19:00 · <span class="badge done">예약 완료</span></div>
         </div>
         <span class="dday"></span>
       </li>
       <li class="item" data-date="2026-12-04T21:00">
         <div class="date"><div class="d">4</div><div class="w">금</div></div>
         <div class="body">
-          <div class="title">야화 혼술바 <span class="badge urgent">리뷰 12/5 마감!</span></div>
+          <div class="title">야화 혼술바 <span class="badge urgent">리뷰 12/5 마감</span></div>
           <div class="meta">21:00 · 인스타 + 블로그 필수</div>
         </div>
         <span class="dday"></span>
@@ -256,7 +344,7 @@
         <div class="date"><div class="d">8</div><div class="w">화</div></div>
         <div class="body">
           <div class="title">로스터버거</div>
-          <div class="meta">18:30 · 예약 완료</div>
+          <div class="meta">18:30 · <span class="badge done">예약 완료</span></div>
         </div>
         <span class="dday"></span>
       </li>
@@ -264,7 +352,7 @@
         <div class="date"><div class="d">10</div><div class="w">목</div></div>
         <div class="body">
           <div class="title">강호식당</div>
-          <div class="meta">19:00 · 예약 완료</div>
+          <div class="meta">19:00 · <span class="badge done">예약 완료</span></div>
         </div>
         <span class="dday"></span>
       </li>
@@ -272,7 +360,15 @@
         <div class="date"><div class="d">12</div><div class="w">토</div></div>
         <div class="body">
           <div class="title">고매마루</div>
-          <div class="meta">11:30 · 예약 완료</div>
+          <div class="meta">11:30 · <span class="badge done">예약 완료</span></div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-12T19:00">
+        <div class="date"><div class="d">12</div><div class="w">토</div></div>
+        <div class="body">
+          <div class="title">🕶️ 젠틀몬스터 월타 체험</div>
+          <div class="meta">19:00 · 체험 예약</div>
         </div>
         <span class="dday"></span>
       </li>
@@ -284,53 +380,123 @@
         </div>
         <span class="dday"></span>
       </li>
+      <li class="item" data-date="2026-12-19T23:59">
+        <div class="date"><div class="d">19</div><div class="w">토</div></div>
+        <div class="body">
+          <div class="title">무신사 테노 조거팬츠 리뷰 마감</div>
+          <div class="meta">12/5~12/19 · 12/3 발송 예정</div>
+        </div>
+        <span class="dday"></span>
+      </li>
+      <li class="item" data-date="2026-12-22T23:59">
+        <div class="date"><div class="d">22</div><div class="w">화</div></div>
+        <div class="body">
+          <div class="title">☕ 타임리스커피 리뷰 마감</div>
+          <div class="meta">강남맛집 · 커피 2잔 + 디저트 1 (2인)</div>
+        </div>
+        <span class="dday"></span>
+      </li>
     </ul>
+    <p class="note"><b>오늘 마감</b> · 엔키화이트햇 공모주 청약(12/1~2) · 무신사 블랙프라이데이 23:00 종료</p>
   </section>
 
-  <!-- 3. 할 일 -->
-  <section class="card">
-    <h2>📌 진행 중 &amp; 할 일 <span class="tag" id="todoTag">7건</span></h2>
-    <div class="todo"><div class="ic">🏊</div><div class="tx">수영 첫 수업 <small>12/2(수) 06:05 · 볼디스트1반</small></div><span class="badge" data-dday="2026-12-02">D-1</span></div>
-    <div class="todo"><div class="ic">📦</div><div class="tx">펜필드 베스트 배송 <small>12/2 도착 예정</small></div><span class="badge">배송중</span></div>
-    <div class="todo"><div class="ic">📘</div><div class="tx">크몽 전자책 심사 <small>#883405 · 심사 대기</small></div><span class="badge">대기</span></div>
-    <div class="todo"><div class="ic">📈</div><div class="tx">엔키화이트햇 공모주 청약 <small>12/1~2 · 신영증권 단독</small></div><span class="badge urgent">오늘</span></div>
-    <div class="todo"><div class="ic">📰</div><div class="tx">애드포스트 가입 <small>진행 중</small></div><span class="badge">진행</span></div>
-    <div class="todo"><div class="ic">✈️</div><div class="tx">여기어때 트립홀릭 지원 <small>지원 완료</small></div><span class="badge done">완료</span></div>
-    <div class="todo"><div class="ic">🇪🇸</div><div class="tx">스페인 여행 <small>2027/1/21~30 · 9박 10일</small></div><span class="badge" data-dday="2027-01-21">D-51</span></div>
+  <!-- 3. 챙길 일 -->
+  <section class="card" id="todo">
+    <h2>✅ 장원 님이 챙길 일 <span class="tag" id="todoTag">8건</span></h2>
+    <div class="todo"><div class="ic">📦</div><div class="tx">무신사 펜필드 베스트 후기 <small>12/2 도착 예정 · 받으면 사진 + 후기 작성</small></div><span class="badge">후기</span></div>
+    <div class="todo"><div class="ic">👕</div><div class="tx">테노 플리스 조거팬츠 리뷰 <small>12/5~12/19 · 아이보리 XL</small></div><span class="badge">리뷰</span></div>
+    <div class="todo"><div class="ic">🎬</div><div class="tx">오늘클립챌린지 1주차 <small>~12/7 · #오늘클립챌린지 + 정보태그 + 전체공개</small></div><span class="badge hold">진행</span></div>
+    <div class="todo"><div class="ic">💬</div><div class="tx">혜수 님 회신 대기 <small>난임병원 동행·ETF 이야기</small></div><span class="badge wait">대기</span></div>
+    <div class="todo"><div class="ic">🇪🇸</div><div class="tx">알함브라 · 사그라다 예매 <small>1/26 09:30 (백업 1/25 14:30) · 사그라다 1/27~29 오후 · 여권번호 필요</small></div><span class="badge urgent">직접</span></div>
+    <div class="todo"><div class="ic">🚗</div><div class="tx">모델 Y 명의·할부 결정 <small>단독 vs 공동명의 · 보조금·보험 승계 조건</small></div><span class="badge hold">결정</span></div>
+    <div class="todo"><div class="ic">📘</div><div class="tx">크몽 전자책 심사 <small>#883405 · 영업일 7일 내 · 12/3~4 예상</small></div><span class="badge wait">심사</span></div>
+    <div class="todo"><div class="ic">📰</div><div class="tx">애드포스트 미디어 심사 <small>2027-01-02 09:00 신청 예정</small></div><span class="badge wait">예정</span></div>
   </section>
 
-  <!-- 4. 증시 -->
-  <section class="card">
-    <h2>📈 주요 관심 증시 <span class="tag">12/1 아침</span></h2>
+  <!-- 4. 포인트 -->
+  <section class="card" id="points">
+    <h2>💳 보유 포인트·적립금 <span class="tag">5곳</span></h2>
+    <div class="pt-grid">
+      <div class="pt"><span class="pi">🟢</span><span class="pn">네이버페이</span><span class="pv">5,482원</span></div>
+      <div class="pt"><span class="pi">🛒</span><span class="pn">CJ더마켓</span><span class="pv">15,288원</span></div>
+      <div class="pt"><span class="pi">🏠</span><span class="pn">오늘의집</span><span class="pv">8,390P</span></div>
+      <div class="pt"><span class="pi">👕</span><span class="pn">무신사</span><span class="pv">6,085원</span></div>
+      <div class="pt"><span class="pi">🔵</span><span class="pn">CJ ONE</span><span class="pv">603P</span></div>
+      <div class="pt total"><span class="pi">💰</span><span class="pn">합계 (원화 환산)</span><span class="pv">35,848원</span></div>
+    </div>
+    <p class="note"><b>챙길 만료</b> · 오늘의집 3,390P는 2027-11-19까지 · 네이버 한달사용리뷰 지퍼백 <b>12/10</b>·방한커튼 <b>12/12</b> 오픈 · CU 105P 12/31 소멸</p>
+  </section>
+
+  <!-- 5. 증시 -->
+  <section class="card" id="market">
+    <h2>📈 주요 관심 증시 <span class="tag">12/1 종가</span></h2>
+
+    <div class="idx">
+      <div class="idxbox">
+        <div class="k">코스피</div>
+        <div class="v">5,284.58</div>
+        <div class="c up">+63.41p (+1.21%)</div>
+      </div>
+      <div class="idxbox">
+        <div class="k">코스닥</div>
+        <div class="v">731.72</div>
+        <div class="c down">-4.83p (-0.66%)</div>
+      </div>
+    </div>
+
+    <div class="grp">보유 ETF</div>
     <div class="stk">
-      <div class="nm">코스피 <small>11/30 종가</small></div>
-      <div class="px">5,221.17</div><div class="ch up">+6.21%</div>
+      <div class="nm">TIGER 미국나스닥100<span class="own">보유</span> <small>133690</small></div>
+      <div class="px">158,430원</div><div class="ch down">-0.28%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">TIGER 미국S&amp;P500<span class="own">보유</span> <small>360750</small></div>
+      <div class="px">24,130원</div><div class="ch down">-0.23%</div>
+    </div>
+    <div class="stk">
+      <div class="nm">TIGER 미국배당다우존스<span class="own">보유</span> <small>458730</small></div>
+      <div class="px">14,825원</div><div class="ch down">-0.80%</div>
+    </div>
+
+    <div class="grp">추가 관심 ETF</div>
+    <div class="stk">
+      <div class="nm">ACE 미국AI TOP6 Plus <span class="badge">12/1 상장</span> <small>0279G0 · 알파벳·앤트로픽 등 6종</small></div>
+      <div class="px">10,395원</div><div class="ch up">+5.05%</div>
     </div>
     <div class="stk">
       <div class="nm">TIGER 코스닥150 <small>232080</small></div>
-      <div class="px">12,615원</div><div class="ch up">+3.87%</div>
+      <div class="px">12,360원</div><div class="ch down">-2.02%</div>
     </div>
+
+    <div class="grp">미국 종목 · 12/1 장중</div>
     <div class="stk">
       <div class="nm">테슬라 <small>TSLA</small></div>
-      <div class="px">$413.73</div><div class="ch up">+3.43%</div>
+      <div class="px">$422.35</div><div class="ch up">+2.08%</div>
     </div>
     <div class="stk">
       <div class="nm">스페이스X <small>SPCX</small></div>
-      <div class="px">$137.92</div><div class="ch up">+3.24%</div>
+      <div class="px">$138.00</div><div class="ch up">+0.06%</div>
     </div>
     <div class="stk">
-      <div class="nm">앤트로픽 <small>ANT · 상장 후 최고가</small></div>
-      <div class="px">$106.45</div><div class="ch up">+15.86%</div>
+      <div class="nm">앤트로픽 <small>ANT</small></div>
+      <div class="px">$112.27</div><div class="ch up">+5.47%</div>
+    </div>
+
+    <div class="grp">가상자산</div>
+    <div class="stk">
+      <div class="nm">비트코인 <small>업비트 · $60,612</small></div>
+      <div class="px">81,410,000원</div><div class="ch up">+1.46%</div>
     </div>
     <div class="stk">
-      <div class="nm">ACE 미국AI TOP6 Plus <small>알파벳·앤트로픽 각 20%</small></div>
-      <div class="px">12/1</div><div class="ch"><span class="badge">신규 상장</span></div>
+      <div class="nm">이더리움 <small>업비트 · $1,688</small></div>
+      <div class="px">2,268,000원</div><div class="ch up">+1.16%</div>
     </div>
-    <p class="small muted" style="margin:10px 0 0">※ 12/1(화) 아침 브리핑 기준 · 국내 지수는 11/30(월) 종가</p>
+
+    <p class="note">국내 ETF·지수는 <b>12/1(화) 종가</b>, 미국 종목은 <b>12/1 장중</b>(한국시간 12/2 05:30), 가상자산은 <b>12/2 05:24 업비트</b> 기준이에요.</p>
   </section>
 
-  <!-- 5. 채널 -->
-  <section class="card">
+  <!-- 6. 채널 -->
+  <section class="card" id="channels">
     <h2>📣 운영 채널 <span class="tag">자동 운영</span></h2>
     <div class="chan">
       <div class="ic">📝</div>
@@ -340,12 +506,17 @@
     <div class="chan">
       <div class="ic">📷</div>
       <div class="nm">인스타그램 <small>@db_salim99un</small></div>
-      <div class="val">6피드</div>
+      <div class="val">7피드</div>
     </div>
     <div class="chan">
       <div class="ic">🎁</div>
       <div class="nm">체험단 플랫폼 <small>매일 새벽 자동 탐색·신청</small></div>
       <div class="val">17개</div>
+    </div>
+    <div class="chan">
+      <div class="ic">💵</div>
+      <div class="nm">현금 원고료 기자단 <small>글 1편 5천~3만원 · 새 트랙 추가</small></div>
+      <div class="val">가동</div>
     </div>
   </section>
 
@@ -353,7 +524,7 @@
 
 <footer>
   <div class="stamp">🤖 김비서가 매일 아침 자동 업데이트</div>
-  <p style="margin:8px 0 0">부수입 목표 30만 원 · 최종 업데이트 2026-12-01 08:45 KST</p>
+  <p style="margin:8px 0 0">부수입 목표 30만 원 · 최종 업데이트 2026-12-02 05:35 KST</p>
 </footer>
 
 <div class="install" id="installBar">
@@ -386,7 +557,7 @@
   });
 
   // ── 프로그레스 바 ─────────────────────────
-  var pct = Math.min(100, 182000 / 300000 * 100);
+  var pct = Math.min(100, 253840 / 300000 * 100);
   setTimeout(function(){ document.getElementById('bar').style.width = pct.toFixed(1) + '%'; }, 120);
 
   // ── D-day 계산 ────────────────────────────
@@ -401,7 +572,9 @@
   }
   document.querySelectorAll('#sched .item').forEach(function(li){
     var at = new Date(li.getAttribute('data-date'));
-    label(li.querySelector('.dday'), Math.round((startOfDay(at) - today) / 86400000));
+    var diff = Math.round((startOfDay(at) - today) / 86400000);
+    if (diff === 0) li.classList.add('is-today');
+    label(li.querySelector('.dday'), diff);
   });
   document.querySelectorAll('[data-dday]').forEach(function(el){
     var at = new Date(el.getAttribute('data-dday') + 'T00:00');
