@@ -288,12 +288,12 @@
   <section class="card" id="income">
     <h2>💰 12월 부수입 현황 <span class="tag" id="todayTag">12월</span></h2>
     <div class="big">
-      <span class="amount">278,840<span style="font-size:15px;font-weight:800">원</span></span>
+      <span class="amount">308,840<span style="font-size:15px;font-weight:800">원</span></span>
       <span class="of">/ 300,000원</span>
-      <span class="pct">92.9%</span>
+      <span class="pct">102.9% 목표달성</span>
     </div>
     <div class="bar"><i id="bar"></i></div>
-    <div class="barmeta"><span>방문형 207,000 + 무신사 71,840</span><span>목표까지 <b style="color:var(--text)">21,160원</b> 남음</span></div>
+    <div class="barmeta"><span>방문형 237,000 + 무신사 71,840</span><span>목표 <b style="color:var(--text)">30만원 달성</b> · 초과 8,840원</span></div>
 
     <div class="stat-grid">
       <div class="stat">
@@ -301,8 +301,8 @@
         <div class="v">130,000원 <em>43.3%</em></div>
       </div>
       <div class="stat">
-        <div class="k">12/2 신규 신청</div>
-        <div class="v">15건 <em>새벽 11 + 2 + 2</em></div>
+        <div class="k">12/3 신규 신청</div>
+        <div class="v">12건 <em>무료 · 원고료 5만P</em></div>
       </div>
     </div>
 
@@ -313,6 +313,7 @@
       <span class="chip">고매마루 <b>3.0만</b></span>
       <span class="chip">강경불고기 <b>5.0만</b></span>
       <span class="chip">소담골 본점 <b>2.5만</b></span>
+      <span class="chip">운화로 <b>3.0만</b></span>
       <span class="chip">무신사 테노 <b>71,840</b></span>
       <span class="chip">타임리스커피 <b>실사용 1.8~2만 · 집계 외</b></span>
       <span class="chip">원고료 기자단 <b>포포몬 14,000 + 황해 5,000P</b></span>
@@ -597,7 +598,7 @@
   });
 
   // ── 프로그레스 바 ─────────────────────────
-  var pct = Math.min(100, 278840 / 300000 * 100);
+  var pct = Math.min(100, 308840 / 300000 * 100);
   setTimeout(function(){ document.getElementById('bar').style.width = pct.toFixed(1) + '%'; }, 120);
 
   // ── D-day 계산 ────────────────────────────
