@@ -149,6 +149,24 @@
     background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 10px;
   }
   .chip b{color:var(--accent)}
+  /* ---------- income breakdown ---------- */
+  .inc-break{margin-top:13px;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--bg)}
+  .inc-hd{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    padding:8px 12px;background:var(--accent-soft);
+    font-size:12px;font-weight:800;letter-spacing:-.1px;color:var(--text);
+  }
+  .inc-hd .sum{font-size:11.5px;font-weight:800;color:var(--accent);white-space:nowrap}
+  .inc-hd .sum b{font-size:12.5px}
+  .inc-row{display:flex;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid var(--line)}
+  .inc-row .no{flex:0 0 16px;font-size:10.5px;font-weight:800;color:var(--muted);text-align:center}
+  .inc-row .nm{flex:1;min-width:0;font-size:13px;font-weight:600;letter-spacing:-.2px;line-height:1.3;overflow-wrap:anywhere}
+  .inc-row .nm small{display:block;font-size:10.5px;font-weight:600;color:var(--muted);margin-top:1px;letter-spacing:0}
+  .inc-row .am{flex:0 0 auto;font-size:13px;font-weight:800;letter-spacing:-.3px;white-space:nowrap;text-align:right}
+  .inc-row.total{border-top:1.5px solid var(--line-2);background:var(--card)}
+  .inc-row.total .no{color:var(--accent)}
+  .inc-row.total .nm{font-weight:800}
+  .inc-row.total .am{font-size:14.5px;color:var(--accent)}
   /* ---------- schedule / timeline ---------- */
   ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
   .item{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}
@@ -306,18 +324,19 @@
       </div>
     </div>
 
-    <div class="chips" aria-label="12월 확정 내역">
-      <span class="chip">야화 혼술바 <b>3.0만</b></span>
-      <span class="chip">로스터버거 <b>3.2만</b></span>
-      <span class="chip">강호식당 <b>4.0만</b></span>
-      <span class="chip">고매마루 <b>3.0만</b></span>
-      <span class="chip">강경불고기 <b>5.0만</b></span>
-      <span class="chip">소담골 본점 <b>2.5만</b></span>
-      <span class="chip">운화로 <b>3.0만</b></span>
-      <span class="chip">무신사 테노 <b>71,840</b></span>
-      <span class="chip">타임리스커피 <b>실사용 1.8~2만 · 집계 외</b></span>
-      <span class="chip">원고료 기자단 <b>포포몬 14,000 + 황해 5,000P</b></span>
+    <div class="inc-break" aria-label="12월 확정 내역 8건">
+      <div class="inc-hd"><span>항목별 확정 내역</span><span class="sum"><b>308,840원</b> · 8건</span></div>
+      <div class="inc-row"><span class="no">1</span><span class="nm">강호식당 수내직영점<small>12/10 방문형</small></span><span class="am">40,000원</span></div>
+      <div class="inc-row"><span class="no">2</span><span class="nm">고매마루<small>12/12 방문형</small></span><span class="am">30,000원</span></div>
+      <div class="inc-row"><span class="no">3</span><span class="nm">로스터버거 분당 정자점<small>12/8 방문형</small></span><span class="am">32,000원</span></div>
+      <div class="inc-row"><span class="no">4</span><span class="nm">강경불고기 수원고색<small>12/15 방문형</small></span><span class="am">50,000원</span></div>
+      <div class="inc-row"><span class="no">5</span><span class="nm">야화 혼술바 보정점<small>12/4 방문형</small></span><span class="am">30,000원</span></div>
+      <div class="inc-row"><span class="no">6</span><span class="nm">소담골 본점<small>12/17 방문형</small></span><span class="am">25,000원</span></div>
+      <div class="inc-row"><span class="no">7</span><span class="nm">운화로 수원 인계동<small>신규 당첨 · 방문형</small></span><span class="am">30,000원</span></div>
+      <div class="inc-row"><span class="no">8</span><span class="nm">무신사 테노 플리스 조거팬츠_025<small>판매가 · 배송형</small></span><span class="am">71,840원</span></div>
+      <div class="inc-row total"><span class="no">합</span><span class="nm">확정 합계</span><span class="am">308,840원</span></div>
     </div>
+    <p class="note"><b>집계 기준</b> 포인트 잔액은 빼고 새로 확정된 체험권·제품·원고료만 더해요. 돈돈대패(3만 원)는 혜수 님 계정이라 제외 · 타임리스커피는 금액 미정(실사용 1.8~2만).</p>
   </section>
 
   <!-- 2. 오늘 일정 & D-Day -->
