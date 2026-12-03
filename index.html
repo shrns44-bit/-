@@ -250,10 +250,63 @@
   .pf .pnd{flex:1;min-width:0;font-size:11.5px;color:var(--muted);line-height:1.4}
   .pf .pnd b{color:var(--text);font-weight:700}
   .pf .badge{flex:0 0 auto}
-  .pf-sum{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:8px}
-  .pf-sum div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:7px 6px;text-align:center}
-  .pf-sum .k{font-size:10.5px;color:var(--muted);font-weight:700}
-  .pf-sum .v{font-size:14px;font-weight:900;color:var(--accent);letter-spacing:-.4px}
+  /* ---------- 체험단 요약 KPI · 신청 현황 ---------- */
+  .kpi4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 9px}
+  .kpi4 .kp{background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:8px 5px 7px;text-align:center;min-width:0}
+  .kpi4 .kp .v{font-size:19px;font-weight:900;letter-spacing:-.6px;line-height:1.15}
+  .kpi4 .kp .k{font-size:10.5px;font-weight:800;letter-spacing:-.2px;margin-top:1px}
+  .kpi4 .kp .s{font-size:9.5px;font-weight:600;color:var(--muted);margin-top:1px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .kpi4 .kp.hot{background:#FFE9DC;border-color:#F9C9AE}
+  .kpi4 .kp.hot .v,.kpi4 .kp.hot .k{color:#B4400F}
+  @media (prefers-color-scheme: dark){
+    .kpi4 .kp.hot{background:#3A2013;border-color:#5B3520}
+    .kpi4 .kp.hot .v,.kpi4 .kp.hot .k{color:#FDBA74}
+  }
+  .appbar{display:flex;gap:6px;margin:0 0 9px}
+  .appbtn{
+    flex:1 1 auto;display:flex;align-items:center;gap:6px;min-width:0;font:inherit;color:inherit;
+    text-align:left;cursor:pointer;background:var(--accent-soft);border:1px solid var(--line);
+    border-radius:13px;padding:8px 11px;
+  }
+  .appbtn .al{font-size:12px;font-weight:800;letter-spacing:-.2px}
+  .appbtn .ac{font-size:17px;font-weight:900;letter-spacing:-.5px;color:var(--accent);margin-left:auto}
+  .appbtn .au{font-size:10.5px;font-weight:700;color:var(--muted)}
+  .appbtn .cv{font-size:9.5px;color:var(--muted);transition:transform .18s ease}
+  .appbtn[aria-expanded="true"] .cv{transform:rotate(180deg)}
+  .apptoday{
+    flex:0 0 auto;display:flex;align-items:baseline;gap:3px;white-space:nowrap;
+    background:var(--bg);border:1px solid var(--line);border-radius:13px;padding:8px 10px;
+    font-size:10.5px;font-weight:700;color:var(--muted);
+  }
+  .apptoday b{font-size:15px;font-weight:900;color:var(--accent);letter-spacing:-.4px}
+  .apppanel{border:1px solid var(--line);border-radius:15px;background:var(--bg);padding:10px 11px 11px;margin:0 0 11px}
+  .apppanel[hidden]{display:none}
+  .ap-hd{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:11.5px;font-weight:800;letter-spacing:-.1px}
+  .ap-hd b{font-size:14px;color:var(--accent);letter-spacing:-.3px}
+  .ap-hd .ap-sub{font-size:10px;font-weight:600;color:var(--muted);margin-left:auto}
+  .ap-days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:8px 0}
+  .ap-days > div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:5px 3px;text-align:center}
+  .ap-days span{display:block;font-size:9.5px;font-weight:700;color:var(--muted)}
+  .ap-days b{font-size:13px;font-weight:900;letter-spacing:-.3px}
+  .ap-days > div.on{border-color:var(--accent);background:var(--accent-soft)}
+  .ap-days > div.on b{color:var(--accent)}
+  .ap-plat{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin:6px 0 0}
+  .ap-plat > div{display:flex;align-items:baseline;gap:6px;padding:4px 0;border-bottom:1px dashed var(--line);min-width:0}
+  .ap-plat span{flex:1;min-width:0;font-size:11.5px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ap-plat b{font-size:11.5px;font-weight:900;color:var(--accent)}
+  .ap-today{margin-top:9px;border-top:1px solid var(--line);padding-top:8px}
+  .ap-today summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800}
+  .ap-today summary::-webkit-details-marker{display:none}
+  .ap-today summary::after{content:"▾";margin-left:auto;font-size:9.5px;color:var(--muted)}
+  .ap-today[open] summary::after{transform:rotate(180deg)}
+  .ap-list{list-style:none;margin:7px 0 0;padding:0;display:grid;gap:5px}
+  .ap-list li{display:flex;gap:7px;font-size:11px;line-height:1.4;min-width:0}
+  .ap-list .p{flex:0 0 52px;font-size:10px;font-weight:800;color:var(--muted);padding-top:1px}
+  .ap-list .t{min-width:0;overflow-wrap:anywhere}
+  .ap-list .t em{font-style:normal;font-size:9.5px;font-weight:700;color:var(--accent);margin-left:3px}
+  .ap-note{margin:8px 0 0;font-size:10px;line-height:1.55;color:var(--muted)}
+  @media (min-width:820px){ .ap-plat{grid-template-columns:repeat(3,minmax(0,1fr))} .ap-list{grid-template-columns:1fr 1fr} }
+  @media (max-width:360px){ .kpi4{grid-template-columns:1fr 1fr} }
   /* ---------- channels ---------- */
   .chan{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px dashed var(--line)}
   .chan:last-child{border-bottom:0;padding-bottom:0}
@@ -289,7 +342,7 @@
     <button class="icon-btn" id="themeBtn" aria-label="다크 모드 전환" title="다크 모드">🌙</button>
     <button class="icon-btn" id="reloadBtn" aria-label="새로고침" title="새로고침">⟳</button>
   </div>
-  <p class="sub"><span class="dot"></span>최종 업데이트 <b>2026-12-03 20:10</b> · 장원 님 전용</p>
+  <p class="sub"><span class="dot"></span>최종 업데이트 <b>2026-12-04 06:35</b> · 장원 님 전용</p>
   <nav class="quick" aria-label="바로가기">
     <a href="#income">💰 부수입</a>
     <a href="#today">📅 일정</a>
@@ -319,8 +372,8 @@
         <div class="v">130,000원 <em>43.3%</em></div>
       </div>
       <div class="stat">
-        <div class="k">12/3 신규 신청</div>
-        <div class="v">13건 <em>무료 · 원고료 5만P</em></div>
+        <div class="k">12/4 신규 신청</div>
+        <div class="v">28건 <em>포포몬 17 · 레뷰 11</em></div>
       </div>
     </div>
 
@@ -343,22 +396,6 @@
   <section class="card" id="today">
     <h2>📅 오늘 일정 &amp; 다가오는 D-Day <span class="tag">12월</span></h2>
     <ul class="list" id="sched">
-      <li class="item" data-date="2026-12-03T09:00">
-        <div class="date"><div class="d">3</div><div class="w">목</div></div>
-        <div class="body">
-          <div class="title">🍻 예산파트 회식</div>
-          <div class="meta">종일 · 오늘은 체험단 방문 없음</div>
-        </div>
-        <span class="dday"></span>
-      </li>
-      <li class="item" data-date="2026-12-03T23:00">
-        <div class="date"><div class="d">3</div><div class="w">목</div></div>
-        <div class="body">
-          <div class="title">📄 대웅제약 · 롯데바이오로직스 R&amp;D 서류 마감 <span class="badge urgent">오늘</span></div>
-          <div class="meta">대웅 용인 포곡 / 롯데 인천 연수 · 롯데 23:00까지</div>
-        </div>
-        <span class="dday"></span>
-      </li>
       <li class="item" data-date="2026-12-04T21:00">
         <div class="date"><div class="d">4</div><div class="w">금</div></div>
         <div class="body">
@@ -472,43 +509,112 @@
         <span class="dday"></span>
       </li>
     </ul>
-    <p class="note"><b>오늘(12/3)</b> 롯데바이오로직스 23:00 서류 마감이 마지막 일정이에요. 12/4 21:00 야화 방문 뒤 <b>12/5 리뷰 제출</b>이 가장 급하고, 12/6은 예배(14:00) 후 16:00 타임리스커피 예약 완료. 케이아이온(12/6 마감)은 연장 답을 기다리는 중이고, 운화로(리뷰 12/23)는 아직 방문일 미정 — 2~3일 전 네이버 예약 필수.</p></section>
+    <p class="note"><b>오늘(12/4)</b> 21:00 야화 혼술바 방문 → <b>12/5까지 리뷰 제출</b>이 가장 급해요. 12/6은 예배(14:00) 후 16:00 타임리스커피, 12/8 18:30 로스터버거 · 12/10 강호식당 · 12/12 고매마루 · 12/17 소담골(네이버 예약 확정)까지 예약 완료. 케이아이온(12/6 마감)은 연장 답 대기, 운화로(리뷰 12/23)는 방문일 미정 — 2~3일 전 네이버 예약 필수.</p></section>
 
   <!-- 3. 체험단 플랫폼별 현황 -->
   <section class="card" id="platforms">
     <h2>🎁 체험단 플랫폼별 현황 <span class="tag">17곳 + 무신사</span></h2>
-    <div class="pf-sum">
-      <div><div class="k">선정·당첨</div><div class="v">11건</div></div>
-      <div><div class="k">12/3 신규 신청</div><div class="v">13건</div></div>
-      <div><div class="k">블로커</div><div class="v">1곳</div></div>
+    <div class="kpi4" aria-label="체험단 요약">
+      <div class="kp"><div class="v">11</div><div class="k">전체</div><div class="s">선정·당첨</div></div>
+      <div class="kp"><div class="v">10</div><div class="k">진행중</div><div class="s">방문·리뷰 전</div></div>
+      <div class="kp"><div class="v">1</div><div class="k">완료</div><div class="s">참여 취소</div></div>
+      <div class="kp hot"><div class="v">1</div><div class="k">7일 내 마감</div><div class="s">야화 12/5</div></div>
     </div>
 
-    <div class="pf"><div class="pnm">포포몬</div><div class="pnd">선정 4 · <b>야화 12/5 제출</b> · 케이아이온 15만 상당(12/6 마감·연장 협의) · 기자단 인테리어 14,000원 · 신규 4곳(메밀단편·크레이지버거·하이보·방이옥)</div><span class="badge done">선정 4</span></div>
-    <div class="pf"><div class="pnm">강남맛집</div><div class="pnd"><b>소담골</b> 12/17·리뷰 12/23 · <b>타임리스</b> 12/6 16:00·리뷰 12/22 · <b>운화로</b> 리뷰 12/23 · 마시떡 발표 12/4 · 황해식당 5,000P 12/8</div><span class="badge done">선정 6</span></div>
+    <div class="appbar">
+      <button class="appbtn" type="button" id="appBtn" aria-expanded="false" aria-controls="appPanel">
+        <span class="al">신청 현황</span><span class="ac">93</span><span class="au">건</span><span class="cv" aria-hidden="true">▾</span>
+      </button>
+      <div class="apptoday"><span>오늘</span><b>28</b><span>건</span></div>
+    </div>
+
+    <div class="apppanel" id="appPanel" hidden>
+      <div class="ap-hd"><span>12월 신규 신청 <b>93</b>건</span><span class="ap-sub">12/01~12/04 · 신청완료 확인분</span></div>
+      <div class="ap-days">
+        <div><span>12/01</span><b>31</b></div>
+        <div><span>12/02</span><b>21</b></div>
+        <div><span>12/03</span><b>13</b></div>
+        <div class="on"><span>12/04</span><b>28</b></div>
+      </div>
+      <div class="ap-plat">
+        <div><span>포포몬</span><b>24</b></div>
+        <div><span>클라우드리뷰</span><b>14</b></div>
+        <div><span>레뷰</span><b>13</b></div>
+        <div><span>미블</span><b>13</b></div>
+        <div><span>강남맛집</span><b>6</b></div>
+        <div><span>체리뷰</span><b>5</b></div>
+        <div><span>리뷰플레이스</span><b>4</b></div>
+        <div><span>택배의여왕</span><b>3</b></div>
+        <div><span>리뷰노트</span><b>2</b></div>
+        <div><span>아싸뷰</span><b>2</b></div>
+        <div><span>모두의체험단</span><b>2</b></div>
+        <div><span>리얼리뷰</span><b>2</b></div>
+        <div><span>디너의여왕</span><b>1</b></div>
+        <div><span>어디야</span><b>1</b></div>
+        <div><span>서울오빠</span><b>1</b></div>
+      </div>
+      <details class="ap-today">
+        <summary>오늘(12/4) 신청 28건 자세히</summary>
+        <ul class="ap-list">
+          <li><span class="p">포포몬</span><span class="t">청하흑염소 흑염소진액 3포<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">미네락600 430ml 1박스<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">부산 미주스 샐러드·샌드위치·주스 세트<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">부산 미주스 도시락 세트(별도 캠페인)<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">원웨이 세이프 치석제거기 V5<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">모카리움 목화솜 침구세트(60만원 상당)<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">프로게이너 프로TEN 모카초코<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">가든샐러드 5만원 상당<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">원웨이 전동칫솔 V1<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">에어포드 족저근막 깔창<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">호의 모란 액자 A2~A4<em>1차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">카시오 계산기 MS-20YC<em>1차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">지데빌 인체공학 키보드<em>1차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">오타마톤 산타 디럭스 전자악기<em>1차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">벌툰 보정동카페거리점(3.4만 상당)<em>2차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">장수천한방민물장어 신갈점(5만 상당)<em>2차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">제주도니탄 본점 흑돼지(5만 상당)<em>2차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">하노이별 김량장점(3만 상당)<em>2차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">양식 합니다 냉삼 2인+사이드+주류<em>2차</em></span></li>
+          <li><span class="p">포포몬</span><span class="t">또르르타코야끼&amp;꽈배기 · 동백동 도보 5분<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">득댐바 그래놀라바 2종<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">해농 냉동 새우머리 4봉<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">일품양평해장국 밀키트 2종<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">한성기업 도이치부어스트헨 A<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">N.01 마라치즈 크래커<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">이담 물걸레 청소포<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">강한방 간의신<em>2차</em></span></li>
+          <li><span class="p">레뷰</span><span class="t">레빈트 드립백 커피 거치대<em>2차</em></span></li>
+        </ul>
+      </details>
+      <p class="ap-note"><b>집계 기준</b> 12월 들어 자동 탐색 회차에서 실제 '신청완료' 화면으로 확인한 건만 셌어요(11월 누적·플랫폼 마이페이지 잔여 대기 건수는 빼고). 오늘 28건 = 1차 14건(포포몬 11·레뷰 3) + 2차 14건(포포몬 6·레뷰 8), 전부 무료·본인구매 0.</p>
+    </div>
+
+    <div class="pf"><div class="pnm">포포몬</div><div class="pnd">선정 4 · <b>야화 12/5 제출</b> · 케이아이온 15만 상당(12/6 마감·연장 협의) · <b>12/4 신규 17건</b>(벌툰·장수천장어·제주도니탄·하노이별·양식합니다·또르르 등)</div><span class="badge done">선정 4</span></div>
+    <div class="pf"><div class="pnm">강남맛집</div><div class="pnd"><b>소담골</b> 12/17·리뷰 12/23 · <b>타임리스</b> 12/6 16:00·리뷰 12/22 · <b>운화로</b> 리뷰 12/23 · 마시떡 결과 확인 필요(12/4 발표) · 황해식당 5,000P 12/8</div><span class="badge done">선정 6</span></div>
     <div class="pf"><div class="pnm">무신사 <small>앱 전용</small></div><div class="pnd">테노 조거팬츠 <b>12/3 발송</b> · 리뷰 12/5~19 · 신규 8건 원탭 응모 대기</div><span class="badge done">당첨 1</span></div>
     <div class="pf"><div class="pnm">리뷰노트</div><div class="pnd">일성·뻘낙지 2건 신청 · 발표 12/13 · 대기 10</div><span class="badge">대기 10</span></div>
     <div class="pf"><div class="pnm">리뷰플레이스</div><div class="pnd">신청 15건 전부 발표 전 · 기자단 예스폼·씨티미디어 1만P 후보</div><span class="badge">대기 15</span></div>
-    <div class="pf"><div class="pnm">클라우드리뷰</div><div class="pnd">재로그인 복구 · 신규 3건(곤드레밥·장어도시락·한우 코스) · 페이백 318건 제외</div><span class="badge done">신규 3</span></div>
+    <div class="pf"><div class="pnm">클라우드리뷰</div><div class="pnd">네이버 보안문자로 12/4 신청 불가 · 12/3 3건(곤드레밥·장어도시락·한우 코스) · 페이백 318건 제외</div><span class="badge wait">보안문자</span></div>
     <div class="pf"><div class="pnm">체리뷰</div><div class="pnd">기본 배송지 저장 완료 · 제품은 프리미어 전용이라 막힘 · 신청 14 대기</div><span class="badge">신청 14</span></div>
     <div class="pf"><div class="pnm">디너의여왕</div><div class="pnd">숲정이 딸기 30구 · 발표 12/3 저녁 · 결과 확인 필요</div><span class="badge wait">결과 확인</span></div>
     <div class="pf"><div class="pnm">택배의여왕</div><div class="pnd">가습기 히터 12/8 · 유기농 잡곡 12/7 · 건조기 퍼퓸시트 12/9</div><span class="badge">신청 3</span></div>
-    <div class="pf"><div class="pnm">미블</div><div class="pnd">화양 구이권 · <b>발표 12/4</b> · 인스타 채널 미등록</div><span class="badge">발표 D-1</span></div>
+    <div class="pf"><div class="pnm">미블</div><div class="pnd">화양 구이권 · <b>12/4 발표 결과 확인 필요</b> · 인스타 채널 미등록</div><span class="badge wait">결과 확인</span></div>
     <div class="pf"><div class="pnm">어디야</div><div class="pnd">옴스커크 3차 카페대관 · 리뷰어 발표 12/10 · 로그인 미확보</div><span class="badge">신청 1</span></div>
     <div class="pf"><div class="pnm">서울오빠</div><div class="pnd">더타코부스 수지 · 규슈 낫또 기신청 · 근거리 신규 없음</div><span class="badge">신청 1</span></div>
     <div class="pf"><div class="pnm">더먹자</div><div class="pnd">수원·동탄 맛집 5건 · 택이네조개전골 기신청</div><span class="badge">신청 5</span></div>
-    <div class="pf"><div class="pnm">레뷰</div><div class="pnd">기자단 카닥 3만P · 게티이미지뱅크 1만P 신청 · DJI 대여 0건</div><span class="badge done">신규 2</span></div>
+    <div class="pf"><div class="pnm">레뷰</div><div class="pnd">기자단 카닥 3만P · 게티이미지뱅크 1만P · <b>12/4 제품 11건 신규</b>(그래놀라바·새우머리·밀키트·소시지 등) · DJI 대여 0건</div><span class="badge done">신규 13</span></div>
     <div class="pf"><div class="pnm">리얼리뷰</div><div class="pnd">윅스 기자단 1만P 신청 · 구매형 캠페인은 제외</div><span class="badge done">신규 1</span></div>
     <div class="pf"><div class="pnm">아싸뷰</div><div class="pnd">PEEPS 더플백 신청 · 근거리 무료 방문형 없음</div><span class="badge">신청 1</span></div>
     <div class="pf"><div class="pnm">모두의체험단</div><div class="pnd">진카츠·만년닭강정 신청 · 모달은 본문 클릭→End→Tab 우회</div><span class="badge done">신규 2</span></div>
     <div class="pf"><div class="pnm">데일리뷰</div><div class="pnd">네이버 로그인 콜백 정지 · 한 회차 더 시도 후 제외 판정 · 신청 8/선정 0</div><span class="badge wait">블로커</span></div>
 
-    <p class="note"><b>기준</b> 12/3 새벽 자동 탐색 + 08:30 일일 보고 + 08:51 마시떡 신청 + 낮 케이아이온 선정. 선정·당첨 11 = 포포몬 4(케이아이온 포함) · 강남맛집 6(금황옻닭 참여중지 포함) · 무신사 1. 블로커 1곳은 데일리뷰 로그인. 무신사는 앱 전용이라 앱 화면·원탭 링크로만 갱신돼요.</p>
+    <p class="note"><b>기준</b> 12/4 새벽 1·2차 자동 탐색에서 <b>신규 신청 28건</b>(포포몬 17·레뷰 11), 신규 당첨 0. 선정·당첨 11 = 포포몬 4(케이아이온 포함) · 강남맛집 6(금황옻닭 참여 취소 포함) · 무신사 1. 블로커는 네이버 통합로그인 보안문자(클라우드리뷰·강남맛집·택배의여왕·디너의여왕)와 데일리뷰 로그인. 무신사는 앱 전용이라 앱 화면·원탭 링크로만 갱신돼요.</p>
   </section>
 
   <!-- 4. 챙길 일 -->
   <section class="card" id="todo">
     <h2>✅ 장원 님이 챙길 일 <span class="tag" id="todoTag">13건</span></h2>
-        <div class="todo"><div class="ic">🍲</div><div class="tx">소담골 본점 예약 <small>12/17(목) 19:00 · 문자 예약 보냄 → 답 대기 · 리뷰 12/23</small></div><span class="badge wait">답 대기</span></div>
+        <div class="todo"><div class="ic">🍲</div><div class="tx">소담골 본점 방문 → 리뷰 <small>12/17(목) 19:00 네이버 예약 확정(결제 0원) · 리뷰 12/23 · 사진 15장·1,000자</small></div><span class="badge done">예약 확정</span></div>
     <div class="todo"><div class="ic">🍶</div><div class="tx">야화 혼술바 방문 → 리뷰 제출 <small>12/4 21:00 방문 · 12/5까지 인스타 + 블로그 제출</small></div><span class="badge urgent">12/5</span></div>
     <div class="todo"><div class="ic">🍽️</div><div class="tx">운화로 방문 예약 <small>3만원(2인) · 금·토 불가 · 평일 19시대 · 2~3일 전 네이버 예약('블로그') · 리뷰 12/23</small></div><span class="badge urgent">예약</span></div>
     <div class="todo"><div class="ic">🎬</div><div class="tx">클립챌린지 1주차 마무리 <small>동영상 3/3 완료 · 게시물 3/5 → 남은 2건 12/7까지</small></div><span class="badge">영상 2건</span></div>
@@ -634,7 +740,7 @@
 
 <footer>
   <div class="stamp">🤖 김비서가 매일 아침 자동 업데이트</div>
-  <p style="margin:8px 0 0">부수입 목표 30만 원 · 최종 업데이트 2026-12-03 20:10 KST</p>
+  <p style="margin:8px 0 0">부수입 목표 30만 원 · 최종 업데이트 2026-12-04 06:35 KST</p>
 </footer>
 
 <div class="install" id="installBar">
@@ -669,6 +775,19 @@
   // ── 프로그레스 바 ─────────────────────────
   var pct = Math.min(100, 308840 / 300000 * 100);
   setTimeout(function(){ document.getElementById('bar').style.width = pct.toFixed(1) + '%'; }, 120);
+
+  // ── 신청 현황 펼치기 ────────────────────
+  (function(){
+    var btn = document.getElementById('appBtn');
+    var panel = document.getElementById('appPanel');
+    if (!btn || !panel) return;
+    btn.addEventListener('click', function(){
+      var open = panel.hasAttribute('hidden');
+      if (open) { panel.removeAttribute('hidden'); }
+      else { panel.setAttribute('hidden', ''); }
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
 
   // ── D-day 계산 ────────────────────────────
   function startOfDay(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
