@@ -15,8 +15,8 @@ manifest.json         PWA 앱 정보 (이름·아이콘·standalone)
 sw.js                 서비스 워커 (캐시)
 icons/                앱 아이콘 (192·512·maskable·apple-touch)
 make_icons.py         아이콘 재생성 스크립트 (Pillow)
-_headers              Netlify 보안 헤더 (noindex 포함)
-netlify.toml          Netlify 배포 설정
+_headers              보안 헤더 (noindex 포함)
+netlify.toml          Netlify 배포 설정 (더 이상 사용하지 않음 · 기록용)
 robots.txt            검색엔진 수집 차단
 404.html              없는 주소로 들어오면 현황판으로 이동
 ```
@@ -45,12 +45,14 @@ robots.txt            검색엔진 수집 차단
 2. **Settings → Pages → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**
 3. 1~2분 뒤 `https://shrns44-bit.github.io/kimbiseo-dashboard/` 접속
 
-### B. Netlify (GitHub 연결 자동 배포)
+### B. Cloudflare Pages (GitHub 연결 자동 배포) — 현재 사용 중
 
-1. [app.netlify.com](https://app.netlify.com) → **Add new site → Import an existing project → GitHub**
-2. `kimbiseo-dashboard` 선택 → Build command 없음, Publish directory `/`
-3. 배포 후 나오는 `https://<이름>.netlify.app` 주소 사용
-4. Git에 푸시할 때마다 자동 재배포
+- 주소: **https://kimbiseo-dashboard.pages.dev**
+- Cloudflare 계정 `shrns44@gmail.com` (계정 ID `aec6e531b90e5d583fa0420b1096e956`) → Workers & Pages → `kimbiseo-dashboard`
+- 소스 저장소 `shrns44-bit/-` · Production branch `main` · Framework preset `None` · Build command 없음 · Build output directory `/`
+- `main`에 푸시할 때마다 자동 빌드·배포됩니다(1~2분). 같은 저장소의 `office/`는 `jangwon-office` Worker가 따로 배포하며, 이 Pages 프로젝트는 저장소 전체를 정적 파일로 올립니다.
+
+> Netlify는 2026-12 무료 크레딧 소진으로 사용을 멈췄습니다. `netlify.toml`은 기록용으로만 남겨 둡니다.
 
 ## 폰에 앱처럼 설치
 
