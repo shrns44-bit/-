@@ -14,6 +14,7 @@ index.html            현황판 본문 (CSS·JS 인라인, 단일 파일)
 manifest.json         PWA 앱 정보 (이름·아이콘·standalone)
 sw.js                 서비스 워커 (캐시)
 icons/                앱 아이콘 (192·512·maskable·apple-touch)
+functions/_middleware.js  비밀번호(Basic 인증) 잠금 — 아이디·비밀번호는 Pages 환경변수 DASH_USER/DASH_PASS
 make_icons.py         아이콘 재생성 스크립트 (Pillow)
 _headers              보안 헤더 (noindex 포함)
 netlify.toml          Netlify 배포 설정 (더 이상 사용하지 않음 · 기록용)
@@ -53,6 +54,13 @@ robots.txt            검색엔진 수집 차단
 - `main`에 푸시할 때마다 자동 빌드·배포됩니다(1~2분). 같은 저장소의 `office/`는 `jangwon-office` Worker가 따로 배포하며, 이 Pages 프로젝트는 저장소 전체를 정적 파일로 올립니다.
 
 > Netlify는 2026-12 무료 크레딧 소진으로 사용을 멈췄습니다. `netlify.toml`은 기록용으로만 남겨 둡니다.
+
+### C. 접근 잠금 (본인만 보기)
+
+- `functions/_middleware.js`가 모든 요청을 **HTTP Basic 인증**으로 가로막아, 아이디·비밀번호를 모르면 401로 막힙니다(프리뷰 배포 `*.kimbiseo-dashboard.pages.dev` 포함).
+- 아이디는 Pages 환경변수 `DASH_USER`, 비밀번호는 암호화된 `DASH_PASS`(`secret_text`)에 있습니다. **비밀번호는 저장소에 넣지 않습니다.**
+- 비밀번호를 바꾸려면 Cloudflare → Workers & Pages → `kimbiseo-dashboard` → Settings → Variables and Secrets에서 `DASH_PASS`만 수정하면 됩니다(재배포 필요 없음).
+- 환경변수가 비어 있으면 실수로 공개되지 않도록 503으로 막습니다.
 
 ## 폰에 앱처럼 설치
 
