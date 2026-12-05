@@ -48,7 +48,7 @@ robots.txt            검색엔진 수집 차단
 ### B. Cloudflare Pages (GitHub 연결 자동 배포) — 현재 사용 중
 
 - 주소: **https://kimbiseo-dashboard.pages.dev**
-- Cloudflare 계정 `shrns44@gmail.com` (계정 ID `aec6e531b90e5d583fa0420b1096e956`) → Workers & Pages → `kimbiseo-dashboard`
+- Cloudflare 대시보드 → Workers & Pages → `kimbiseo-dashboard` 프로젝트(계정 소유자만 관리)
 - 소스 저장소 `shrns44-bit/-` · Production branch `main` · Framework preset `None` · Build command 없음 · Build output directory `/`
 - `main`에 푸시할 때마다 자동 빌드·배포됩니다(1~2분). 같은 저장소의 `office/`는 `jangwon-office` Worker가 따로 배포하며, 이 Pages 프로젝트는 저장소 전체를 정적 파일로 올립니다.
 
