@@ -1,0 +1,34 @@
+{
+  "title": "DB손해보험 긴급견인 후기 | 비 오는 토요일 밤, 셀토스 엔진 경고등으로 견인된 날",
+  "blog": "https://blog.naver.com/rgo369",
+  "date": "2026-12-06",
+  "event": "2026-12-05(토) 22:07~23:00 DB손해보험 자동차보험 긴급출동 고장견인",
+  "vehicle": "2021년식 기아 셀토스, 115,206km",
+  "thumbnail": "00-thumbnail.png",
+  "article": "article.txt",
+  "images": [
+    {"order": 1, "file": "01-db-notice.jpg", "desc": "DB손해보험 알림톡 접수 안내 (접수번호·문의전화 가림)"},
+    {"order": 2, "file": "02-rear-loading-night.jpg", "desc": "평판 트럭에 차를 올리는 중 (번호판 가림)"},
+    {"order": 3, "file": "03-service-sticker.jpg", "desc": "트럭 뒷면 '고장·사고 보험 출동서비스' 스티커"},
+    {"order": 4, "file": "04-flatbed-night.jpg", "desc": "비 오는 밤, 트럭 위에 실려 이동"},
+    {"order": 5, "file": "05-cab-rain.jpg", "desc": "트럭 조수석에서 본 빗방울 맺힌 창"},
+    {"order": 6, "file": "06-symptom-check.png", "desc": "도표 — 경고등 상황별 운행 판단 기준"},
+    {"order": 7, "file": "07-ignition-parts.png", "desc": "도표 — 점화계통 점검 순서(코일·플러그·센서)"},
+    {"order": 8, "file": "08-apartment-rear.jpg", "desc": "아파트 앞, 트럭 위에 실린 채 (번호판 가림)"},
+    {"order": 9, "file": "09-apartment-side.jpg", "desc": "아파트 앞 측면 (번호판 가림)"},
+    {"order": 10, "file": "10-flatbed-side.jpg", "desc": "아파트 앞 옆모습 (건물 동 표시 가림)"},
+    {"order": 11, "file": "11-odometer.jpg", "desc": "계기판 115,206km · 주행가능거리 260km"}
+  ],
+  "masked": [
+    "차량 번호판 323거8024 (02, 08, 09 — 픽셀 모자이크)",
+    "DB손해보험 접수번호 2650973690 (01 — 단색 가림)",
+    "출동기사 문의전화 01071492037 (01 — 단색 가림)",
+    "아파트 건물 동 표시 및 트럭 측면 스티커 (10 — 모자이크)"
+  ],
+  "excluded": [
+    "1000337066-*.jpg, 1000337126-*.jpg (삼성 원태인 선수 성적 캡처 — 실수로 섞인 사진, 사용 금지)",
+    "1000337067-*.jpg (기사님 얼굴이 나와 제외)"
+  ],
+  "tags": ["#DB손해보험긴급견인", "#긴급견인후기", "#셀토스엔진경고등", "#기아셀토스", "#자동차긴급출동", "#엔진경고등", "#점화플러그", "#점화코일", "#셀토스정비", "#동백동"],
+  "publisher_note": "article.txt의 [사진 NN] 표시 위치에 같은 번호의 이미지를 순서대로 넣고, 문단 줄바꿈을 그대로 유지. 대표이미지는 00-thumbnail.png."
+}
