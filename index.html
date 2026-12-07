@@ -332,6 +332,32 @@
     .stk .ch{width:56px}
   }
   @media (prefers-reduced-motion:reduce){ .bar > i{transition:none} html{scroll-behavior:auto} }
+
+  /* ---------- 담당자 배지 (인스팅트 · 키링 · 피클) ---------- */
+  .ow{display:inline-block;font-style:normal;font-size:9px;font-weight:900;line-height:1.55;
+    letter-spacing:-.2px;border-radius:5px;padding:0 4px;white-space:nowrap;vertical-align:1px}
+  .ow.inst{background:#F3E8FF;color:#7C3AED}
+  .ow.keyr{background:#E0F2FE;color:#0369A1}
+  .ow.pick{background:#FFF0E0;color:#C2410C}
+  
+  html[data-theme="dark"] .ow.inst{background:#2E1B45;color:#C4A6FF}
+  html[data-theme="dark"] .ow.keyr{background:#0E2A3E;color:#7DD3FC}
+  html[data-theme="dark"] .ow.pick{background:#3A2513;color:#FDBA74}
+  html[data-theme="dark"] .ap-list .p.inst{color:#C4A6FF}
+  html[data-theme="dark"] .ap-list .p.keyr{color:#7DD3FC}
+  html[data-theme="dark"] .ap-list .p.pick{color:#FDBA74}
+
+  .pl-legend{display:flex;flex-wrap:wrap;align-items:center;gap:5px 9px;margin:-1px 0 11px;
+    font-size:10.5px;font-weight:600;color:var(--muted);line-height:1.5}
+  .pl-legend .pl-g{display:inline-flex;align-items:center;gap:4px;min-width:0}
+  .pf .pnm .ow{display:block;width:max-content;margin:3px 0 0}
+  .ap-plat > div > .ow{flex:none;margin-left:2px}
+  .ap-list .p{flex:0 0 56px}
+  .ap-list .p::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;
+    margin-right:4px;vertical-align:1px;background:currentColor;opacity:.55}
+  .ap-list .p.inst{color:#7C3AED}
+  .ap-list .p.keyr{color:#0369A1}
+  .ap-list .p.pick{color:#C2410C}
 </style>
 </head>
 <body>
@@ -578,6 +604,7 @@
   <!-- 3. 체험단 플랫폼별 현황 -->
   <section class="card" id="platforms">
     <h2>🎁 체험단 플랫폼별 현황 <span class="tag">19곳 + 무신사</span></h2>
+    <p class="pl-legend"><span class="pl-g"><span class="ow inst">인스팅트</span>강남맛집</span><span class="pl-g"><span class="ow keyr">키링</span>클라우드리뷰·리얼리뷰·더먹자·어디야·서울오빠·파블로·블로그동스쿨·카카오 선물하기</span><span class="pl-g"><span class="ow pick">피클</span>그 외 나머지</span></p>
     <div class="kpi4" aria-label="체험단 요약">
       <div class="kp"><div class="v">15</div><div class="k">전체</div><div class="s">선정·당첨</div></div>
       <div class="kp"><div class="v">13</div><div class="k">진행중</div><div class="s">방문·리뷰 전</div></div>
@@ -605,319 +632,319 @@
         <div class="on"><span>12/08</span><b>35</b></div>
       </div>
       <div class="ap-plat">
-        <div><span>레뷰</span><b>38</b></div>
-        <div><span>포포몬</span><b>59</b></div>
-        <div><span>디너의여왕</span><b>32</b></div>
-        <div><span>리뷰노트</span><b>25</b></div>
-        <div><span>클라우드리뷰</span><b>24</b></div>
-        <div><span>미블</span><b>13</b></div>
-        <div><span>리얼리뷰</span><b>12</b></div>
-        <div><span>아싸뷰</span><b>9</b></div>
-        <div><span>체리뷰</span><b>9</b></div>
-        <div><span>강남맛집</span><b>41</b></div>
-        <div><span>리뷰플레이스</span><b>8</b></div>
-        <div><span>택배의여왕</span><b>4</b></div>
-        <div><span>어디야</span><b>3</b></div>
-        <div><span>모두의체험단</span><b>2</b></div>
-        <div><span>CJ온스타일</span><b>2</b></div>
-        <div><span>서울오빠</span><b>2</b></div>
-        <div><span>블로그동스쿨</span><b>2</b></div>
+        <div><span>레뷰</span><i class="ow pick">피클</i><b>38</b></div>
+        <div><span>포포몬</span><i class="ow pick">피클</i><b>59</b></div>
+        <div><span>디너의여왕</span><i class="ow pick">피클</i><b>32</b></div>
+        <div><span>리뷰노트</span><i class="ow pick">피클</i><b>25</b></div>
+        <div><span>클라우드리뷰</span><i class="ow keyr">키링</i><b>24</b></div>
+        <div><span>미블</span><i class="ow pick">피클</i><b>13</b></div>
+        <div><span>리얼리뷰</span><i class="ow keyr">키링</i><b>12</b></div>
+        <div><span>아싸뷰</span><i class="ow pick">피클</i><b>9</b></div>
+        <div><span>체리뷰</span><i class="ow pick">피클</i><b>9</b></div>
+        <div><span>강남맛집</span><i class="ow inst">인스팅트</i><b>41</b></div>
+        <div><span>리뷰플레이스</span><i class="ow pick">피클</i><b>8</b></div>
+        <div><span>택배의여왕</span><i class="ow pick">피클</i><b>4</b></div>
+        <div><span>어디야</span><i class="ow keyr">키링</i><b>3</b></div>
+        <div><span>모두의체험단</span><i class="ow pick">피클</i><b>2</b></div>
+        <div><span>CJ온스타일</span><i class="ow pick">피클</i><b>2</b></div>
+        <div><span>서울오빠</span><i class="ow keyr">키링</i><b>2</b></div>
+        <div><span>블로그동스쿨</span><i class="ow keyr">키링</i><b>2</b></div>
       </div>
       <details class="ap-today" open>
         <summary>12/8 강남맛집 35건 자세히 (인스팅트)</summary>
         <ul class="ap-list">
-          <li><span class="p">강남맛집</span><span class="t">스시율<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">숯토리 보정카페거리점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">숯불 LA갈비양념<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">알알이하우스<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">까르보가든<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">라플람<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">마시떡<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">용인오복순대 2호점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">담찬<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">장터풍경<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">부잣집설렁탕 본점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">숯토리 수지구청점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">대패미가 수지점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">사조참치 수지점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">벌툰 파리지앵 기흥구청점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">브런치빈 기흥구청점<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">죠죠 기흥 롯데아울렛<em>용인</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">유메노키친<em>분당</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">뼈에반한 감자탕<em>분당</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">마포갈비<em>분당</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">1978 김치집<em>분당</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">베이크더문<em>분당</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">올탑스터디카페 수지점<em>체험</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">약손명인 통증관리<em>체험</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">골프존파크 동천<em>체험</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">D300 골프아카데미<em>체험</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">꽃뜰에보나 클래스<em>체험</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">다이슨 가습공기청정기 PH2<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">롯데상품권 30만원<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">보르딘 콜드브루<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">붓포 토너세럼<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">마이포카페 크런치<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">통큰장어 초벌장어<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">드림허니 홍삼꿀<em>택배</em></span></li>
-          <li><span class="p">강남맛집</span><span class="t">수지담 수제 맛간장<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">스시율<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">숯토리 보정카페거리점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">숯불 LA갈비양념<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">알알이하우스<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">까르보가든<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">라플람<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">마시떡<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">용인오복순대 2호점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">담찬<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">장터풍경<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">부잣집설렁탕 본점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">숯토리 수지구청점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">대패미가 수지점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">사조참치 수지점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">벌툰 파리지앵 기흥구청점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">브런치빈 기흥구청점<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">죠죠 기흥 롯데아울렛<em>용인</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">유메노키친<em>분당</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">뼈에반한 감자탕<em>분당</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">마포갈비<em>분당</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">1978 김치집<em>분당</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">베이크더문<em>분당</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">올탑스터디카페 수지점<em>체험</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">약손명인 통증관리<em>체험</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">골프존파크 동천<em>체험</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">D300 골프아카데미<em>체험</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">꽃뜰에보나 클래스<em>체험</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">다이슨 가습공기청정기 PH2<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">롯데상품권 30만원<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">보르딘 콜드브루<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">붓포 토너세럼<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">마이포카페 크런치<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">통큰장어 초벌장어<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">드림허니 홍삼꿀<em>택배</em></span></li>
+          <li><span class="p inst">강남맛집</span><span class="t">수지담 수제 맛간장<em>택배</em></span></li>
         </ul>
       </details>
       <details class="ap-today">
         <summary>12/7 신청 47건 자세히 (피클)</summary>
         <ul class="ap-list">
-          <li><span class="p">포포몬</span><span class="t">호랑이키친 해장냉면·샤브칼국수·곶감떡볶이<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">오름주가 크리스마스 딸기와인 375ml<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">미네락600 430ml 1박스<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[용인] 방이옥 용인수지점 10만 상당(영수증리뷰)<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">고담촌 홍강 프리미엄 선물세트<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">비너스로즈 로즈오일 Body &amp; Breath<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">워너쉬 비움크런치<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">웰빙한끼샐러드 샐러드·야샐김밥·스프<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">울아빠짜장 짬뽕밀키트 550g 2팩<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">가든샐러드 5만 상당<em>오전</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[수원] 차돌풍 망포점 냉삼 3인분 4.1만<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">프로즌 원팩낙곱새 밀키트<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">프로즌 가문새감바스<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">프로즌 화덕브레드 파누오쪼<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">사유제과 에그타르트<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[숙소] 소란캠프 기자단 10,000P<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[숙소] 판타스틱캠프닉 기자단 10,000P<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">비단꽃내음 기자단 10,000P<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[숙소] 마녀의언덕 기자단 10,000P<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[숙소] 별찌펜션 기자단 10,000P<em>08:00</em></span></li>
-          <li><span class="p">리뷰플레이스</span><span class="t">[기자단] 앤딩스터디카페 용인신갈점 10,000P<em>08:00</em></span></li>
-          <li><span class="p">리뷰플레이스</span><span class="t">동탄롯데백화점 소머드 팝업 30,000P(방문형)<em>08:00</em></span></li>
-          <li><span class="p">리뷰플레이스</span><span class="t">청인 생강발효진액 30포<em>08:00</em></span></li>
-          <li><span class="p">리뷰플레이스</span><span class="t">엄공 하이라이트 전기히터(15만 상당)<em>08:00</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[재택] 오텐지 제주 노지감귤 5kg<em>08:00</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">기자단모집 블로그+클립 6,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">숏폼 구인구직 블로그+클립 10,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">포포몬 서비스 후기 5,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">김해고용복지플러스센터 8,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">거창산림레포츠파크 5,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">칼란영어학원 5,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">휴대폰할인마트 3,000P<em>잔여</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">모몽58펜션 10,000P<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">살살녹소 오산점 원고료 3,000원<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">온기정 아이파크몰 원고료 3,000원<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">카페안민관 쌀휘낭시에<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">황금잉어빵<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">감미로이 스틱초콜릿 4박스<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">소깨비 한우곰탕 2팩<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">소깨비 한우곱창+대창<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">가든잇 원터치트리 180cm<em>잔여</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">프림농원 제주감귤 3kg<em>잔여</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">에스월남쌈 샤브샤브 밀키트<em>잔여</em></span></li>
-          <li><span class="p">리뷰플레이스</span><span class="t">소이너리 콩물두유 15팩<em>잔여</em></span></li>
-          <li><span class="p">리뷰플레이스</span><span class="t">청미특미 신동진쌀 5kg<em>잔여</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">막스앤소파 용인쇼룸 100,000P(릴스)<em>10:0x</em></span></li>
-          <li><span class="p">미블</span><span class="t">동탄 온비프 10만원 이용권<em>10:0x</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">호랑이키친 해장냉면·샤브칼국수·곶감떡볶이<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">오름주가 크리스마스 딸기와인 375ml<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">미네락600 430ml 1박스<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[용인] 방이옥 용인수지점 10만 상당(영수증리뷰)<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">고담촌 홍강 프리미엄 선물세트<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">비너스로즈 로즈오일 Body &amp; Breath<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">워너쉬 비움크런치<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">웰빙한끼샐러드 샐러드·야샐김밥·스프<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">울아빠짜장 짬뽕밀키트 550g 2팩<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">가든샐러드 5만 상당<em>오전</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[수원] 차돌풍 망포점 냉삼 3인분 4.1만<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">프로즌 원팩낙곱새 밀키트<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">프로즌 가문새감바스<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">프로즌 화덕브레드 파누오쪼<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">사유제과 에그타르트<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[숙소] 소란캠프 기자단 10,000P<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[숙소] 판타스틱캠프닉 기자단 10,000P<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">비단꽃내음 기자단 10,000P<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[숙소] 마녀의언덕 기자단 10,000P<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[숙소] 별찌펜션 기자단 10,000P<em>08:00</em></span></li>
+          <li><span class="p pick">리뷰플레이스</span><span class="t">[기자단] 앤딩스터디카페 용인신갈점 10,000P<em>08:00</em></span></li>
+          <li><span class="p pick">리뷰플레이스</span><span class="t">동탄롯데백화점 소머드 팝업 30,000P(방문형)<em>08:00</em></span></li>
+          <li><span class="p pick">리뷰플레이스</span><span class="t">청인 생강발효진액 30포<em>08:00</em></span></li>
+          <li><span class="p pick">리뷰플레이스</span><span class="t">엄공 하이라이트 전기히터(15만 상당)<em>08:00</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[재택] 오텐지 제주 노지감귤 5kg<em>08:00</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">기자단모집 블로그+클립 6,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">숏폼 구인구직 블로그+클립 10,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">포포몬 서비스 후기 5,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">김해고용복지플러스센터 8,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">거창산림레포츠파크 5,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">칼란영어학원 5,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">휴대폰할인마트 3,000P<em>잔여</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">모몽58펜션 10,000P<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">살살녹소 오산점 원고료 3,000원<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">온기정 아이파크몰 원고료 3,000원<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">카페안민관 쌀휘낭시에<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">황금잉어빵<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">감미로이 스틱초콜릿 4박스<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">소깨비 한우곰탕 2팩<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">소깨비 한우곱창+대창<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">가든잇 원터치트리 180cm<em>잔여</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">프림농원 제주감귤 3kg<em>잔여</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">에스월남쌈 샤브샤브 밀키트<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰플레이스</span><span class="t">소이너리 콩물두유 15팩<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰플레이스</span><span class="t">청미특미 신동진쌀 5kg<em>잔여</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">막스앤소파 용인쇼룸 100,000P(릴스)<em>10:0x</em></span></li>
+          <li><span class="p pick">미블</span><span class="t">동탄 온비프 10만원 이용권<em>10:0x</em></span></li>
         </ul>
       </details>
       <details class="ap-today">
         <summary>12/7 키링 7건</summary>
         <ul class="ap-list">
-          <li><span class="p">클라우드리뷰</span><span class="t">2단 서랍형 계란 보관함<em>키링</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">자동 변기세정제<em>키링</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">올인원 식기세척기 세제 60개입<em>키링</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">코인 식기세척기 세제 60정<em>키링</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">두피케어 샴푸<em>키링</em></span></li>
-          <li><span class="p">블로그동스쿨</span><span class="t">란센 로봇청소기 체험단<em>키링</em></span></li>
-          <li><span class="p">블로그동스쿨</span><span class="t">파이골프2 flex 6차<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">2단 서랍형 계란 보관함<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">자동 변기세정제<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">올인원 식기세척기 세제 60개입<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">코인 식기세척기 세제 60정<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">두피케어 샴푸<em>키링</em></span></li>
+          <li><span class="p keyr">블로그동스쿨</span><span class="t">란센 로봇청소기 체험단<em>키링</em></span></li>
+          <li><span class="p keyr">블로그동스쿨</span><span class="t">파이골프2 flex 6차<em>키링</em></span></li>
         </ul>
       </details>
       <details class="ap-today">
         <summary>12/6 신청 18건 자세히</summary>
         <ul class="ap-list">
-          <li><span class="p">포포몬</span><span class="t">[용인] 돈돈대패 용인시청점 5만 상당(2인)<em>새벽</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[용인] 돗가비불쭈꾸미 동천점 2.5만 상당<em>새벽</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">히비스코 히비골드 파우더(15만 상당 · 상시선정)<em>새벽</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">야옹이심 여행 eSIM+Gemini Plus(5.5만)<em>새벽</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 고철상 동백본점 5만+50,000P(릴스)<em>새벽</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 돌풍 수지본점 5만+5,000P<em>새벽</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">[마니팜 키위] 골드키위 특대과 1박스<em>2차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">[지덕이형] 설향딸기 350g<em>2차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">[하이과일가게] 설향딸기 450g<em>2차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">[미호희 한라봉농장] 황금향 1박스<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">[해들녘] 아이스 고구마 맛탕 세트<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">수월경화 무카페인 레몬석양 티 10개입<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">아트모스랩 노모어스멜 99맥스 400ml<em>2차</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[재택] 김보람초콜릿 두바이초콜릿 2개<em>2차</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">제주 황금향 3kg(선정 12/7)<em>키링</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">버터샌드쿠키 3가지맛 1박스<em>키링</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">뉴트리디데이 호박팥차 500ml×6입<em>키링</em></span></li>
-          <li><span class="p">어디야</span><span class="t">[용인] 옴스커크 3차 방문형(음료2+디저트1)<em>키링</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[용인] 돈돈대패 용인시청점 5만 상당(2인)<em>새벽</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[용인] 돗가비불쭈꾸미 동천점 2.5만 상당<em>새벽</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">히비스코 히비골드 파우더(15만 상당 · 상시선정)<em>새벽</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">야옹이심 여행 eSIM+Gemini Plus(5.5만)<em>새벽</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 고철상 동백본점 5만+50,000P(릴스)<em>새벽</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 돌풍 수지본점 5만+5,000P<em>새벽</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">[마니팜 키위] 골드키위 특대과 1박스<em>2차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">[지덕이형] 설향딸기 350g<em>2차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">[하이과일가게] 설향딸기 450g<em>2차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">[미호희 한라봉농장] 황금향 1박스<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">[해들녘] 아이스 고구마 맛탕 세트<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">수월경화 무카페인 레몬석양 티 10개입<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">아트모스랩 노모어스멜 99맥스 400ml<em>2차</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[재택] 김보람초콜릿 두바이초콜릿 2개<em>2차</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">제주 황금향 3kg(선정 12/7)<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">버터샌드쿠키 3가지맛 1박스<em>키링</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">뉴트리디데이 호박팥차 500ml×6입<em>키링</em></span></li>
+          <li><span class="p keyr">어디야</span><span class="t">[용인] 옴스커크 3차 방문형(음료2+디저트1)<em>키링</em></span></li>
         </ul>
       </details>
       <details class="ap-today">
         <summary>12/5 신청 62건 자세히</summary>
         <ul class="ap-list">
-          <li><span class="p">디너의여왕</span><span class="t">푸드올로지 콜레올로지 컷 유산균<em>새벽</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">바람뜰농원 설향딸기 400g<em>새벽</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">해송기정 팔달문점 잔기지떡<em>새벽</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">싸고좋은가게 대방어 회 500g<em>새벽</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">보고바이오 산삼비책 원 더 레드 30포(18.8만)<em>새벽</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">코콥 드립백 선물세트(3.5만)<em>새벽</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">베럴버터 구움과자 4종<em>새벽</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">송영신목장 헤이밀크+요거트 세트<em>오전</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">황금잉어빵 팥슈크림 잉어빵<em>오전</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">뺑콩이네디저트 저당 휘낭시에<em>오전</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">나뚜루 Leaf Bar 아이스크림 3종<em>오전</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">호랑이키친 냉면·샤브칼국수 中 1<em>오전</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">더루틴 두피 케어 쿨링 샴푸 500ml<em>오전</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">예다움 상주곶감 세트<em>오전</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">지구정복떡볶이 떡볶이 밀키트 2인분<em>오전</em></span></li>
-          <li><span class="p">CJ온스타일</span><span class="t">닥터 소이담 PDRN 리페어 크림 80ml<em>08:16</em></span></li>
-          <li><span class="p">CJ온스타일</span><span class="t">닥터유아유아 PDRN 캡슐 앰플 30ml<em>08:16</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">리본루틴 파라다이스그레인 블랙버닝 120정<em>10:50</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">리본루틴 치젠프리 이지케어<em>10:50</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">리본루틴 이너밸런스 석켈11포뮬러<em>10:50</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">리본루틴 마일드매스틱 키오스 오리진<em>10:50</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">상쾌환 PLUS<em>10:50</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">광동생활건강 차지업<em>10:50</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">페퍼랩 만능 요리소스 500g 5종<em>10:50</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">해바라기식품 부산황금복돼지빵<em>10:50</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">전주교동샌드 버터샌드 8개입<em>10:50</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">돌체구스토 지니오S 커피머신(13.3만)<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 솔솥 용인보정점 3.5만 식사권<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 뭉텅 용인동백점 주먹구이+찌개<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 할머니의부뚜막 동백점 정식 2인+5,000P<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 찰스리헤어테크 동백점 모발케어<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 아이덴 스터디카페 보정점<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 타이어월드 용인IC점 정비 18만<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 리프레쉬 기흥점 아로마마사지<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 투다리 기흥구청점 2.5만 식사권<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 내인생최고의족발 기흥본점<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 동의초밥 6.5만 상당<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 화요야 수지구청점 자유식사권 7만<em>11:40</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">[용인] 호연각 3만 상당<em>11:40</em></span></li>
-          <li><span class="p">체리뷰</span><span class="t">일양약품 프로바이오틱스 장용캡슐<em>11:40</em></span></li>
-          <li><span class="p">체리뷰</span><span class="t">부부의저녁 물김회무침 3인분<em>11:40</em></span></li>
-          <li><span class="p">체리뷰</span><span class="t">아민 직화닭발 밀키트<em>11:40</em></span></li>
-          <li><span class="p">체리뷰</span><span class="t">부부의저녁 서더리매운탕<em>11:40</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">리보아 사무용 메쉬 의자(4.08만)<em>11:40</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">널담 깜빠뉴 3종 中 1<em>11:40</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">홍게 1.8만 상당<em>11:40</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[용인] 다솜숯불갈비 5만 상당<em>11:40</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">[용인] 수복삼계탕 역북점 3.8만<em>11:40</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">홍삼선물세트 2.5g×60포 1개월분<em>키링</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">뉴트리디데이 호박팥차<em>키링</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">일동후디스 고단백 하이뮨 액티브 2종<em>키링</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">일동후디스 그릭요거트 무지방(발표 12/11)<em>키링</em></span></li>
-          <li><span class="p">서울오빠</span><span class="t">믿고사는농원 감말랭이 300g(416/5)<em>키링</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">흔적없는 만능점착제 SET(1.3만 상당)<em>키링 추가</em></span></li>
-          <li><span class="p">클라우드리뷰</span><span class="t">발효커피비누 1개(1.5만 상당)<em>키링 추가</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">홀리데이즈 헤모케어 철분앤비타민C 90정(발표 12/10)<em>키링 추가</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">하이뮨 아미노포텐 이뮨비타(발표 12/14)<em>키링 추가</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">하이뮨 아미노포텐 러너패키지(발표 12/14)<em>키링 추가</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">하이뮨 아미노포텐 워터플러스(발표 12/14)<em>키링 추가</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">하이뮨 아미노포텐 파워젤(발표 12/14)<em>키링 추가</em></span></li>
-          <li><span class="p">리얼리뷰</span><span class="t">하이뮨 프로틴밸런스 다이어트케어(발표 12/11)<em>키링 추가</em></span></li>
-          <li><span class="p">어디야</span><span class="t">[용인] 철길부산집 동백점 2.5만 금액권(방문형)<em>키링 추가</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">푸드올로지 콜레올로지 컷 유산균<em>새벽</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">바람뜰농원 설향딸기 400g<em>새벽</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">해송기정 팔달문점 잔기지떡<em>새벽</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">싸고좋은가게 대방어 회 500g<em>새벽</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">보고바이오 산삼비책 원 더 레드 30포(18.8만)<em>새벽</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">코콥 드립백 선물세트(3.5만)<em>새벽</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">베럴버터 구움과자 4종<em>새벽</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">송영신목장 헤이밀크+요거트 세트<em>오전</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">황금잉어빵 팥슈크림 잉어빵<em>오전</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">뺑콩이네디저트 저당 휘낭시에<em>오전</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">나뚜루 Leaf Bar 아이스크림 3종<em>오전</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">호랑이키친 냉면·샤브칼국수 中 1<em>오전</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">더루틴 두피 케어 쿨링 샴푸 500ml<em>오전</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">예다움 상주곶감 세트<em>오전</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">지구정복떡볶이 떡볶이 밀키트 2인분<em>오전</em></span></li>
+          <li><span class="p pick">CJ온스타일</span><span class="t">닥터 소이담 PDRN 리페어 크림 80ml<em>08:16</em></span></li>
+          <li><span class="p pick">CJ온스타일</span><span class="t">닥터유아유아 PDRN 캡슐 앰플 30ml<em>08:16</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">리본루틴 파라다이스그레인 블랙버닝 120정<em>10:50</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">리본루틴 치젠프리 이지케어<em>10:50</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">리본루틴 이너밸런스 석켈11포뮬러<em>10:50</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">리본루틴 마일드매스틱 키오스 오리진<em>10:50</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">상쾌환 PLUS<em>10:50</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">광동생활건강 차지업<em>10:50</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">페퍼랩 만능 요리소스 500g 5종<em>10:50</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">해바라기식품 부산황금복돼지빵<em>10:50</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">전주교동샌드 버터샌드 8개입<em>10:50</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">돌체구스토 지니오S 커피머신(13.3만)<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 솔솥 용인보정점 3.5만 식사권<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 뭉텅 용인동백점 주먹구이+찌개<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 할머니의부뚜막 동백점 정식 2인+5,000P<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 찰스리헤어테크 동백점 모발케어<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 아이덴 스터디카페 보정점<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 타이어월드 용인IC점 정비 18만<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 리프레쉬 기흥점 아로마마사지<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 투다리 기흥구청점 2.5만 식사권<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 내인생최고의족발 기흥본점<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 동의초밥 6.5만 상당<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 화요야 수지구청점 자유식사권 7만<em>11:40</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">[용인] 호연각 3만 상당<em>11:40</em></span></li>
+          <li><span class="p pick">체리뷰</span><span class="t">일양약품 프로바이오틱스 장용캡슐<em>11:40</em></span></li>
+          <li><span class="p pick">체리뷰</span><span class="t">부부의저녁 물김회무침 3인분<em>11:40</em></span></li>
+          <li><span class="p pick">체리뷰</span><span class="t">아민 직화닭발 밀키트<em>11:40</em></span></li>
+          <li><span class="p pick">체리뷰</span><span class="t">부부의저녁 서더리매운탕<em>11:40</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">리보아 사무용 메쉬 의자(4.08만)<em>11:40</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">널담 깜빠뉴 3종 中 1<em>11:40</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">홍게 1.8만 상당<em>11:40</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[용인] 다솜숯불갈비 5만 상당<em>11:40</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">[용인] 수복삼계탕 역북점 3.8만<em>11:40</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">홍삼선물세트 2.5g×60포 1개월분<em>키링</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">뉴트리디데이 호박팥차<em>키링</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">일동후디스 고단백 하이뮨 액티브 2종<em>키링</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">일동후디스 그릭요거트 무지방(발표 12/11)<em>키링</em></span></li>
+          <li><span class="p keyr">서울오빠</span><span class="t">믿고사는농원 감말랭이 300g(416/5)<em>키링</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">흔적없는 만능점착제 SET(1.3만 상당)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">클라우드리뷰</span><span class="t">발효커피비누 1개(1.5만 상당)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">홀리데이즈 헤모케어 철분앤비타민C 90정(발표 12/10)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">하이뮨 아미노포텐 이뮨비타(발표 12/14)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">하이뮨 아미노포텐 러너패키지(발표 12/14)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">하이뮨 아미노포텐 워터플러스(발표 12/14)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">하이뮨 아미노포텐 파워젤(발표 12/14)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">리얼리뷰</span><span class="t">하이뮨 프로틴밸런스 다이어트케어(발표 12/11)<em>키링 추가</em></span></li>
+          <li><span class="p keyr">어디야</span><span class="t">[용인] 철길부산집 동백점 2.5만 금액권(방문형)<em>키링 추가</em></span></li>
         </ul>
       </details>
       <details class="ap-today">
         <summary>12/4 신청 73건 자세히</summary>
         <ul class="ap-list">
-          <li><span class="p">포포몬</span><span class="t">청하흑염소 흑염소진액 3포<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">미네락600 430ml 1박스<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">부산 미주스 샐러드·샌드위치·주스 세트<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">부산 미주스 도시락 세트(별도 캠페인)<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">원웨이 세이프 치석제거기 V5<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">모카리움 목화솜 침구세트(60만원 상당)<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">프로게이너 프로TEN 모카초코<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">가든샐러드 5만원 상당<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">원웨이 전동칫솔 V1<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">에어포드 족저근막 깔창<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">호의 모란 액자 A2~A4<em>1차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">카시오 계산기 MS-20YC<em>1차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">지데빌 인체공학 키보드<em>1차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">오타마톤 산타 디럭스 전자악기<em>1차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">벌툰 보정동카페거리점(3.4만 상당)<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">장수천한방민물장어 신갈점(5만 상당)<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">제주도니탄 본점 흑돼지(5만 상당)<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">하노이별 김량장점(3만 상당)<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">양식 합니다 냉삼 2인+사이드+주류<em>2차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">또르르타코야끼&amp;꽈배기 · 동백동 도보 5분<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">득댐바 그래놀라바 2종<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">해농 냉동 새우머리 4봉<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">일품양평해장국 밀키트 2종<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">한성기업 도이치부어스트헨 A<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">N.01 마라치즈 크래커<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">이담 물걸레 청소포<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">강한방 간의신<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">레빈트 드립백 커피 거치대<em>2차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">한성기업 도이치부어스트헨 B<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">일양 젖산마그네슘<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">건기남 올레유러핀<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">한결 옥담고 6년근 풍기인삼 스틱<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">브리쎄 레빗텅틴트필름 구강필름<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">제주고향사랑기부제 답례품 7종 랜덤<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">제주고향사랑기부제 생선선물세트<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">제주고향사랑기부제 흑우·흑돼지 선물세트<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">제주고향사랑기부제 주류 2종<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">GRN 슬림플러스 기획세트<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">그린비아 프로틴밀 ACTIVE<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">메디타민 소장건강 유산균<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">살림백서 딥퍼퓸 섬유유연제 4.2L<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">살림백서 딥케어 세탁세제<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">리브러쉬 오트밀 잇몸가글 500ml<em>3차</em></span></li>
-          <li><span class="p">레뷰</span><span class="t">project1907 보온보냉백2<em>3차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">아이엠떡 설기세트<em>3차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">휘게 미니 가습기<em>3차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">시나몬이오 피톤치드 시트로넬라 스프레이<em>3차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">시나몬이오 계피오일<em>3차</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">후니부처스 한우선물세트 18만 상당<em>3차</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">레이어라벨 발받침대<em>3차</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">백화떡집 밥알모시인절미 4kg<em>3차</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">몽잘 바리스칼프 로즈마리 샴푸 500ml<em>3차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">우윳집 목장우유 1L<em>4차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">영일수산 꽃게 500g 포장 체험권(수원)<em>4차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">구미우 한우 채끝살 200g<em>4차</em></span></li>
-          <li><span class="p">택배의여왕</span><span class="t">미추추어탕 추어탕 밀키트<em>4차</em></span></li>
-          <li><span class="p">포포몬</span><span class="t">조선부뚜막 광교역점 4만 상당<em>4차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">4일한우 투뿔 한우 구이세트 1kg<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">여수밤바다 여수맥주 4종 SET<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">닥터M 미네랄워터 500ml×20<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">헬스헬퍼 맥스컷 프로 크롬<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">오월의햇쌀 수제 젤리 330g<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">헬스헬퍼 맥스컷 다이어트 허리업<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">교훈마켓 금씨네 청도미나리 500g<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">매일볼일 오늘도3분플럼 발효매실<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">과일성지 딸기 500g<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">우마음 나인 한우 투뿔 선물세트<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">번개떡 고구마 피자설기 10개입<em>5차</em></span></li>
-          <li><span class="p">디너의여왕</span><span class="t">철따담 설향딸기 350g<em>5차</em></span></li>
-          <li><span class="p">리뷰노트</span><span class="t">베이커리 다솜 슈톨렌 58,800원 상당<em>5차</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">널담 고단백 저당 슬랩 브래드<em>5차</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">키니 리브인뮤즈 손상모 샴푸 500ml<em>5차</em></span></li>
-          <li><span class="p">아싸뷰</span><span class="t">몽잘 트리코그로업 앰플 120ml<em>5차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">청하흑염소 흑염소진액 3포<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">미네락600 430ml 1박스<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">부산 미주스 샐러드·샌드위치·주스 세트<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">부산 미주스 도시락 세트(별도 캠페인)<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">원웨이 세이프 치석제거기 V5<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">모카리움 목화솜 침구세트(60만원 상당)<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">프로게이너 프로TEN 모카초코<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">가든샐러드 5만원 상당<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">원웨이 전동칫솔 V1<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">에어포드 족저근막 깔창<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">호의 모란 액자 A2~A4<em>1차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">카시오 계산기 MS-20YC<em>1차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">지데빌 인체공학 키보드<em>1차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">오타마톤 산타 디럭스 전자악기<em>1차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">벌툰 보정동카페거리점(3.4만 상당)<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">장수천한방민물장어 신갈점(5만 상당)<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">제주도니탄 본점 흑돼지(5만 상당)<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">하노이별 김량장점(3만 상당)<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">양식 합니다 냉삼 2인+사이드+주류<em>2차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">또르르타코야끼&amp;꽈배기 · 동백동 도보 5분<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">득댐바 그래놀라바 2종<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">해농 냉동 새우머리 4봉<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">일품양평해장국 밀키트 2종<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">한성기업 도이치부어스트헨 A<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">N.01 마라치즈 크래커<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">이담 물걸레 청소포<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">강한방 간의신<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">레빈트 드립백 커피 거치대<em>2차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">한성기업 도이치부어스트헨 B<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">일양 젖산마그네슘<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">건기남 올레유러핀<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">한결 옥담고 6년근 풍기인삼 스틱<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">브리쎄 레빗텅틴트필름 구강필름<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">제주고향사랑기부제 답례품 7종 랜덤<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">제주고향사랑기부제 생선선물세트<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">제주고향사랑기부제 흑우·흑돼지 선물세트<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">제주고향사랑기부제 주류 2종<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">GRN 슬림플러스 기획세트<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">그린비아 프로틴밀 ACTIVE<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">메디타민 소장건강 유산균<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">살림백서 딥퍼퓸 섬유유연제 4.2L<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">살림백서 딥케어 세탁세제<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">리브러쉬 오트밀 잇몸가글 500ml<em>3차</em></span></li>
+          <li><span class="p pick">레뷰</span><span class="t">project1907 보온보냉백2<em>3차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">아이엠떡 설기세트<em>3차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">휘게 미니 가습기<em>3차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">시나몬이오 피톤치드 시트로넬라 스프레이<em>3차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">시나몬이오 계피오일<em>3차</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">후니부처스 한우선물세트 18만 상당<em>3차</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">레이어라벨 발받침대<em>3차</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">백화떡집 밥알모시인절미 4kg<em>3차</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">몽잘 바리스칼프 로즈마리 샴푸 500ml<em>3차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">우윳집 목장우유 1L<em>4차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">영일수산 꽃게 500g 포장 체험권(수원)<em>4차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">구미우 한우 채끝살 200g<em>4차</em></span></li>
+          <li><span class="p pick">택배의여왕</span><span class="t">미추추어탕 추어탕 밀키트<em>4차</em></span></li>
+          <li><span class="p pick">포포몬</span><span class="t">조선부뚜막 광교역점 4만 상당<em>4차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">4일한우 투뿔 한우 구이세트 1kg<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">여수밤바다 여수맥주 4종 SET<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">닥터M 미네랄워터 500ml×20<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">헬스헬퍼 맥스컷 프로 크롬<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">오월의햇쌀 수제 젤리 330g<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">헬스헬퍼 맥스컷 다이어트 허리업<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">교훈마켓 금씨네 청도미나리 500g<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">매일볼일 오늘도3분플럼 발효매실<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">과일성지 딸기 500g<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">우마음 나인 한우 투뿔 선물세트<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">번개떡 고구마 피자설기 10개입<em>5차</em></span></li>
+          <li><span class="p pick">디너의여왕</span><span class="t">철따담 설향딸기 350g<em>5차</em></span></li>
+          <li><span class="p pick">리뷰노트</span><span class="t">베이커리 다솜 슈톨렌 58,800원 상당<em>5차</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">널담 고단백 저당 슬랩 브래드<em>5차</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">키니 리브인뮤즈 손상모 샴푸 500ml<em>5차</em></span></li>
+          <li><span class="p pick">아싸뷰</span><span class="t">몽잘 트리코그로업 앰플 120ml<em>5차</em></span></li>
         </ul>
       </details>
       <p class="ap-note"><b>집계 기준</b> 12월 들어 자동 탐색 회차에서 실제 '신청완료' 화면으로 확인한 건만 셌어요(11월 누적·플랫폼 마이페이지 잔여 대기 건수는 빼고). 12/7 82건 = 피클 47건(오전 11 + 08:00 14 + 잔여 20 + 고단가 2) + <b>인스팅트 강남맛집 35건</b> → <b>12월 누적 300건</b>(12/01 31 + 12/02 21 + 12/03 13 + 12/04 73 + 12/05 62 + 12/06 18 + 12/07 82). 12/7 키링 7건(클라우드리뷰 5 + 블로그동스쿨 2)은 아래에 따로 적었고, 키링 자체 현황판은 <b>167건</b>(파블로 59 · 블로그동스쿨 78 · 카카오 선물하기 25 등)이고 전부 발표 대기예요. 전부 무료·본인구매 0·페이백 0.</p>
     </div>
 
-    <div class="pf"><div class="pnm">포포몬</div><div class="pnd">선정 4(로스터버거·강경불고기·케이아이온·<b>돈돈대패 용인시청 5만 원</b>) · 12/7 신규 <b>19건</b>(배송형 13·기자단 5·방이옥 수지 10만 방문형, 누적 59) · <b>야화는 선정 취소 최종 승인</b></div><span class="badge done">돈돈대패</span></div>
-    <div class="pf"><div class="pnm">강남맛집 <small>인스팅트 전담</small></div><div class="pnd"><b>12/7 인스팅트 신규 35건</b>(용인 17·분당 5·체험 5·택배 8 · 마감 12/8~13 · <b>발표 12/14</b> · 누적 41) · <b>타임리스 리뷰 URL 등록 완료</b>(12/22 마감 전) · 안경마을 수지점 당첨(6만 원 공고·리뷰 12/25·예약·방문 미확인) · 소담골 12/17·리뷰 12/23 · 운화로 취소</div><span class="badge done">신규 35</span></div>
-    <div class="pf"><div class="pnm">무신사 <small>앱 전용</small></div><div class="pnd">테노 조거팬츠 12/3 발송 · 리뷰 12/5~19 · 12/8 송장 확인(미도착 시 1:1 문의) · <b>12/7 후보 19건 원탭 링크 전달(마감 12/13)</b></div><span class="badge done">당첨 1</span></div>
-    <div class="pf"><div class="pnm">리뷰노트</div><div class="pnd">12/7 신규 2건([수원] 차돌풍 망포점 4.1만 · 오텐지 감귤 5kg, 누적 25) · 신청 28건 전부 발표 전 · 협찬 경력 0회</div><span class="badge done">신규 3</span></div>
-    <div class="pf"><div class="pnm">리뷰플레이스</div><div class="pnd">12/7 신규 4건(앤딩스터디 1만P · 소머드 팝업 3만P · 청인 생강진액 · 엄공 전기히터 15만, 누적 8) · 신청 19건 전부 발표 전</div><span class="badge">대기 15</span></div>
-    <div class="pf"><div class="pnm">클라우드리뷰</div><div class="pnd">12/7 키링 5건(계란 보관함·변기세정제·식기세척기 세제 2종·두피 샴푸, 누적 24) · 홍삼·제주 황금향 3kg 발표 확인 대기 · 네이버 로그인은 키링이 대신</div><span class="badge wait">신규 2</span></div>
-    <div class="pf"><div class="pnm">체리뷰</div><div class="pnd">12/5 4건(프로바이오틱스·물김회무침·직화닭발·서더리매운탕, 누적 9) · 배송지 저장 완료 · 선정 0 · 12/6 미순회, 다음 회차 우선</div><span class="badge done">누적 9</span></div>
-    <div class="pf"><div class="pnm">디너의여왕</div><div class="pnd">12/6 신규 4건(골드키위·설향딸기 2·황금향) · 누적 32건 · 신청 37·선정 0 · 이메일 로그인 정상</div><span class="badge done">신규 4</span></div>
-    <div class="pf"><div class="pnm">택배의여왕</div><div class="pnd">캠페인 풀이 디너의여왕과 동일 · 세션 만료(같은 이메일 재로그인 필요) · 미추추어탕 12/10 발표</div><span class="badge wait">재로그인</span></div>
-    <div class="pf"><div class="pnm">미블</div><div class="pnd">화양 구이권 12/4 발표 결과 확인 필요 · 인스타 채널 미등록 · 12/6 미순회</div><span class="badge wait">결과 확인</span></div>
-    <div class="pf"><div class="pnm">어디야</div><div class="pnd">12/6 키링 1건([용인] 옴스커크 3차 방문형, 누적 3) · 철길부산집·옴스커크 발표 대기(12/10~11)</div><span class="badge done">신규 1</span></div>
-    <div class="pf"><div class="pnm">서울오빠</div><div class="pnd">12/7 아씨곳간 개성주악 제출했지만 사이트 '접근 불가'로 접수 확인 실패 · 후보 7건 확인 불가 · 12/5 감말랭이 300g 신규(누적 2)</div><span class="badge done">신규 1</span></div>
-    <div class="pf"><div class="pnm">더먹자</div><div class="pnd">채상궁 <b>12/5 방문 · 12/6 리뷰 등록 완료</b>(검수중 · <b>48,000원 확정</b>) · 낙지대감 <b>12/6 18:00으로 당겨 확정</b>(방문 확인 대기) · 택이네 <b>12/19(토) 확정</b>(시간 미정 · 1~2일 전 전화 예약) · 리뷰 마감 <b>12/20</b></div><span class="badge urgent">2곳 · 12/20</span></div>
-    <div class="pf"><div class="pnm">레뷰</div><div class="pnd">12/6 신규 1건([해들녘] 아이스 고구마 맛탕, 누적 38) · 프리미어 전용은 유료 멤버십이라 제외 유지 · 목록 로딩 지연 잦음</div><span class="badge done">신규 1</span></div>
-    <div class="pf"><div class="pnm">리얼리뷰</div><div class="pnd">12/6 키링 1건(호박팥차 500ml×6입, 누적 12) · 윅스 기자단 12/8 발표 · 하이뮨 6종 발표 12/10~14 · 네이버 로그인은 키링이 대신</div><span class="badge done">신규 1</span></div>
-    <div class="pf"><div class="pnm">아싸뷰</div><div class="pnd">12/5 신규 3건(더루틴 샴푸·리보아 메쉬의자·널담 깜빠뉴, 누적 9) · 선정 대기 10 · 블로그 배송형은 5~6건뿐</div><span class="badge done">신규 3</span></div>
-    <div class="pf"><div class="pnm">모두의체험단</div><div class="pnd">진카츠·만년닭강정 신청 · 모달은 본문 클릭→End→Tab 우회 · 블로그 배송형 1건뿐 · 12/6 미순회</div><span class="badge done">신규 2</span></div>
-    <div class="pf"><div class="pnm">데일리뷰</div><div class="pnd">네이버 로그인 콜백 정지 · 신청 8/선정 0 · 12/6 미순회</div><span class="badge wait">블로커</span></div>
-    <div class="pf"><div class="pnm">CJ온스타일 <small>뷰티체험단</small></div><div class="pnd">12/5 신청 2건 <b>오늘 당첨</b>(닥터 소이담 크림 12/8 지급 · 닥터유아유아 앰플 12/9 지급, 포토 리뷰 ~12/27) · 12/7 신규 2건(에끌라두 비비·팩) 신청 · CJ ONE 통합계정 정상</div><span class="badge done">당첨 2</span></div>
-    <div class="pf"><div class="pnm">키링 공동 <small>파블로·블로그동스쿨·카카오</small></div><div class="pnd"><b>오늘 7건</b>(클라우드리뷰 5·블로그동스쿨 2) · 파블로 59건(포인트 500P)·블로그동스쿨 78건·카카오 선물하기 25건 전부 발표 대기 · 선정 0 · 키링 현황판 총 167건</div><span class="badge done">오늘 7</span></div>
+    <div class="pf"><div class="pnm">포포몬<i class="ow pick">피클</i></div><div class="pnd">선정 4(로스터버거·강경불고기·케이아이온·<b>돈돈대패 용인시청 5만 원</b>) · 12/7 신규 <b>19건</b>(배송형 13·기자단 5·방이옥 수지 10만 방문형, 누적 59) · <b>야화는 선정 취소 최종 승인</b></div><span class="badge done">돈돈대패</span></div>
+    <div class="pf"><div class="pnm">강남맛집 <small>인스팅트 전담</small><i class="ow inst">인스팅트</i></div><div class="pnd"><b>12/7 인스팅트 신규 35건</b>(용인 17·분당 5·체험 5·택배 8 · 마감 12/8~13 · <b>발표 12/14</b> · 누적 41) · <b>타임리스 리뷰 URL 등록 완료</b>(12/22 마감 전) · 안경마을 수지점 당첨(6만 원 공고·리뷰 12/25·예약·방문 미확인) · 소담골 12/17·리뷰 12/23 · 운화로 취소</div><span class="badge done">신규 35</span></div>
+    <div class="pf"><div class="pnm">무신사 <small>앱 전용</small><i class="ow pick">피클</i></div><div class="pnd">테노 조거팬츠 12/3 발송 · 리뷰 12/5~19 · 12/8 송장 확인(미도착 시 1:1 문의) · <b>12/7 후보 19건 원탭 링크 전달(마감 12/13)</b></div><span class="badge done">당첨 1</span></div>
+    <div class="pf"><div class="pnm">리뷰노트<i class="ow pick">피클</i></div><div class="pnd">12/7 신규 2건([수원] 차돌풍 망포점 4.1만 · 오텐지 감귤 5kg, 누적 25) · 신청 28건 전부 발표 전 · 협찬 경력 0회</div><span class="badge done">신규 3</span></div>
+    <div class="pf"><div class="pnm">리뷰플레이스<i class="ow pick">피클</i></div><div class="pnd">12/7 신규 4건(앤딩스터디 1만P · 소머드 팝업 3만P · 청인 생강진액 · 엄공 전기히터 15만, 누적 8) · 신청 19건 전부 발표 전</div><span class="badge">대기 15</span></div>
+    <div class="pf"><div class="pnm">클라우드리뷰<i class="ow keyr">키링</i></div><div class="pnd">12/7 키링 5건(계란 보관함·변기세정제·식기세척기 세제 2종·두피 샴푸, 누적 24) · 홍삼·제주 황금향 3kg 발표 확인 대기 · 네이버 로그인은 키링이 대신</div><span class="badge wait">신규 2</span></div>
+    <div class="pf"><div class="pnm">체리뷰<i class="ow pick">피클</i></div><div class="pnd">12/5 4건(프로바이오틱스·물김회무침·직화닭발·서더리매운탕, 누적 9) · 배송지 저장 완료 · 선정 0 · 12/6 미순회, 다음 회차 우선</div><span class="badge done">누적 9</span></div>
+    <div class="pf"><div class="pnm">디너의여왕<i class="ow pick">피클</i></div><div class="pnd">12/6 신규 4건(골드키위·설향딸기 2·황금향) · 누적 32건 · 신청 37·선정 0 · 이메일 로그인 정상</div><span class="badge done">신규 4</span></div>
+    <div class="pf"><div class="pnm">택배의여왕<i class="ow pick">피클</i></div><div class="pnd">캠페인 풀이 디너의여왕과 동일 · 세션 만료(같은 이메일 재로그인 필요) · 미추추어탕 12/10 발표</div><span class="badge wait">재로그인</span></div>
+    <div class="pf"><div class="pnm">미블<i class="ow pick">피클</i></div><div class="pnd">화양 구이권 12/4 발표 결과 확인 필요 · 인스타 채널 미등록 · 12/6 미순회</div><span class="badge wait">결과 확인</span></div>
+    <div class="pf"><div class="pnm">어디야<i class="ow keyr">키링</i></div><div class="pnd">12/6 키링 1건([용인] 옴스커크 3차 방문형, 누적 3) · 철길부산집·옴스커크 발표 대기(12/10~11)</div><span class="badge done">신규 1</span></div>
+    <div class="pf"><div class="pnm">서울오빠<i class="ow keyr">키링</i></div><div class="pnd">12/7 아씨곳간 개성주악 제출했지만 사이트 '접근 불가'로 접수 확인 실패 · 후보 7건 확인 불가 · 12/5 감말랭이 300g 신규(누적 2)</div><span class="badge done">신규 1</span></div>
+    <div class="pf"><div class="pnm">더먹자<i class="ow keyr">키링</i></div><div class="pnd">채상궁 <b>12/5 방문 · 12/6 리뷰 등록 완료</b>(검수중 · <b>48,000원 확정</b>) · 낙지대감 <b>12/6 18:00으로 당겨 확정</b>(방문 확인 대기) · 택이네 <b>12/19(토) 확정</b>(시간 미정 · 1~2일 전 전화 예약) · 리뷰 마감 <b>12/20</b></div><span class="badge urgent">2곳 · 12/20</span></div>
+    <div class="pf"><div class="pnm">레뷰<i class="ow pick">피클</i></div><div class="pnd">12/6 신규 1건([해들녘] 아이스 고구마 맛탕, 누적 38) · 프리미어 전용은 유료 멤버십이라 제외 유지 · 목록 로딩 지연 잦음</div><span class="badge done">신규 1</span></div>
+    <div class="pf"><div class="pnm">리얼리뷰<i class="ow keyr">키링</i></div><div class="pnd">12/6 키링 1건(호박팥차 500ml×6입, 누적 12) · 윅스 기자단 12/8 발표 · 하이뮨 6종 발표 12/10~14 · 네이버 로그인은 키링이 대신</div><span class="badge done">신규 1</span></div>
+    <div class="pf"><div class="pnm">아싸뷰<i class="ow pick">피클</i></div><div class="pnd">12/5 신규 3건(더루틴 샴푸·리보아 메쉬의자·널담 깜빠뉴, 누적 9) · 선정 대기 10 · 블로그 배송형은 5~6건뿐</div><span class="badge done">신규 3</span></div>
+    <div class="pf"><div class="pnm">모두의체험단<i class="ow pick">피클</i></div><div class="pnd">진카츠·만년닭강정 신청 · 모달은 본문 클릭→End→Tab 우회 · 블로그 배송형 1건뿐 · 12/6 미순회</div><span class="badge done">신규 2</span></div>
+    <div class="pf"><div class="pnm">데일리뷰<i class="ow pick">피클</i></div><div class="pnd">네이버 로그인 콜백 정지 · 신청 8/선정 0 · 12/6 미순회</div><span class="badge wait">블로커</span></div>
+    <div class="pf"><div class="pnm">CJ온스타일 <small>뷰티체험단</small><i class="ow pick">피클</i></div><div class="pnd">12/5 신청 2건 <b>오늘 당첨</b>(닥터 소이담 크림 12/8 지급 · 닥터유아유아 앰플 12/9 지급, 포토 리뷰 ~12/27) · 12/7 신규 2건(에끌라두 비비·팩) 신청 · CJ ONE 통합계정 정상</div><span class="badge done">당첨 2</span></div>
+    <div class="pf"><div class="pnm">키링 공동 <small>파블로·블로그동스쿨·카카오</small><i class="ow keyr">키링</i></div><div class="pnd"><b>오늘 7건</b>(클라우드리뷰 5·블로그동스쿨 2) · 파블로 59건(포인트 500P)·블로그동스쿨 78건·카카오 선물하기 25건 전부 발표 대기 · 선정 0 · 키링 현황판 총 167건</div><span class="badge done">오늘 7</span></div>
 
     <p class="note"><b>기준 12/8 04:15</b> · 12월 누적 신청 <b>300건</b>(12/7 82건 = 피클 47 + 인스팅트 35), 전부 무료·본인구매 0. <b>강남맛집은 인스팅트 전담</b>이라 35건을 하루에 넣었고 발표는 12/14예요. 12월 확정 <b>346,840원(115.6% · 목표 초과 46,840원)</b> — 방문형 275,000원 + 무신사 71,840원, 야화·운화로 취소 제외. <b>오늘 당첨 3건</b>은 돈돈대패 용인시청점(5만 원)과 CJ온스타일 뷰티 2건이에요. 눈에 띄는 대기 건은 <b>안경마을 수지점</b>(공고 6만 원 · 리뷰 12/25 · 예약·방문 미확인)과 키링이 맡은 클라우드리뷰·서울오빠 발표예요. <b>네이버 로그인</b> 6곳은 이번에도 내 쪽에서 막혀 키링이 대신 들어가고 있어요(강남맛집은 키링 환경에서도 타임아웃).</p>
   </section>
@@ -1049,7 +1076,7 @@
     </div>
     <div class="chan">
       <div class="ic">🎁</div>
-      <div class="nm">체험단 플랫폼 <small>피클·키링 매일 08:00 공동 탐색</small></div>
+      <div class="nm">체험단 플랫폼 <small>피클·키링·인스팅트 매일 08:00 공동 탐색</small></div>
       <div class="val">19개</div>
     </div>
     <div class="chan">
