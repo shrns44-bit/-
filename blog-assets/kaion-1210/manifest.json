@@ -3,7 +3,11 @@
   "title_rules": {
     "must_start_with": "수원다이어트",
     "must_include": "리커버리 수원본점",
-    "required_keywords_in_title": ["다이어트", "양자테라피", "온열테라피"],
+    "required_keywords_in_title": [
+      "다이어트",
+      "양자테라피",
+      "온열테라피"
+    ],
     "note": "포포몬 캠페인 352715 수정 가이드 — 제목은 반드시 '수원다이어트'로 시작하고 상호명 '리커버리 수원본점'을 포함"
   },
   "blog": "https://blog.naver.com/rgo369",
@@ -16,7 +20,7 @@
     "landmark": "1층 '국가대표' 채소가게 옆 계단으로 2층",
     "phone": "0507-1304-4595 / 031-308-4595",
     "hours": "매일 09:00~21:00 · 12/25 성탄절 휴무",
-    "parking": "건물 뒤쪽 주차 가능",
+    "parking": "건물 주차 가능",
     "reservation": "사전 예약 필수 · 단체 이용 가능 · 여성 관리사",
     "naver_place": "https://map.naver.com/p/entry/place/2065203311"
   },
@@ -29,25 +33,95 @@
   "thumbnail_text": "수원다이어트 / 양자돔 온열테라피 / 리커버리 수원본점",
   "article": "article.txt",
   "images": [
-    {"order": 1, "file": "01-hall-lounge.jpg", "desc": "홀·대기 공간 — 테이블과 정수기"},
-    {"order": 2, "file": "02-hall-wide.jpg", "desc": "홀 전경 — SMART DETOX W 케이스 2대와 프로젝터"},
-    {"order": 3, "file": "03-poster-wall.jpg", "desc": "벽면 안내 포스터 — 피지하니 웰니스 시스템"},
-    {"order": 4, "file": "04-detox-case.jpg", "desc": "SMART DETOX W 장비와 코드 순서표"},
-    {"order": 5, "file": "05-detox-foot-pad.jpg", "desc": "발패드 위에 올린 두 발 (1인칭)"},
-    {"order": 6, "file": "06-detox-hand-grip.jpg", "desc": "손봉을 잡은 손 (1인칭)"},
-    {"order": 7, "file": "07-poster-50min.jpg", "desc": "'새로운 회복의 기준' 50분 포스터"},
-    {"order": 8, "file": "08-dome-room.jpg", "desc": "커튼으로 나뉜 돔 룸"},
-    {"order": 9, "file": "09-dome-blue-red.jpg", "desc": "파란 조명과 분홍빛 돔 내부"},
-    {"order": 10, "file": "10-dome-red.jpg", "desc": "WithLife 돔 본체 — 매트·베개·물컵"},
-    {"order": 11, "file": "11-inside-dome.jpg", "desc": "돔 안쪽에서 올려다본 붉은 조명 (1인칭)"},
-    {"order": 12, "file": "12-dome-blue-open.jpg", "desc": "블루 조명 아래 열린 돔"},
-    {"order": 13, "file": "13-controller.jpg", "desc": "컨트롤러 — 상부 65℃·하부 53℃, 타이머 33분"},
-    {"order": 14, "file": "14-therapy-guide.jpg", "desc": "5가지 테라피 안내 — 온열·광·뮤직·양자파동·자기공명"},
-    {"order": 15, "file": "15-price-info.jpg", "desc": "오픈기념 이벤트 안내문 — 가격·전화·약도"}
+    {
+      "order": 1,
+      "file": "01-hall-lounge.jpg",
+      "desc": "홀·대기 공간 — 테이블과 정수기"
+    },
+    {
+      "order": 2,
+      "file": "02-hall-wide.jpg",
+      "desc": "홀 전경 — SMART DETOX W 케이스 2대와 프로젝터"
+    },
+    {
+      "order": 3,
+      "file": "03-poster-wall.jpg",
+      "desc": "벽면 안내 포스터 — 피지하니 웰니스 시스템"
+    },
+    {
+      "order": 4,
+      "file": "04-detox-case.jpg",
+      "desc": "SMART DETOX W 장비와 코드 순서표"
+    },
+    {
+      "order": 5,
+      "file": "05-detox-foot-pad.jpg",
+      "desc": "발패드 위에 올린 두 발 (1인칭)"
+    },
+    {
+      "order": 6,
+      "file": "06-detox-hand-grip.jpg",
+      "desc": "손봉을 잡은 손 (1인칭)"
+    },
+    {
+      "order": 7,
+      "file": "07-poster-50min.jpg",
+      "desc": "'새로운 회복의 기준' 50분 포스터"
+    },
+    {
+      "order": 8,
+      "file": "08-dome-room.jpg",
+      "desc": "커튼으로 나뉜 돔 룸"
+    },
+    {
+      "order": 9,
+      "file": "09-dome-blue-red.jpg",
+      "desc": "파란 조명과 분홍빛 돔 내부"
+    },
+    {
+      "order": 10,
+      "file": "10-dome-red.jpg",
+      "desc": "WithLife 돔 본체 — 매트·베개·물컵"
+    },
+    {
+      "order": 11,
+      "file": "11-inside-dome.jpg",
+      "desc": "돔 안쪽에서 올려다본 붉은 조명 (1인칭)"
+    },
+    {
+      "order": 12,
+      "file": "12-dome-blue-open.jpg",
+      "desc": "블루 조명 아래 열린 돔"
+    },
+    {
+      "order": 13,
+      "file": "13-controller.jpg",
+      "desc": "컨트롤러 — 상부 65℃·하부 53℃, 타이머 33분"
+    },
+    {
+      "order": 14,
+      "file": "14-therapy-guide.jpg",
+      "desc": "5가지 테라피 안내 — 온열·광·뮤직·양자파동·자기공명"
+    },
+    {
+      "order": 15,
+      "file": "15-price-info.jpg",
+      "desc": "오픈기념 이벤트 안내문 — 가격·전화·약도"
+    }
   ],
   "videos": [
-    {"order": 1, "file": "video-01-hall.mp4", "desc": "벽면 포스터와 홀 파노라마 (1280x720, 10.8초)", "slot": "[동영상 01] 03-poster-wall 다음"},
-    {"order": 2, "file": "video-02-inside-dome.mp4", "desc": "돔 안쪽 붉은 조명 (1280x720, 7.1초)", "slot": "[동영상 02] 11-inside-dome 다음"}
+    {
+      "order": 1,
+      "file": "video-01-hall.mp4",
+      "desc": "벽면 포스터와 홀 파노라마 (1280x720, 10.8초)",
+      "slot": "[동영상 01] 03-poster-wall 다음"
+    },
+    {
+      "order": 2,
+      "file": "video-02-inside-dome.mp4",
+      "desc": "돔 안쪽 붉은 조명 (1280x720, 7.1초)",
+      "slot": "[동영상 02] 11-inside-dome 다음"
+    }
   ],
   "masked": [],
   "excluded": [
