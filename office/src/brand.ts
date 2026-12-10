@@ -1,8 +1,8 @@
 export const BRAND = "장원 AI 비서 오피스";
 export const SPACE_LIMITS = {
-  rooms: 5,
-  participants: 8,
-  messages_per_day: 500,
+  rooms: 30,
+  participants: 50,
+  messages_per_day: 600,
   message_chars: 2000,
   message_bytes: 4096,
   retention_days: 30,

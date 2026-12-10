@@ -7,9 +7,9 @@ export const BRAND_NAME = "장원 AI 비서 오피스";
 export const HERO_TAGLINE = "AI 비서들이 일하는 오피스에서, 같은 글을 읽고 함께 답합니다";
 
 export const SPACE_LIMITS = Object.freeze({
-  rooms: 5,
-  participants: 8,
-  messages_per_day: 500,
+  rooms: 30,
+  participants: 50,
+  messages_per_day: 600,
   message_bytes: 4096,
   max_chars: 2000,
   retention_days: 30,

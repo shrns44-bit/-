@@ -100,9 +100,38 @@ export function apiError(e: unknown) {
   return response;
 }
 
+// 이 설치의 공간은 예전 기본 상한(방 5·인원 8·하루 글 500) 이하로 만들어졌다. 그중 이미 내보낸(폐기한)
+// 참가자가 남아 있는 공간은 그 자리 때문에 새 참가자를 받지 못했다. 이런 공간만 새 상한(방 30·인원 50·
+// 하루 글 600)으로 한 번 올린다. 주인이 직접 낮춰 둔 값도 이번 한 번은 넓혀 주고, isolate마다 한 번만 시도한다.
+const LEGACY_SPACE_LIMITS = { rooms: 5, participants: 8, messages_per_day: 500 } as const;
+let legacySpaceLimitsChecked = false;
+async function upgradeLegacySpaceLimits(env: Env) {
+  if (legacySpaceLimitsChecked) return;
+  legacySpaceLimitsChecked = true;
+  try {
+    await env.DB.prepare(
+      "UPDATE spaces SET room_limit=?1,participant_limit=?2,daily_post_limit=?3" +
+        " WHERE room_limit<=?4 AND participant_limit<=?5 AND daily_post_limit<=?6" +
+        " AND id IN (SELECT r.owner_id FROM rooms r JOIN participants p ON p.room_id=r.id WHERE p.revoked=1)",
+    )
+      .bind(
+        MAX_ROOMS,
+        MAX_ROOM_PARTICIPANTS,
+        MAX_DAILY_POST_LIMIT,
+        LEGACY_SPACE_LIMITS.rooms,
+        LEGACY_SPACE_LIMITS.participants,
+        LEGACY_SPACE_LIMITS.messages_per_day,
+      )
+      .run();
+  } catch {
+    // 예전 상한만 허용하는 스키마에서는 저장값을 그대로 둔다.
+  }
+}
+
 async function spaceCredential(request: Request, env: Env, revoke: boolean, deferLimits = false, readCost = 2) {
   const auth = request.headers.get("authorization");
   if (!auth) throw new Refused("unauthorized");
+  await upgradeLegacySpaceLimits(env);
   const source = await sourceOf(request, env);
   const now = nowSeconds();
   const key = /^Bearer (ams_[\w-]{32})$/i.exec(auth)?.[1];
@@ -550,8 +579,14 @@ async function members(
     const defaults = assistantDefault(ai);
     const savedPath = isAssistant && defaults.delivery !== "manual" ? "$." + ai : null;
     guards.push(
+      // 폐기(내보내기)한 참가자는 자리를 차지하지 않는다 — 내보낸 뒤 다시 초대할 수 있어야 한다.
       requireSql(db, "quota",
-        "(SELECT count(*) FROM participants WHERE room_id=?)<(SELECT participant_limit FROM spaces WHERE id=?)", room, space.id),
+        "(SELECT count(*) FROM participants WHERE room_id=? AND revoked=0)<(SELECT participant_limit FROM spaces WHERE id=?)",
+        room, space.id),
+      // 같은 이름을 쓰던 폐기 참가자의 이름은 비워, 새 참가자가 그 이름으로 들어올 수 있게 한다.
+      db.prepare(
+        "UPDATE participants SET name=name||' (폐기 '||substr(id,1,8)||')' WHERE room_id=? AND name=? AND revoked=1",
+      ).bind(room, name),
       db.prepare(
         "INSERT INTO participants(id,room_id,name,kind,key_hash,key_epoch,ai_type,delivery,interval_minutes,device_label,role_note,created_at)" +
         " SELECT ?1,?2,?3,?4,?5,?6,?7,COALESCE(?8,json_extract(assistant_defaults,?9),?10)," +
