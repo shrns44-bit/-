@@ -476,7 +476,23 @@ function openCodeDialog() {
 }
 
 // ---- boot -------------------------------------------------------------------------------------------
+/** 주소의 #c=참여코드 조각을 읽어 저장하고 주소창에서는 지웁니다(서버로는 전송되지 않음). */
+function consumeCodeFragment() {
+  const hash = location.hash || "";
+  if (!hash || hash.length < 2) return;
+  const params = new URLSearchParams(hash.slice(1));
+  const code = (params.get("c") || params.get("passcode") || "").trim();
+  if (code && /^[A-Za-z0-9]{4,32}$/.test(code) && roomId) {
+    state.passcode = code.toUpperCase();
+    localStorage.setItem("hub.code." + roomId, state.passcode);
+  }
+  if (params.has("c") || params.has("passcode")) {
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+}
+
 async function boot() {
+  consumeCodeFragment();
   $$(".hub-tab").forEach((tab) => tab.addEventListener("click", () => showTab(tab.dataset.tab)));
   $("#open-app").addEventListener("click", () => { location.href = "/app"; });
   $("#copy-invite").addEventListener("click", copyInvite);
