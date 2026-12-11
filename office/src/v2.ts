@@ -43,8 +43,9 @@ export async function serveAsset(request: Request, env: Env, url: URL) {
   // Credentials belong only on the API. Never forward headers, search or fragments to asset storage.
   if (request.headers.has("authorization") || request.headers.has("x-mailbox-key") || url.searchParams.has("k"))
     return json({ error: "not_found" }, 404);
+  const hubShell = ["/hub", "/hub/"].includes(url.pathname) || /^\/hub\/[\w-]+\/?$/.test(url.pathname);
   const shell = ["/", "/app", "/app/"].includes(url.pathname) || /^\/(?:app|r)\/[\w-]+\/?$/.test(url.pathname);
-  const path = shell ? "/index.html" : url.pathname;
+  const path = hubShell ? "/hub.html" : shell ? "/index.html" : url.pathname;
   const asset = await env.ASSETS!.fetch(new Request(url.origin + path, { method: request.method }));
   const headers = new Headers(asset.headers);
   for (const [key, value] of Object.entries(SECURITY_HEADERS)) headers.set(key, value);

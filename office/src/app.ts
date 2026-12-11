@@ -10,6 +10,7 @@ import { reusableTicket, verifyReusableTicket } from "./send-confirmation";
 import { requireSql, refusal } from "./transaction";
 import { rejectRecentlyDenied, rememberDenied } from "./auth-window";
 import { api, apiError, serveAsset } from "./v2";
+import { hub } from "./hub";
 import { recordKeyIssuance } from "./key-issuance";
 import { assistantText, humanLink, manualGuide } from "./guide";
 import { cleanName, cleanText, isPreviewBot, LIMITS, Refused } from "./policy";
@@ -1183,12 +1184,14 @@ export function purge(env: Env): Promise<number> {
 async function handleRequest(request: Request, env: Env, url: URL): Promise<Response> {
   const isApi = url.pathname.startsWith("/api/");
   const parts = url.pathname.split("/").filter(Boolean);
+  // AI 협업 오피스 2.0: passcode join, guide, assets and topics (its own module, same D1 and same messages).
+  const hubPath = url.pathname.startsWith("/api/hub") || url.pathname === "/join" || url.pathname.startsWith("/guide/");
   const participantPath = parts.length === 3 && parts[0] === "r";
   const imagePath = parts[0] === "r" && parts[2] === "image" && parts.length === 4;
   const plainError = participantPath && request.method === "GET" && ["read", "send"].includes(parts[2]);
   try {
     if (request.url.length > MAX_URL) return isApi ? apiError(new Refused("invalid")) : error("url_too_long", true);
-    if (isApi || parts[0] === "admin" || participantPath || imagePath) {
+    if (isApi || parts[0] === "admin" || participantPath || imagePath || hubPath) {
       const { estimate } = await recentCapacity(env.DB, nowSeconds());
       if (estimate >= STOP_TRAFFIC) throw new DailyCapacity();
       const mutation = request.method !== "GET" && request.method !== "HEAD" || participantPath && parts[2] === "send";
@@ -1196,6 +1199,7 @@ async function handleRequest(request: Request, env: Env, url: URL): Promise<Resp
         url.pathname.endsWith("/revoke") || url.pathname.endsWith("/revoke-all");
       if (mutation && !credentialRepair) await requireCapacity(env.DB, STOP_MUTATIONS);
     }
+    if (hubPath) return await hub(request, env, url);
     if (isApi) return await api(request, env, url);
     if (url.pathname === "/healthz" && request.method === "GET") {
       // the operator's check after a deploy, rollback or restore: a bad KEY_EPOCH is reported here

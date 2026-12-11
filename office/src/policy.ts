@@ -27,6 +27,7 @@ export const SENSITIVE = new RegExp(
     String.raw`\bxox[abprs]-[A-Za-z0-9-]{10,}`,
     String.raw`\bAIza[0-9A-Za-z_-]{30,}`,
     String.raw`\bam[kotsri]_[A-Za-z0-9_-]{20,}`,
+    String.raw`\bahk_[A-Za-z0-9_-]{20,}`,
   ].join("|"),
   "iu",
 );
@@ -89,4 +90,8 @@ export const LIMITS: Record<string, [number, number]> = {
   space: [60, 60],
   space_day: [10_000, 86400],
   admin: [60, 60], // per owner
+  hub_join: [20, 3600], // passcode attempts per source address
+  hub_read: [120, 60], // per hub member
+  hub_send: [40, 60], // per hub member
+  hub_owner: [90, 60], // per space (owner screen)
 };
