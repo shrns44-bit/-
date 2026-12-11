@@ -134,10 +134,11 @@ svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width:
 
 /* ---- main / panes ----------------------------------------------------------------------------------- */
 .hub-main { position: relative; overflow: hidden; }
-.pane { display: none; height: 100%; overflow-y: auto; padding: 18px max(16px, env(safe-area-inset-left)) 28px; overscroll-behavior: contain; }
+.pane { display: none; height: 100%; overflow-y: auto; padding: 18px max(16px, calc(50% - 520px)) 28px; overscroll-behavior: contain; }
 .pane.is-active { display: block; }
 .pane[data-pane="chat"] { padding: 0; }
 .pane[data-pane="chat"].is-active { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+@media (max-width: 719px) { .pane { padding: 14px 14px 24px; } .pane[data-pane="chat"] { padding: 0; } }
 
 .pane-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .pane-head h2 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -.02em; }
