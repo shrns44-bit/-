@@ -759,8 +759,11 @@ export async function hub(request: Request, env: Env, url: URL): Promise<Respons
         needOwner();
         const body = await readBody(request);
         if (typeof body.join_locked !== "boolean") throw new Refused("invalid");
-        await env.DB.prepare("UPDATE hub_settings SET join_locked=? WHERE room_id=?")
-          .bind(body.join_locked ? 1 : 0, roomId).run();
+        const [row] = await env.DB.batch([
+          env.DB.prepare("UPDATE hub_settings SET join_locked=? WHERE room_id=? RETURNING join_locked")
+            .bind(body.join_locked ? 1 : 0, roomId),
+        ]);
+        if (!row.results.length) throw new Refused("passcode_missing");
         return json({ ok: true, join_locked: body.join_locked });
       }
       throw new Refused("method_not_allowed");
