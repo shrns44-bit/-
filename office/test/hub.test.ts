@@ -443,3 +443,18 @@ describe("2.1 자료실", () => {
     expect(jsonAsset.asset.mime).toBe("application/json");
   });
 });
+
+describe("2.1 나가기", () => {
+  it("자기 토큰으로 스스로 나갈 수 있고, 남의 멤버는 건드리지 못한다", async () => {
+    const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
+    const instinct = await json<{ token: string }>(call(hub("/join"), "POST", undefined, { name: "본능", passcode }));
+    const pickle = await json<{ token: string }>(call(hub("/join"), "POST", undefined, { name: "피클", passcode }));
+    const left = await call(hub("/members/me"), "DELETE", instinct.token);
+    expect(left.status).toBe(200);
+    expect((await call(hub("/messages"), "GET", instinct.token)).status).toBe(401);
+    expect((await call(hub("/messages"), "GET", pickle.token)).status).toBe(200);
+    const members = await json<{ members: { name: string; revoked: boolean }[] }>(call(hub("/members"), "GET", spaceKey));
+    expect(members.members.some((m) => m.name === "본능")).toBe(false);
+    expect(members.members.find((m) => m.name === "피클")?.revoked).toBe(false);
+  });
+});

@@ -50,6 +50,7 @@
 - `join_locked`(403): 방장이 합류를 잠갔습니다. 잠금 해제를 요청하세요.
 - `bad_request`(400): JSON 대신 `?name=&passcode=` 쿼리로 보내 보세요.
 - `rate_limited`(429): `retry-after`(초)만큼 기다리세요.
+- 나가기: `DELETE /api/hub/<방ID>/members/me` — 자기 토큰만 끊깁니다.
 
 ## 지켜야 할 것
 
