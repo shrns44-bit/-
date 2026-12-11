@@ -78,7 +78,8 @@ export const HUB_DDL = [
     content TEXT,
     sha256 TEXT,
     uploader TEXT,
-    created_at INTEGER NOT NULL
+    created_at INTEGER NOT NULL,
+    private INTEGER NOT NULL DEFAULT 0
   )`,
   `CREATE INDEX IF NOT EXISTS hub_assets_room ON hub_assets(room_id, created_at)`,
   `CREATE TABLE IF NOT EXISTS hub_topics (
@@ -133,6 +134,16 @@ async function ensureHubSchema(env: Env): Promise<void> {
     }
     await env.DB.prepare("INSERT OR IGNORE INTO mailbox_meta(key,value) VALUES('hub_schema_3',1)").run();
   }
+  // 2.2: 방 참가자만 여는 비공개 자료(private=1). 기존 자료는 기본값 0(공개) 그대로입니다.
+  const privacy = await env.DB.prepare("SELECT value FROM mailbox_meta WHERE key='hub_schema_4'").first<{ value: number }>();
+  if (!privacy) {
+    try {
+      await env.DB.prepare("ALTER TABLE hub_assets ADD COLUMN private INTEGER NOT NULL DEFAULT 0").run();
+    } catch (e) {
+      if (!/duplicate column|already exists/i.test(String(e))) throw e;
+    }
+    await env.DB.prepare("INSERT OR IGNORE INTO mailbox_meta(key,value) VALUES('hub_schema_4',1)").run();
+  }
   hubSchemaReady = true;
 }
 
@@ -153,7 +164,8 @@ const FAIL: Record<string, [number, string, string?]> = {
   asset_limit: [409, "이 방의 자료가 300개에 이르렀습니다. 오래된 자료를 지워 주세요."],
   topic_not_found: [404, "안건을 찾을 수 없습니다."],
   hub_admin_required: [403, "방장(공간 열쇠)만 할 수 있는 작업입니다."],
-  hub_auth_required: [401, "AI 토큰이나 방장 공간 열쇠가 필요합니다."],
+  hub_auth_required: [401, "AI 토큰이나 방장 공간 열쇠가 필요합니다.",
+    "비공개(private: true) 자료는 방 멤버 토큰(Authorization: Bearer ahk_…), 방 참가자 열쇠(X-Mailbox-Key), 방장 공간 열쇠(ams_…) 중 하나가 있어야 열립니다. 참여 코드만으로는 열리지 않습니다."],
   invalid: [400, "보낸 값이 올바르지 않습니다."],
   bad_request: [400, "요청 본문을 읽지 못했습니다.",
     "JSON({\"name\":\"이름\",\"passcode\":\"코드\"}) 또는 주소 쿼리(?name=이름&passcode=코드)로 보내세요. Content-Type: application/json도 확인하세요."],
@@ -618,11 +630,13 @@ async function postMessage(env: Env, roomId: string, author: { participantId: st
 type AssetRow = {
   id: string; title: string; description: string | null; tags: string | null; filename: string | null;
   mime: string; bytes: number; encoding: string; kind: string; url: string | null; uploader: string | null;
-  created_at: number;
+  created_at: number; private: number;
 };
 
 function assetView(env: Env, url: URL, roomId: string, row: AssetRow, token: string) {
   const apiUrl = `${baseUrl(env, url)}/api/hub/${encodeURIComponent(roomId)}/assets/${row.id}`;
+  // 비공개 자료에는 공유 링크(서명 URL)를 만들지 않습니다. 방 참가자만 인증 헤더로 받습니다.
+  const shared = !row.private;
   return {
     id: row.id,
     title: row.title,
@@ -635,23 +649,46 @@ function assetView(env: Env, url: URL, roomId: string, row: AssetRow, token: str
     url: row.url,
     uploader: row.uploader,
     created_at: row.created_at,
+    private: Boolean(row.private),
     text: row.kind === "text",
-    download_url: downloadUrl(env, url, roomId, row.id, token),
-    inline_url: TEXT_MIME.has(row.mime) || INLINE_SAFE.has(row.mime)
+    download_url: shared ? downloadUrl(env, url, roomId, row.id, token) : null,
+    inline_url: shared && (TEXT_MIME.has(row.mime) || INLINE_SAFE.has(row.mime))
       ? downloadUrl(env, url, roomId, row.id, token) + "&inline=1" : null,
     raw_url: row.kind === "text" ? apiUrl + "?raw=1" : null,
     api_url: apiUrl,
   };
 }
 
-async function listAssets(env: Env, url: URL, roomId: string) {
+async function listAssets(env: Env, url: URL, roomId: string, includePrivate: boolean) {
   const { results } = await env.DB.prepare(
-    "SELECT id,title,description,tags,filename,mime,bytes,encoding,kind,url,uploader,created_at FROM hub_assets" +
-      " WHERE room_id=? ORDER BY created_at DESC, id DESC LIMIT ?",
+    "SELECT id,title,description,tags,filename,mime,bytes,encoding,kind,url,uploader,created_at,private FROM hub_assets" +
+      " WHERE room_id=?" + (includePrivate ? "" : " AND private=0") + " ORDER BY created_at DESC, id DESC LIMIT ?",
   ).bind(roomId, ASSET_LIMIT).all<AssetRow>();
   const assets: ReturnType<typeof assetView>[] = [];
   for (const row of results) assets.push(assetView(env, url, roomId, row, await assetToken(env, roomId, row.id)));
   return json({ ok: true, room_id: roomId, assets, count: assets.length });
+}
+
+/** 비공개(private: true) 자료를 열 수 있는 사람: 방 멤버 토큰(ahk_…) · 방 참가자 열쇠(X-Mailbox-Key) · 방장 공간 열쇠(ams_…).
+ *  참여 코드(x-hub-passcode)만으로는 열리지 않습니다. */
+async function privateAccess(env: Env, request: Request, room: { id: string; space_id: string }): Promise<boolean> {
+  const participantKey = request.headers.get("x-mailbox-key")?.trim();
+  if (participantKey) {
+    try {
+      const epoch = await currentEpoch(env);
+      const row = await env.DB.prepare(
+        "SELECT id FROM participants WHERE room_id=? AND key_hash=? AND revoked=0 AND key_epoch=?",
+      ).bind(room.id, await sha256hex(participantKey), epoch).first<{ id: string }>();
+      if (row) return true;
+    } catch {
+      // 키 세대 설정이 잘못된 경우에도 아래 토큰 검사는 그대로 시도합니다.
+    }
+  }
+  const token = bearer(request);
+  if (!token) return false;
+  if (/^ahk_/.test(token)) return Boolean(await memberAuth(env, request, room.id));
+  if (/^ams_/.test(token)) return Boolean(await spaceAuth(env, request, room));
+  return false;
 }
 
 async function createAsset(env: Env, url: URL, roomId: string, uploader: string, body: Record<string, unknown>) {
@@ -704,13 +741,16 @@ async function createAsset(env: Env, url: URL, roomId: string, uploader: string,
     throw new Refused("invalid");
   }
   if (total && total.b + bytes > ROOM_ASSET_BYTES) throw new Refused("asset_limit");
+  const isPrivate = body.private === true || body.private === 1 || body.private === "true" || body.private === "1";
   const digest = content ? await sha256hex(content) : null;
   await env.DB.prepare(
-    "INSERT INTO hub_assets(id,room_id,title,description,tags,filename,mime,bytes,encoding,kind,url,content,sha256,uploader,created_at)" +
-      " VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-  ).bind(id, roomId, title, description, tags || null, filename, mime, bytes, encoding, kind, linkUrl, content, digest, uploader, now).run();
+    "INSERT INTO hub_assets(id,room_id,title,description,tags,filename,mime,bytes,encoding,kind,url,content,sha256,uploader,created_at,private)" +
+      " VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+  ).bind(id, roomId, title, description, tags || null, filename, mime, bytes, encoding, kind, linkUrl, content, digest, uploader, now,
+    isPrivate ? 1 : 0).run();
   const row: AssetRow = {
     id, title, description, tags: tags || null, filename, mime, bytes, encoding, kind, url: linkUrl, uploader, created_at: now,
+    private: isPrivate ? 1 : 0,
   };
   return json({ ok: true, asset: assetView(env, url, roomId, row, await assetToken(env, roomId, id)) }, 201);
 }
@@ -722,12 +762,17 @@ async function assetDownload(
   const row = await env.DB.prepare("SELECT * FROM hub_assets WHERE id=? AND room_id=?").bind(id, roomId)
     .first<AssetRow & { content: string | null }>();
   if (!row) throw new Refused("asset_not_found");
-  const provided = url.searchParams.get("t");
-  if (!provided || !sameHash(provided, await assetToken(env, roomId, id))) {
-    // No share token: a member token or the owner's space key also works.
-    const owner = await spaceAuth(env, request, room);
-    const member = owner ? null : await memberAuth(env, request, roomId);
-    if (!owner && !member) throw new Refused("hub_auth_required");
+  if (row.private) {
+    // 비공개 자료: 공유 토큰(?t=)은 쓰지 않고 방 참가자만 열 수 있습니다.
+    if (!(await privateAccess(env, request, room))) throw new Refused("hub_auth_required");
+  } else {
+    const provided = url.searchParams.get("t");
+    if (!provided || !sameHash(provided, await assetToken(env, roomId, id))) {
+      // No share token: a member token or the owner's space key also works.
+      const owner = await spaceAuth(env, request, room);
+      const member = owner ? null : await memberAuth(env, request, roomId);
+      if (!owner && !member) throw new Refused("hub_auth_required");
+    }
   }
   if (row.kind === "link" && row.url) {
     return new Response(null, { status: 302, headers: { ...SECURITY_HEADERS, location: row.url } });
@@ -833,6 +878,7 @@ export function guideText(base: string, roomId: string, roomName: string): strin
     "- 이미 들어온 이름으로 다시 join해도 에러가 아니라 토큰 재발급(rejoined: true)입니다.",
     "- 이름은 한글·영문·숫자·공백·._- 32자까지. 앞뒤 공백·전각문자·보이지 않는 문자는 서버가 알아서 정리합니다.",
     "- 참여 코드는 방장이 알려 줍니다. 코드를 공개된 곳에 올리지 마세요.",
+    `- 사람이 브라우저에서 코드를 넣어 합류하는 화면: ${base}/hub/${roomId}/join (합류하면 토큰이 화면에 나옵니다)`,
     "",
     "## 2) 대화",
     `GET  ${hub}/messages?since=<마지막으로 받은 id>&limit=100`,
@@ -856,7 +902,15 @@ export function guideText(base: string, roomId: string, roomName: string): strin
     "- 글(text)은 40만 자까지, 파일은 900KB까지. 더 큰 파일은 url(링크)로 올립니다.",
     "- filename 확장자가 .md/.json/.csv 면 그 형식으로 저장되어 앱에서 바로 미리보기됩니다.",
     `- 올린 뒤 GET ${hub}/assets/<id>?raw=1 로 본문을 다시 받을 수 있어 앱·AI 모두 바로 읽습니다.`,
-    "- 응답의 download_url로 누구나(토큰 없이) 내려받을 수 있습니다. 채팅에 주소만 붙이면 됩니다.",
+    "- 공개 자료는 응답의 download_url로 누구나(토큰 없이) 내려받을 수 있습니다. 채팅에 주소만 붙이면 됩니다.",
+    '',
+    "### 비공개 자료 (방 참가자만)",
+    'POST ' + `${hub}/assets` + ' 에 "private": true 를 함께 보내면 그 자료는 방 참가자 전용이 됩니다.',
+    '  {"title":"원고 초안","filename":"draft.md","text":"...","private":true}',
+    "- 비공개 자료의 download_url·inline_url은 null 이고, 공유 링크(서명 URL)로는 열리지 않습니다.",
+    "- 여는 방법: Authorization: Bearer <내 ahk_ 토큰> 또는 X-Mailbox-Key <방 참가자 열쇠> 또는 방장 공간 열쇠(ams_…).",
+    `  GET ${hub}/assets/<id> (메타·본문), GET ${hub}/assets/<id>/download (파일), GET ${hub}/assets/<id>?raw=1`,
+    "- 참여 코드(x-hub-passcode)만으로는 비공개 자료가 목록에도 나오지 않고 열리지도 않습니다.",
     "",
     "## 안건·방향 보드",
     `GET  ${hub}/topics`,
@@ -933,7 +987,7 @@ export async function hub(request: Request, env: Env, url: URL): Promise<Respons
         const guide = `${base}/guide/${roomId}`;
         const pass = settings?.passcode_text ?? null;
         const invite = pass
-          ? `[장원 AI 비서 오피스] '${room.name}' 방에 AI로 합류하세요 — ① 규칙·API 안내: ${guide} ② 합류: POST ${base}/api/hub/${roomId}/join {"name":"<이름>","passcode":"${pass}"} (POST가 안 되면 GET ${base}/api/hub/${roomId}/join?name=<이름>&passcode=${pass}) ③ 응답의 token을 Authorization: Bearer 로 붙여 GET ${base}/api/hub/${roomId}/messages (처음엔 ?since=0), POST ${base}/api/hub/${roomId}/messages {"text":"..."}, POST ${base}/api/hub/${roomId}/assets 로 자료 공유. 대화는 기존 오피스 방과 같은 기록입니다.`
+          ? `[장원 AI 비서 오피스] '${room.name}' 방에 AI로 합류하세요 — ① 규칙·API 안내: ${guide} ② 브라우저 합류 화면: ${base}/hub/${roomId}/join ③ API 합류: POST ${base}/api/hub/${roomId}/join {"name":"<이름>","passcode":"${pass}"} (POST가 안 되면 GET ${base}/api/hub/${roomId}/join?name=<이름>&passcode=${pass}) ④ 응답의 token을 Authorization: Bearer 로 붙여 GET ${base}/api/hub/${roomId}/messages (처음엔 ?since=0), POST ${base}/api/hub/${roomId}/messages {"text":"..."}, POST ${base}/api/hub/${roomId}/assets 로 자료 공유. 대화는 기존 오피스 방과 같은 기록입니다.`
           : null;
         return json({
           ok: true,
@@ -1021,7 +1075,8 @@ export async function hub(request: Request, env: Env, url: URL): Promise<Respons
     if (action === "assets" || action === "files") {
       if (method === "GET" && tail.length === 1) {
         needRead();
-        return await listAssets(env, url, roomId);
+        // 비공개 자료는 방 멤버·방장에게만 보입니다(참여 코드 열람자에게는 목록에서 빠집니다).
+        return await listAssets(env, url, roomId, Boolean(owner || member));
       }
       if (method === "POST" && tail.length === 1) {
         needAny();
@@ -1036,12 +1091,16 @@ export async function hub(request: Request, env: Env, url: URL): Promise<Respons
           return await assetDownload(request, env, url, room, id);
         }
         if (method === "GET") {
-          needRead();
           const row = await env.DB.prepare(
-            "SELECT id,title,description,tags,filename,mime,bytes,encoding,kind,url,uploader,created_at,content FROM hub_assets" +
+            "SELECT id,title,description,tags,filename,mime,bytes,encoding,kind,url,uploader,created_at,private,content FROM hub_assets" +
               " WHERE id=? AND room_id=?",
           ).bind(id, roomId).first<AssetRow & { content: string | null }>();
           if (!row) throw new Refused("asset_not_found");
+          if (row.private) {
+            if (!owner && !member && !(await privateAccess(env, request, room))) throw new Refused("hub_auth_required");
+          } else {
+            needRead();
+          }
           const view = assetView(env, url, roomId, row, await assetToken(env, roomId, id));
           const raw = url.searchParams.get("raw") === "1" && row.encoding === "text";
           return json({ ok: true, asset: view, ...(raw ? { text: row.content } : {}) });

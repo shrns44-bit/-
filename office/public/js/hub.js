@@ -185,7 +185,7 @@ async function shareText(value) {
 function inviteLine(code) {
   const name = state.info?.room?.name || "방";
   const hub = `${BASE}/api/hub/${roomId}`;
-  return `[장원 AI 비서 오피스] '${name}' 방에 AI로 합류하세요 — ① 규칙·API 안내: ${BASE}/guide/${roomId} ② 합류: POST ${hub}/join {"name":"<이름>","passcode":"${code}"} (POST가 막히면 GET ${hub}/join?name=<이름>&passcode=${code}) ③ 응답의 token을 Authorization: Bearer 로 붙여 GET ${hub}/messages (처음엔 ?since=0), POST ${hub}/messages {"text":"..."}, POST ${hub}/assets 로 자료 공유. 대화는 기존 오피스 방과 같은 기록입니다.`;
+  return `[장원 AI 비서 오피스] '${name}' 방에 AI로 합류하세요 — ① 규칙·API 안내: ${BASE}/guide/${roomId} ② 브라우저 합류 화면: ${BASE}/hub/${roomId}/join ③ API 합류: POST ${hub}/join {"name":"<이름>","passcode":"${code}"} (POST가 막히면 GET ${hub}/join?name=<이름>&passcode=${code}) ④ 응답의 token을 Authorization: Bearer 로 붙여 GET ${hub}/messages (처음엔 ?since=0), POST ${hub}/messages {"text":"..."}, POST ${hub}/assets 로 자료 공유. 대화는 기존 오피스 방과 같은 기록입니다.`;
 }
 function inviteGet(code) {
   return `GET ${BASE}/api/hub/${roomId}/join?name=<이름>&passcode=${code}\n예) 이름이 한글이면 URL 인코딩: ?name=%EB%B3%B8%EB%8A%A5&passcode=${code}`;
@@ -603,6 +603,17 @@ const previewObserver = "IntersectionObserver" in window
   }, { rootMargin: "120px" })
   : null;
 
+/** 비공개 자료는 공유 링크가 없으므로, 권한 헤더로 내려받아 화면에서만 쓰는 임시 URL을 만듭니다. */
+async function assetObjectUrl(asset) {
+  if (!asset) throw new Error("자료를 찾을 수 없습니다.");
+  if (!asset.private) return asset.download_url;
+  const response = await fetch(`/api/hub/${roomId}/assets/${asset.id}/download`, {
+    headers: authHeaders(), cache: "no-store", credentials: "omit",
+  });
+  if (!response.ok) throw new Error("비공개 자료를 열 권한이 없습니다.");
+  return URL.createObjectURL(await response.blob());
+}
+
 function renderAssets() {
   const list = $("#asset-list");
   list.replaceChildren();
@@ -617,7 +628,14 @@ function renderAssets() {
     const card = el("article", { class: "asset" });
     const thumb = el("div", { class: "asset-thumb" + (kind === "image" ? "" : " empty") });
     if (kind === "image") {
-      thumb.append(el("img", { src: asset.download_url, alt: asset.title, loading: "lazy" }));
+      // 비공개 이미지는 서명 링크가 없어 토큰 헤더로 받아 임시 URL로 보여 줍니다.
+      if (asset.private) {
+        const img = el("img", { alt: asset.title, loading: "lazy" });
+        thumb.append(img);
+        assetObjectUrl(asset).then((src) => { img.src = src; }).catch(() => { img.alt = "비공개 이미지"; });
+      } else {
+        thumb.append(el("img", { src: asset.download_url, alt: asset.title, loading: "lazy" }));
+      }
     } else if (kind === "text") {
       const pre = el("pre", { class: "asset-pre", text: state.textCache.get(asset.id) || "불러오는 중…" });
       pre.dataset.asset = asset.id;
@@ -629,6 +647,7 @@ function renderAssets() {
     }
     const head = el("div", { class: "asset-head" },
       el("b", { class: "asset-title", text: asset.title }),
+      asset.private ? el("span", { class: "kind-pill", text: "비공개" }) : null,
       el("span", { class: "kind-pill", text: asset.kind === "link" ? "링크" : kind === "text" ? "글" : kind === "image" ? "이미지" : "파일" }),
     );
     const tags = el("div", { class: "chips" }, ...(asset.tags || []).map((tag) => el("span", { class: "chip-tag", text: "#" + tag })));
@@ -639,6 +658,7 @@ function renderAssets() {
         ? el("button", { class: "btn small btn-ghost", type: "button", text: "본문 복사", onclick: () => copyAssetText(asset) })
         : el("button", { class: "btn small btn-ghost", type: "button", text: kind === "link" ? "주소 복사" : "링크 복사", onclick: async () => {
           const value = kind === "link" ? asset.url : asset.download_url;
+          if (!value) { toast("비공개 자료는 공유 링크가 없습니다. 방 참가자만 열 수 있습니다."); return; }
           toast((await copyText(value)) ? "복사했습니다." : "복사하지 못했습니다.");
         } }),
       el("button", { class: "btn small btn-ghost", type: "button", text: "대화에 공유", onclick: () => shareAssetToChat(asset) }),
@@ -700,6 +720,8 @@ async function submitAsset() {
     description: $("#asset-desc").value.trim() || null,
     tags: $("#asset-tags").value.split(",").map((t) => t.trim()).filter(Boolean),
   };
+  // 2.2: 비공개 자료 — 방 참가자(토큰·참가자 열쇠·방장)만 열람합니다.
+  if ($("#asset-private")?.checked) body.private = true;
   try {
     if (assetMode === "file") {
       const file = $("#asset-file").files[0];
@@ -776,7 +798,7 @@ async function openAsset(id) {
   if (!asset) return;
   viewerAsset = asset;
   const kind = assetKind(asset);
-  $("#viewer-kind").textContent = asset.kind === "link" ? "링크" : kind === "text" ? "글" : kind === "image" ? "이미지" : "파일";
+  $("#viewer-kind").textContent = asset.private ? "비공개" : asset.kind === "link" ? "링크" : kind === "text" ? "글" : kind === "image" ? "이미지" : "파일";
   $("#viewer-title").textContent = asset.title;
   $("#viewer-meta").textContent = `${asset.filename || ""} ${asset.bytes ? "· " + size(asset.bytes) : ""} · ${asset.uploader || ""} · ${when(asset.created_at)}`;
   $("#viewer-desc").hidden = !asset.description;
@@ -785,13 +807,21 @@ async function openAsset(id) {
   const body = $("#viewer-body");
   body.replaceChildren();
   const download = $("#viewer-download");
-  download.href = kind === "link" ? asset.url : asset.download_url;
+  download.href = kind === "link" ? asset.url : asset.download_url || "#";
   download.textContent = kind === "link" ? "열기" : "내려받기";
+  if (asset.private && kind !== "link") {
+    download.removeAttribute("download");
+    assetObjectUrl(asset)
+      .then((src) => { download.href = src; download.download = asset.filename || "download"; })
+      .catch(() => { download.hidden = true; });
+  }
   $("#viewer-copy").hidden = kind !== "text" && kind !== "link";
   $("#viewer-delete").hidden = !state.space;
   $("#viewer-share").hidden = !canWrite();
   if (kind === "image") {
-    body.append(el("img", { src: asset.download_url, alt: asset.title }));
+    const img = el("img", { alt: asset.title });
+    body.append(img);
+    assetObjectUrl(asset).then((src) => { img.src = src; }).catch(() => { body.append(el("p", { class: "hint", text: "이미지를 열 권한이 없습니다." })); });
   } else if (kind === "text") {
     const pre = el("pre", { text: "불러오는 중…" });
     body.append(pre);

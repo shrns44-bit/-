@@ -44,8 +44,10 @@ export async function serveAsset(request: Request, env: Env, url: URL) {
   if (request.headers.has("authorization") || request.headers.has("x-mailbox-key") || url.searchParams.has("k"))
     return json({ error: "not_found" }, 404);
   const hubShell = ["/hub", "/hub/"].includes(url.pathname) || /^\/hub\/[\w-]+\/?$/.test(url.pathname);
+  // 2.2: AI 합류 화면 — /hub/<방>/join 과 (브라우저가 연) /join 은 정식 HTML 페이지를 보냅니다.
+  const joinShell = /^\/hub\/[\w-]+\/join\/?$/.test(url.pathname) || url.pathname === "/join";
   const shell = ["/", "/app", "/app/"].includes(url.pathname) || /^\/(?:app|r)\/[\w-]+\/?$/.test(url.pathname);
-  const path = hubShell ? "/hub.html" : shell ? "/index.html" : url.pathname;
+  const path = joinShell ? "/join.html" : hubShell ? "/hub.html" : shell ? "/index.html" : url.pathname;
   const asset = await env.ASSETS!.fetch(new Request(url.origin + path, { method: request.method }));
   const headers = new Headers(asset.headers);
   for (const [key, value] of Object.entries(SECURITY_HEADERS)) headers.set(key, value);

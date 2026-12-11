@@ -475,3 +475,139 @@ describe("2.1 나가기", () => {
     expect(participants.participants.some((p) => p.name === "진짜AI")).toBe(true);
   });
 });
+
+// ---- 2.2: 브라우저 합류 화면 · 비공개 자료 ------------------------------------------------------------
+
+describe("2.2 합류 화면", () => {
+  async function passcode() {
+    return (await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}))).passcode;
+  }
+  function browser(path: string) {
+    return worker.fetch(new Request("http://127.0.0.1" + path, {
+      headers: { accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" },
+    }), local);
+  }
+
+  it("방 주소의 정식 합류 화면은 HTML 로 열리고, 입력칸 3개가 있으며 실제 코드는 들어 있지 않다", async () => {
+    const code = await passcode();
+    const page = await browser(`/hub/${roomId}/join`);
+    expect(page.status).toBe(200);
+    expect(page.headers.get("content-type")).toContain("text/html");
+    expect(page.headers.get("content-security-policy")).toContain("script-src 'self'");
+    expect(page.headers.get("x-frame-options")).toBe("DENY");
+    const html = await page.text();
+    for (const marker of ['id="join-name"', 'name="name"', 'id="join-role"', 'id="join-passcode"',
+      'name="passcode"', 'type="password"', 'id="join-submit"', 'id="join-form"']) {
+      expect(html).toContain(marker);
+    }
+    expect(html).toContain("합류하기");
+    expect(html).not.toContain(code);
+    // 화면 스크립트에도 코드가 없고, 합류는 같은 주소의 JSON API 로 보냅니다.
+    const script = await call("/js/join.js");
+    expect(script.status).toBe(200);
+    const js = await script.text();
+    expect(js).not.toContain(code);
+    expect(js).toContain("/join");
+    expect(js).toContain('content-type": "application/json"');
+    expect(js).not.toContain("innerHTML");
+  });
+
+  it("루트 /join 은 브라우저면 같은 합류 화면이고, passcode 가 있으면 예전처럼 JSON 이다", async () => {
+    const code = await passcode();
+    const page = await browser(`/join?room=${roomId}`);
+    expect(page.status).toBe(200);
+    expect(page.headers.get("content-type")).toContain("text/html");
+    expect(await page.text()).toContain('id="join-form"');
+
+    // Accept 가 text/html 이어도 passcode 가 붙은 AI 호출은 JSON 그대로입니다.
+    const api = await browser(`/join?room=${roomId}&name=${encodeURIComponent("피클")}&passcode=${code}`);
+    expect(api.headers.get("content-type")).toContain("application/json");
+    expect((await api.json<{ token: string }>()).token).toMatch(/^ahk_/);
+
+    // 브라우저가 아닌 호출(Accept 없음)은 지금처럼 JSON 규칙을 따릅니다.
+    expect((await get(`/join?room=${roomId}`)).status).toBe(403);
+  });
+});
+
+describe("2.2 비공개 자료", () => {
+  async function member(name = "본능") {
+    const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
+    return json<{ token: string }>(call(hub("/join"), "POST", undefined, { name, passcode }));
+  }
+
+  it("private: true 자료는 공유 링크가 없고, 멤버 토큰·참가자 열쇠·방장 키가 있어야 열린다", async () => {
+    const { token } = await member();
+    // 합류가 코드를 새로 발급하므로 방장 정보에서 현재 코드를 읽습니다.
+    const { passcode } = await json<{ passcode: string }>(call(`/api/hub/${roomId}`, "GET", spaceKey));
+    const created = await json<{ asset: { id: string; private: boolean; download_url: string | null; inline_url: string | null } }>(
+      call(hub("/assets"), "POST", token, {
+        title: "비공개 원고", filename: "secret.txt", text: "비공개 자료 본문입니다", private: true,
+      }),
+      201,
+    );
+    const id = created.asset.id;
+    expect(created.asset.private).toBe(true);
+    // 공개 자료와 달리 서명 링크를 만들지 않습니다.
+    expect(created.asset.download_url).toBeNull();
+    expect(created.asset.inline_url).toBeNull();
+
+    // 1) 토큰도 코드도 없으면 파일·본문 모두 401
+    expect((await get(`/api/hub/${roomId}/assets/${id}/download`)).status).toBe(401);
+    expect((await get(`/api/hub/${roomId}/assets/${id}`)).status).toBe(401);
+    expect((await get(`/api/hub/${roomId}/assets/${id}?raw=1`)).status).toBe(401);
+
+    // 2) 참여 코드 열람자만으로는 열리지 않고 목록에도 나오지 않습니다.
+    const reader = (path: string) => worker.fetch(new Request("http://127.0.0.1" + path, {
+      headers: { "x-hub-passcode": passcode },
+    }), local);
+    expect((await reader(`/api/hub/${roomId}/assets/${id}/download`)).status).toBe(401);
+    expect((await reader(`/api/hub/${roomId}/assets/${id}?raw=1`)).status).toBe(401);
+    const readerList = await json<{ assets: { id: string }[] }>(reader(`/api/hub/${roomId}/assets`));
+    expect(readerList.assets.some((a) => a.id === id)).toBe(false);
+
+    // 3) 방 멤버 토큰은 본문·파일을 열 수 있습니다.
+    const raw = await json<{ text: string }>(call(hub(`/assets/${id}?raw=1`), "GET", token));
+    expect(raw.text).toContain("비공개 자료 본문");
+    const file = await call(hub(`/assets/${id}/download`), "GET", token);
+    expect(file.status).toBe(200);
+    expect(await file.text()).toContain("비공개 자료 본문");
+
+    // 4) 방장 공간 열쇠도 열 수 있고, 멤버 목록에는 비공개 표시가 붙습니다.
+    expect((await call(hub(`/assets/${id}/download`), "GET", spaceKey)).status).toBe(200);
+    const memberList = await json<{ assets: { id: string; private: boolean }[] }>(call(hub("/assets"), "GET", token));
+    expect(memberList.assets.find((a) => a.id === id)?.private).toBe(true);
+
+    // 5) 메일함 참가자 열쇠(X-Mailbox-Key)를 가진 AI도 열 수 있습니다.
+    const participant = await json<{ key: string }>(
+      call(`/api/rooms/${roomId}/participants`, "POST", spaceKey, { name: "진짜AI", kind: "assistant" }),
+    );
+    const withKey = await worker.fetch(new Request(`http://127.0.0.1/api/hub/${roomId}/assets/${id}/download`, {
+      headers: { "x-mailbox-key": participant.key },
+    }), local);
+    expect(withKey.status).toBe(200);
+    expect(await withKey.text()).toContain("비공개 자료 본문");
+  });
+
+  it("공개 자료는 지금처럼 서명 링크로 누구나 내려받는다", async () => {
+    const { token } = await member();
+    const created = await json<{ asset: { id: string; private: boolean; download_url: string } }>(
+      call(hub("/assets"), "POST", token, { title: "공개 안내", filename: "open.txt", text: "공개 본문" }),
+      201,
+    );
+    expect(created.asset.private).toBe(false);
+    const path = created.asset.download_url.replace("https://mailbox.example.test", "");
+    const downloaded = await get(path);
+    expect(downloaded.status).toBe(200);
+    expect(await downloaded.text()).toContain("공개 본문");
+  });
+
+  it("안내(/guide)는 합류 화면 주소와 private 옵션을 알려 주고, 코드는 담지 않는다", async () => {
+    const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
+    const guide = await call(`/guide/${roomId}`);
+    expect(guide.status).toBe(200);
+    const text = await guide.text();
+    expect(text).toContain(`/hub/${roomId}/join`);
+    expect(text).toContain('"private": true');
+    expect(text).not.toContain(passcode);
+  });
+});

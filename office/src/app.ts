@@ -1185,7 +1185,12 @@ async function handleRequest(request: Request, env: Env, url: URL): Promise<Resp
   const isApi = url.pathname.startsWith("/api/");
   const parts = url.pathname.split("/").filter(Boolean);
   // AI 협업 오피스 2.0: passcode join, guide, assets and topics (its own module, same D1 and same messages).
-  const hubPath = url.pathname.startsWith("/api/hub") || url.pathname === "/join" || url.pathname.startsWith("/guide/");
+  // 2.2: 브라우저가 연 /join (passcode 없이 text/html) 은 정식 합류 화면(public/join.html)으로 보냅니다.
+  //      passcode 가 붙은 기존 AI GET 호출은 그대로 JSON 입니다.
+  const joinBrowser = request.method === "GET" && url.pathname === "/join" &&
+    !url.searchParams.has("passcode") && (request.headers.get("accept") ?? "").toLowerCase().includes("text/html");
+  const hubPath = !joinBrowser &&
+    (url.pathname.startsWith("/api/hub") || url.pathname === "/join" || url.pathname.startsWith("/guide/"));
   const participantPath = parts.length === 3 && parts[0] === "r";
   const imagePath = parts[0] === "r" && parts[2] === "image" && parts.length === 4;
   const plainError = participantPath && request.method === "GET" && ["read", "send"].includes(parts[2]);

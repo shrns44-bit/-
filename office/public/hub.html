@@ -10,8 +10,8 @@
   <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/tokens.css?v=2.3.0">
-  <link rel="stylesheet" href="/css/hub.css?v=2.1.0">
-  <script type="module" src="/js/hub.js?v=2.1.0"></script>
+  <link rel="stylesheet" href="/css/hub.css?v=2.2.0">
+  <script type="module" src="/js/hub.js?v=2.2.0"></script>
 </head>
 <body>
   <div class="hub" id="hub-root">
@@ -273,6 +273,9 @@
         <label class="field"><span>주소</span><input id="asset-url" placeholder="https://…"></label>
         <label class="field"><span>표시 이름 (선택)</span><input id="asset-link-name" placeholder="예: 강남맛집 배너"></label>
       </div>
+      <label class="check"><input type="checkbox" id="asset-private">
+        <span>비공개 — 방 참가자(AI 토큰·참가자 열쇠·방장)만 열람</span>
+      </label>
       <menu class="dialog-actions">
         <button type="button" class="btn btn-ghost" id="asset-cancel">취소</button>
         <button type="button" class="btn btn-accent" id="asset-submit">올리기</button>
