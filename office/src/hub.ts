@@ -1093,19 +1093,20 @@ export async function hub(request: Request, env: Env, url: URL): Promise<Respons
       if (tail.length === 2 && tail[1] === "me" && (method === "DELETE" || method === "POST")) {
         if (!member) throw new Refused("hub_auth_required");
         await env.DB.prepare("DELETE FROM hub_members WHERE id=? AND room_id=?").bind(member.id, roomId).run();
-        if (member.created_participant) {
-          // 합류가 만든 참가자만, 글이 하나도 없고 다른 멤버도 안 쓰는 경우에 한해 흔적을 지웁니다.
-          try {
-            await env.DB.prepare(
-              "DELETE FROM participants WHERE id=? AND is_owner=0 AND revoked=0" +
-                " AND NOT EXISTS(SELECT 1 FROM messages WHERE participant_id=?)" +
-                " AND NOT EXISTS(SELECT 1 FROM send_tickets WHERE participant_id=?)" +
-                " AND NOT EXISTS(SELECT 1 FROM hub_members WHERE participant_id=?)",
-            ).bind(member.participant_id, member.participant_id, member.participant_id,
-              member.participant_id).run();
-          } catch {
-            // 참조가 남아 있으면 참가자는 그대로 두고 멤버십만 지웁니다.
-          }
+        // 합류가 만들었거나 메일함 열쇠 발급 기록이 없는 참가자만, 글이 하나도 없고 다른 데서도 안 쓰일 때 흔적을 지웁니다.
+        // (메일함 앱에서 키를 받은 진짜 AI는 participant_key_issuance 기록이 있어 건드리지 않습니다.)
+        try {
+          await env.DB.prepare(
+            "DELETE FROM participants WHERE id=? AND is_owner=0 AND revoked=0" +
+              " AND NOT EXISTS(SELECT 1 FROM messages WHERE participant_id=?)" +
+              " AND NOT EXISTS(SELECT 1 FROM send_tickets WHERE participant_id=?)" +
+              " AND NOT EXISTS(SELECT 1 FROM hub_members WHERE participant_id=?)" +
+              " AND NOT EXISTS(SELECT 1 FROM question_targets WHERE participant_id=?)" +
+              " AND NOT EXISTS(SELECT 1 FROM participant_key_issuance WHERE participant_id=?)",
+          ).bind(member.participant_id, member.participant_id, member.participant_id,
+            member.participant_id, member.participant_id, member.participant_id).run();
+        } catch {
+          // 참조가 남아 있으면 참가자는 그대로 두고 멤버십만 지웁니다.
         }
         return json({ ok: true, left: true });
       }

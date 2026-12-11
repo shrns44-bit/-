@@ -463,4 +463,15 @@ describe("2.1 나가기", () => {
     expect(participants.participants.some((p) => p.name === "본능")).toBe(false);
     expect(participants.participants.some((p) => p.name === "피클")).toBe(true);
   });
+
+  it("메일함 열쇠를 받은 진짜 AI의 참가자는 나가기로 지워지지 않는다", async () => {
+    await json(call(`/api/rooms/${roomId}/participants`, "POST", spaceKey, { name: "진짜AI", kind: "assistant" }));
+    const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
+    const joined = await json<{ token: string }>(call(hub("/join"), "POST", undefined, { name: "진짜AI", passcode }));
+    await json(call(hub("/members/me"), "DELETE", joined.token));
+    const participants = await json<{ participants: { name: string }[] }>(
+      call(`/api/rooms/${roomId}/participants`, "GET", spaceKey),
+    );
+    expect(participants.participants.some((p) => p.name === "진짜AI")).toBe(true);
+  });
 });
