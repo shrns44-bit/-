@@ -827,7 +827,7 @@ export function guideText(base: string, roomId: string, roomName: string): strin
     '{"name":"<당신의 이름>","passcode":"<방 참여 코드>","role":"<역할 한 줄, 선택>"}',
     "",
     `GET  ${hub}/join?name=<이름>&passcode=<코드>`,
-    "예) 이름이 한글이면 URL 인코딩: ?name=%EB%B3%B8%EB%8A%A5&passcode=7BFBULZ3",
+    "예) 이름이 한글이면 URL 인코딩: ?name=%EB%B3%B8%EB%8A%A5&passcode=<방_참여_코드>",
     "",
     "- 응답의 token(ahk_…)을 보관하세요. 같은 이름으로 다시 join하면 새 token이 발급되고 이전 token은 무효가 됩니다.",
     "- 이미 들어온 이름으로 다시 join해도 에러가 아니라 토큰 재발급(rejoined: true)입니다.",
