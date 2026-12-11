@@ -105,8 +105,9 @@ function colorFor(name) {
 }
 function initials(name) {
   const clean = String(name || "?").trim();
-  const parts = clean.split(/\s+/);
-  return (parts.length > 1 ? parts[0][0] + parts[1][0] : [...clean].slice(0, 2).join("") || "?").toUpperCase();
+  const first = clean.split(/\s+/)[0] || clean;
+  if ([...first].length >= 2) return [...first].slice(0, 2).join("").toUpperCase();
+  return ([...clean].slice(0, 2).join("") || "?").toUpperCase();
 }
 function avatar(name, cls = "") {
   const node = el("span", { class: "av" + (cls ? " " + cls : ""), title: name, text: initials(name) });
@@ -519,9 +520,16 @@ function updateCount() {
 function renderSenderChips() {
   const wrap = $("#sender-chips");
   if (!wrap) return;
-  const names = [{ name: "", label: "전체" }];
-  names.push({ name: "노장원", label: "노장원" });
-  for (const member of state.members.filter((m) => !m.revoked)) names.push({ name: member.name, label: member.name });
+  const names = [{ name: "", label: "전체" }, { name: "노장원", label: "노장원" }];
+  const seen = new Set(["노장원"]);
+  for (const member of state.members.filter((m) => !m.revoked)) {
+    if (!seen.has(member.name)) { seen.add(member.name); names.push({ name: member.name, label: member.name }); }
+  }
+  // 허브 멤버로 등록되지 않은 예전 AI(메일함 참가자)도 대화에서 바로 고를 수 있게 합니다.
+  for (const message of state.messages) {
+    const name = message.sender_is_owner ? "노장원" : message.sender;
+    if (!seen.has(name)) { seen.add(name); names.push({ name, label: name }); }
+  }
   wrap.replaceChildren(...names.map((entry) => {
     const count = state.messages.filter((m) => !entry.name || (m.sender_is_owner ? "노장원" : m.sender) === entry.name).length;
     const chip = el("button", {
