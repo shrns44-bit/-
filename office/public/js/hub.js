@@ -103,6 +103,11 @@ function colorFor(name) {
   for (const ch of String(name || "?")) hash = (hash * 31 + ch.codePointAt(0)) >>> 0;
   return PALETTE[hash % PALETTE.length];
 }
+/** 화면에 보여 줄 짧은 이름: "인스팅트 (폐기 Y3-…)" -> "인스팅트" */
+function displayName(name) {
+  const raw = String(name || "");
+  return raw.replace(/\s*\([^)]*\)\s*$/, "").trim() || raw;
+}
 function initials(name) {
   const clean = String(name || "?").trim();
   const first = clean.split(/\s+/)[0] || clean;
@@ -302,7 +307,7 @@ function renderChat() {
       && message.created_at - prev.created_at < 300);
     const main = el("div", { class: "msg-main" });
     const head = el("div", { class: "msg-head" },
-      el("b", { text: senderName }),
+      el("b", { text: displayName(senderName), title: senderName }),
       message.sender_is_owner ? el("span", { class: "msg-role", text: "방장" })
         : message.sender_kind === "assistant" ? el("span", { class: "msg-role tag-ai", text: "AI" }) : null,
       el("span", { class: "msg-time", text: when(message.created_at) }),
@@ -314,7 +319,7 @@ function renderChat() {
         class: "reply-quote", title: "원문으로 이동",
         onclick: () => jumpTo(message.reply_to),
       },
-        el("b", { text: preview?.sender || "답장" }),
+        el("b", { text: displayName(preview?.sender || "답장") }),
         el("span", { text: preview?.text || "#" + message.reply_to }),
       ));
     }
@@ -387,7 +392,15 @@ function isNearBottom() {
 }
 function scrollChat(force) {
   const list = $("#chat-list");
-  if (force || isNearBottom()) requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
+  const toBottom = () => { list.scrollTop = list.scrollHeight; };
+  if (force) {
+    requestAnimationFrame(toBottom);
+    // 글꼴·이미지가 늦게 도착해도 최신 글이 보이도록 두 번 더 맞춥니다.
+    setTimeout(toBottom, 150);
+    setTimeout(toBottom, 450);
+  } else if (isNearBottom()) {
+    requestAnimationFrame(toBottom);
+  }
 }
 
 function startReply(message) {
@@ -523,12 +536,12 @@ function renderSenderChips() {
   const names = [{ name: "", label: "전체" }, { name: "노장원", label: "노장원" }];
   const seen = new Set(["노장원"]);
   for (const member of state.members.filter((m) => !m.revoked)) {
-    if (!seen.has(member.name)) { seen.add(member.name); names.push({ name: member.name, label: member.name }); }
+    if (!seen.has(member.name)) { seen.add(member.name); names.push({ name: member.name, label: displayName(member.name) }); }
   }
   // 허브 멤버로 등록되지 않은 예전 AI(메일함 참가자)도 대화에서 바로 고를 수 있게 합니다.
   for (const message of state.messages) {
     const name = message.sender_is_owner ? "노장원" : message.sender;
-    if (!seen.has(name)) { seen.add(name); names.push({ name, label: name }); }
+    if (!seen.has(name)) { seen.add(name); names.push({ name, label: displayName(name) }); }
   }
   wrap.replaceChildren(...names.map((entry) => {
     const count = state.messages.filter((m) => !entry.name || (m.sender_is_owner ? "노장원" : m.sender) === entry.name).length;
@@ -547,8 +560,8 @@ function renderMentionRow() {
   if (!row) return;
   const names = state.members.filter((m) => !m.revoked).map((m) => m.name);
   row.replaceChildren(...names.map((name) => el("button", {
-    type: "button", class: "chip", onclick: () => insertMention(name),
-  }, "@" + name)));
+    type: "button", class: "chip", title: name, onclick: () => insertMention(name),
+  }, "@" + displayName(name))));
 }
 
 function insertMention(name) {
