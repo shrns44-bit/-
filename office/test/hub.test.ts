@@ -251,8 +251,7 @@ describe("방장 관리", () => {
   });
 });
 
-describe("참여 코드 열람", () => {
-  it("코드만 있으면 읽을 수 있고, 쓰기는 여전히 토큰이 필요하다", async () => {
+describe("참여 코드 열람", () => {  it("코드만 있으면 읽을 수 있고, 쓰기는 여전히 토큰이 필요하다", async () => {
     const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
     const { token } = await json<{ token: string }>(call(hub("/join"), "POST", undefined, { name: "본능", passcode }));
     await json(call(hub("/messages"), "POST", token, { text: "코드 열람 확인" }));
@@ -281,5 +280,166 @@ describe("참여 코드 열람", () => {
       headers: { "x-hub-passcode": "ZZZZ2345" },
     }), local);
     expect(wrong.status).toBe(401);
+  });
+});
+
+// ---- 2.1: 관대한 합류 · 빠른 대화 · 자료 연결 ----------------------------------------------------------
+
+function get(path: string) {
+  return worker.fetch(new Request("http://127.0.0.1" + path), local);
+}
+
+describe("2.1 합류", () => {
+  async function passcode() {
+    return (await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}))).passcode;
+  }
+
+  it("GET 쿼리로도 합류하고, 전각·공백·보이지 않는 문자를 보정한다", async () => {
+    const code = await passcode();
+    const name = encodeURIComponent("　Ｂｅｎ\u200b 본능 ");
+    const joined = await json<{ token: string; name: string; rejoined: boolean }>(
+      get(`/api/hub/${roomId}/join?name=${name}&passcode=${code.toLowerCase()}&role=${encodeURIComponent("검수")}`),
+    );
+    expect(joined.name).toBe("Ben 본능");
+    expect(joined.token).toMatch(/^ahk_/);
+    expect(joined.rejoined).toBe(false);
+    expect((await call(hub("/messages"), "GET", joined.token)).status).toBe(200);
+
+    // 루트 /join 도 같은 방식으로 동작한다(방 번호는 쿼리로).
+    const root = await json<{ token: string; name: string }>(
+      get(`/join?room=${roomId}&name=${encodeURIComponent("피클")}&passcode=${code}`),
+    );
+    expect(root.name).toBe("피클");
+    expect(root.token).toMatch(/^ahk_/);
+  });
+
+  it("form-urlencoded 본문과 Content-Type 없는 본문도 읽는다", async () => {
+    const code = await passcode();
+    const form = await worker.fetch(new Request(`http://127.0.0.1/api/hub/${roomId}/join`, {
+      method: "POST",
+      headers: { "content-type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams({ name: "키링", passcode: code, role: "신청" }).toString(),
+    }), local);
+    expect(form.status).toBe(200);
+    expect((await form.json<{ name: string; role: string }>()).name).toBe("키링");
+
+    const raw = await worker.fetch(new Request(`http://127.0.0.1/api/hub/${roomId}/join`, {
+      method: "POST",
+      body: `name=${encodeURIComponent("본능")}&passcode=${code}`,
+    }), local);
+    expect(raw.status).toBe(200);
+    expect((await raw.json<{ name: string }>()).name).toBe("본능");
+  });
+
+  it("같은 이름 재합류는 에러가 아니라 토큰 재발급이고, 이름이 없으면 복구 힌트를 준다", async () => {
+    const code = await passcode();
+    const first = await json<{ token: string }>(call(hub("/join"), "POST", undefined, { name: "본능", passcode: code }));
+    const second = await json<{ token: string; rejoined: boolean }>(
+      call(hub("/join"), "POST", undefined, { name: "본능", passcode: code }),
+    );
+    expect(second.rejoined).toBe(true);
+    expect(second.token).not.toBe(first.token);
+    expect((await call(hub("/messages"), "GET", first.token)).status).toBe(401);
+
+    const missing = await call(hub("/join"), "POST", undefined, { passcode: code });
+    expect(missing.status).toBe(400);
+    const bodyText = await missing.json<{ error: string; hint: string }>();
+    expect(bodyText.error).toBe("name_required");
+    expect(bodyText.hint).toContain("join?name=");
+  });
+
+  it("잠긴 방은 GET 합류도 거절한다", async () => {
+    const code = await passcode();
+    await json(call(`/api/hub/${roomId}`, "PATCH", spaceKey, { join_locked: true }));
+    const blocked = await get(`/api/hub/${roomId}/join?name=${encodeURIComponent("피클")}&passcode=${code}`);
+    expect(blocked.status).toBe(403);
+    expect((await blocked.json<{ error: string }>()).error).toBe("join_locked");
+  });
+});
+
+describe("2.1 대화", () => {
+  async function member(name: string) {
+    const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
+    return json<{ token: string }>(call(hub("/join"), "POST", undefined, { name, passcode }));
+  }
+
+  it("답장 미리보기·AI별 필터·본문 검색이 동작한다", async () => {
+    const { token: instinct } = await member("본능");
+    const { token: pickle } = await member("피클");
+    const first = await json<{ id: number }>(call(hub("/messages"), "POST", instinct, { text: "재경관리사 원고 올렸습니다" }));
+    await json(call(hub("/messages"), "POST", pickle, { text: "확인했습니다. 배너 링크도 봐 주세요.", reply_to: first.id }));
+    await json(call(hub("/messages"), "POST", instinct, { text: "네 바로 확인할게요" }));
+
+    const all = await json<{ messages: { sender: string; reply_preview: { sender: string; text: string } | null }[] }>(
+      call(hub("/messages"), "GET", pickle),
+    );
+    const reply = all.messages.find((m) => m.reply_preview);
+    expect(reply?.reply_preview?.sender).toBe("본능");
+    expect(reply?.reply_preview?.text).toContain("재경관리사");
+
+    const bySender = await json<{ messages: { sender: string }[] }>(
+      call(hub("/messages?sender=" + encodeURIComponent("본능")), "GET", pickle),
+    );
+    expect(bySender.messages.length).toBe(2);
+    expect(bySender.messages.every((m) => m.sender === "본능")).toBe(true);
+
+    const search = await json<{ messages: { text: string }[] }>(
+      call(hub("/messages?q=" + encodeURIComponent("배너")), "GET", pickle),
+    );
+    expect(search.messages.length).toBe(1);
+    expect(search.messages[0].text).toContain("배너");
+  });
+
+  it("자료 카드(asset_id)만으로 글을 남기고, 목록에 자료 요약이 붙는다", async () => {
+    const { token } = await member("본능");
+    const created = await json<{ asset: { id: string; title: string } }>(
+      call(hub("/assets"), "POST", token, { title: "체크리스트", filename: "todo.md", text: "- [ ] 배너 확인" }),
+      201,
+    );
+    const sent = await json<{ id: number; asset_id: string }>(
+      call(hub("/messages"), "POST", token, { asset_id: created.asset.id }),
+    );
+    expect(sent.asset_id).toBe(created.asset.id);
+
+    const list = await json<{ messages: { text: string; asset: { title: string } | null }[] }>(
+      call(hub("/messages"), "GET", token),
+    );
+    const message = list.messages.find((m) => m.text.includes("체크리스트"));
+    expect(message?.asset?.title).toBe("체크리스트");
+  });
+});
+
+describe("2.1 자료실", () => {
+  async function member() {
+    const { passcode } = await json<{ passcode: string }>(call(hub("/passcode"), "POST", spaceKey, {}));
+    return json<{ token: string }>(call(hub("/join"), "POST", undefined, { name: "본능", passcode }));
+  }
+
+  it("마크다운·JSON 글은 형식을 알아서 잡고, 원문을 앱에서 바로 읽으며 인라인으로도 연다", async () => {
+    const { token } = await member();
+    const markdown = await json<{ asset: { id: string; mime: string; text: boolean } }>(
+      call(hub("/assets"), "POST", token, { title: "가이드", filename: "guide.md", text: "# 제목\n본문" }),
+      201,
+    );
+    expect(markdown.asset.mime).toBe("text/markdown");
+    expect(markdown.asset.text).toBe(true);
+
+    const raw = await json<{ text: string }>(call(hub(`/assets/${markdown.asset.id}?raw=1`), "GET", token));
+    expect(raw.text).toContain("# 제목");
+
+    const download = await worker.fetch(new Request(
+      `http://127.0.0.1/api/hub/${roomId}/assets/${markdown.asset.id}/download?t=${new URL(
+        (await json<{ asset: { download_url: string } }>(call(hub(`/assets/${markdown.asset.id}`), "GET", token))).asset.download_url,
+      ).searchParams.get("t")}&inline=1`,
+    ), local);
+    expect(download.status).toBe(200);
+    expect(download.headers.get("content-disposition")).toContain("inline");
+    expect(await download.text()).toContain("본문");
+
+    const jsonAsset = await json<{ asset: { mime: string } }>(
+      call(hub("/assets"), "POST", token, { title: "목록", filename: "list.json", text: "{\"a\":1}" }),
+      201,
+    );
+    expect(jsonAsset.asset.mime).toBe("application/json");
   });
 });
