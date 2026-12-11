@@ -949,6 +949,9 @@ function openShare(ids) {
   renderShareRows();
   updateSharePreview();
   $("#share-dialog").showModal();
+  // 최근 대화가 기본 선택되므로 목록도 맨 아래를 보여 줍니다.
+  const list = $("#share-list");
+  requestAnimationFrame(() => { list.scrollTop = list.scrollHeight; });
 }
 
 function renderShareRows() {
@@ -975,7 +978,8 @@ function buildShareText() {
   const chosen = state.messages.filter((m) => state.shareIds.has(m.id)).sort((a, b) => a.id - b.id);
   if (!chosen.length) return "";
   const room = state.info?.room?.name || "AI 협업 오피스";
-  const day = dayLabel(chosen[0].created_at);
+  const first = new Date(chosen[0].created_at * 1000);
+  const day = `${first.getFullYear()}. ${first.getMonth() + 1}. ${first.getDate()}.`;
   const lines = state.shareFormat === "md"
     ? [`**${room}** · ${day} 대화`, ""]
     : [`[${room}] ${day} 대화`, "────────────────"];
