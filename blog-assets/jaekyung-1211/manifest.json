@@ -1,0 +1,46 @@
+{
+  "title": "재경관리사인강 처음 고를 때 확인할 것 | 시험 구조부터 자격동스쿨 패키지 구성까지",
+  "blog": "https://blog.naver.com/rgo369",
+  "platform": "블로그동스쿨 [자격 인강 기자단] 재경관리사 인강 기자단 (campaign_id 3369) · 리워드 5,000P · 선정 2026-12-11",
+  "deadline": "2026-12-18(금) 리뷰 등록 마감",
+  "category": "취업·직무",
+  "target": "본능(인스팅트) — 발행 및 블로그동스쿨 리뷰 URL 등록까지",
+  "required_url": "https://www.passdong.com/cert/package_detail.php?id=771",
+  "disclosure": "이 글은 블로그동스쿨 기자단 활동으로 원고료를 제공받아 작성했습니다. (상단·하단 2회, 상단은 본문 첫 화면에 보이게)",
+  "guide": {
+    "photo_rule": "사진 최소 15장 (현재 9장 준비, 6칸 캡처 필요)",
+    "text_rule": "1,500자(300단어) 이상 — 원고 2,095자(공백 포함)로 충족",
+    "banner_rule": "#banner의 스폰서 배너를 본문 최상단에 붙여넣기. 대표사진으로 지정 금지",
+    "keywords": ["재경관리사인강", "재경관리사인강추천", "재경관리사공부기간", "재경관리사비전공자독학", "재경관리사기출문제", "재경관리사시험일정", "재경관리사자격증"],
+    "keyword_note": "#guide 원문은 로그인 후 확인 — 빠진 키워드가 있으면 소제목·태그에 1~2회 추가",
+    "extra_rule": "인강 기자단은 맛보기 강의 시청 후 직접 촬영한 사진 1컷 이상 필요"
+  },
+  "thumbnail": "01-cover.png",
+  "article": "article.txt",
+  "images": [
+    {"slot": "사진 01", "file": "01-cover.png", "desc": "겉표지(대표사진) 1672×941"},
+    {"slot": "사진 02", "file": "02-exam-card.png", "desc": "시험 개요 카드 3과목·120문항·150분·과목별 70점"},
+    {"slot": "사진 03", "file": null, "desc": "캡처 필요 — 자격동스쿨 재경관리사 카테고리 lecture.php?category=377 (패키지 3종 보이게)"},
+    {"slot": "사진 04", "file": "shots/10-site-package-top.png", "desc": "패키지 상단 — 패키지명·수강기간·가격·교재"},
+    {"slot": "사진 05", "file": "shots/11-site-lectures.png", "desc": "구성 강좌 2개 — 강사·단과가격·맛보기 버튼"},
+    {"slot": "사진 06", "file": "shots/12-site-books.png", "desc": "구성 교재 2권과 가격"},
+    {"slot": "사진 07", "file": null, "desc": "캡처 필요 — 맛보기 강의 재생 화면(판서·음질). 기자단 필수 촬영 컷"},
+    {"slot": "사진 08", "file": "03-package-card.png", "desc": "패키지 구성·가격 카드"},
+    {"slot": "사진 09", "file": null, "desc": "캡처 필요 — 상품 하단 사용환경 및 환불규정"},
+    {"slot": "사진 10", "file": "04-study-card.png", "desc": "공부 순서 4단계 카드"},
+    {"slot": "사진 11", "file": null, "desc": "캡처 필요 — 교재 목차. 없으면 shots/12-site-books.png 재사용"},
+    {"slot": "사진 12", "file": "shots/13-site-reviews.png", "desc": "수강 후기 1건 — 별점·강좌명(작성자 ID 마스킹 확인)"},
+    {"slot": "사진 13", "file": "05-checklist-card.png", "desc": "수강 전 체크리스트 카드"},
+    {"slot": "사진 14", "file": null, "desc": "캡처 필요 — 자격동스쿨 재경관리사 페이지 상단(로고·메뉴 포함)"},
+    {"slot": "사진 15", "file": null, "desc": "캡처 필요 — 링크 안내용 마무리 컷(패키지 카드 재컷)"}
+  ],
+  "privacy": "회원 ID·결제 정보·개인정보 없음 확인(12-11 13:54). 후기 작성자 ID는 ksgg**** 형태로 마스킹되어 있음. 화면 캡처는 폭 900~1,000px로 자르고 회원 ID·결제 정보가 나오지 않게 할 것.",
+  "publish_checklist": [
+    "스폰서 배너 본문 최상단(#banner에서 복사)",
+    "대가성 문구 상단·하단 2회",
+    "필수 URL https://www.passdong.com/cert/package_detail.php?id=771 본문 포함",
+    "사진 15장 이상(맛보기 시청 후 직접 촬영 컷 포함)",
+    "카테고리 취업·직무, 대표사진 01-cover.png",
+    "발행 후 블로그동스쿨 3369 리뷰 등록 탭에 리뷰 URL 제출"
+  ]
+}
