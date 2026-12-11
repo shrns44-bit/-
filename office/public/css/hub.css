@@ -229,7 +229,9 @@ body { overflow: hidden; }
 }
 .card h3 { margin: 0 0 6px; font-size: 15px; }
 .stack { display: grid; gap: 8px; }
-.stack input, .field input, .field select, .field textarea, .invite-box textarea, textarea {
+.stack input:not([type="checkbox"]):not([type="radio"]),
+.field input:not([type="checkbox"]):not([type="radio"]),
+.field select, .field textarea, .invite-box textarea, textarea {
   width: 100%;
   padding: 9px 11px;
   border: 1px solid var(--line-strong);
@@ -239,6 +241,7 @@ body { overflow: hidden; }
   font: inherit;
 }
 .check { display: flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--muted); }
+.check input[type="checkbox"] { width: 18px; height: 18px; margin: 0; accent-color: var(--accent); flex-shrink: 0; }
 .row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .passcode {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
