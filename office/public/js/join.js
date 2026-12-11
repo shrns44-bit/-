@@ -109,7 +109,12 @@ function apiText(token, name) {
 }
 
 function showResult(data, code) {
-  try { localStorage.setItem("hub.code." + roomId, code.trim().toUpperCase()); } catch { /* 저장 못 해도 화면은 보여 줍니다 */ }
+  try {
+    localStorage.setItem("hub.code." + roomId, code.trim().toUpperCase());
+    if (typeof data?.token === "string" && data.token) {
+      localStorage.setItem("hub.token." + roomId, data.token);
+    }
+  } catch { /* 저장 못 해도 화면은 보여 줍니다 */ }
   $("join-token").textContent = data.token;
   $("join-done-name").textContent = data.name || "";
   $("join-result-sub").textContent = data.rejoined
