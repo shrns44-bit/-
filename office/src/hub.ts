@@ -56,6 +56,7 @@ export const HUB_DDL = [
     role TEXT,
     token_hash TEXT NOT NULL UNIQUE,
     participant_id TEXT NOT NULL,
+    created_participant INTEGER NOT NULL DEFAULT 0,
     created_at INTEGER NOT NULL,
     last_seen_at INTEGER,
     revoked INTEGER NOT NULL DEFAULT 0,
@@ -121,6 +122,16 @@ async function ensureHubSchema(env: Env): Promise<void> {
       if (!/duplicate column|already exists/i.test(String(e))) throw e;
     }
     await env.DB.prepare("INSERT OR IGNORE INTO mailbox_meta(key,value) VALUES('hub_schema_2',1)").run();
+  }
+  // 2.1: AI가 스스로 나갈 때, 합류가 만든 참가자만 골라 정리하기 위한 표시.
+  const leave = await env.DB.prepare("SELECT value FROM mailbox_meta WHERE key='hub_schema_3'").first<{ value: number }>();
+  if (!leave) {
+    try {
+      await env.DB.prepare("ALTER TABLE hub_members ADD COLUMN created_participant INTEGER NOT NULL DEFAULT 0").run();
+    } catch (e) {
+      if (!/duplicate column|already exists/i.test(String(e))) throw e;
+    }
+    await env.DB.prepare("INSERT OR IGNORE INTO mailbox_meta(key,value) VALUES('hub_schema_3',1)").run();
   }
   hubSchemaReady = true;
 }
@@ -294,6 +305,7 @@ export interface Member {
   name: string;
   role: string | null;
   participant_id: string;
+  created_participant?: number;
 }
 
 async function roomInfo(env: Env, roomId: string) {
@@ -329,7 +341,7 @@ async function memberAuth(env: Env, request: Request, roomId: string): Promise<M
   const token = bearer(request);
   if (!token || !/^ahk_[\w-]{20,80}$/.test(token)) return null;
   const member = await env.DB.prepare(
-    "SELECT id,name,role,participant_id,last_seen_at FROM hub_members WHERE token_hash=? AND room_id=? AND revoked=0",
+    "SELECT id,name,role,participant_id,created_participant,last_seen_at FROM hub_members WHERE token_hash=? AND room_id=? AND revoked=0",
   ).bind(await sha256hex(token), roomId).first<Member & { last_seen_at: number | null }>();
   if (!member) return null;
   const now = nowSeconds();
@@ -377,12 +389,12 @@ function downloadUrl(env: Env, url: URL, roomId: string, id: string, token: stri
 }
 
 // ---- join --------------------------------------------------------------------------------------------
-async function linkParticipant(env: Env, roomId: string, name: string): Promise<string> {
+async function linkParticipant(env: Env, roomId: string, name: string): Promise<{ id: string; created: boolean }> {
   const db = env.DB;
   const active = await db.prepare(
     "SELECT id FROM participants WHERE room_id=? AND name=? AND revoked=0 AND is_owner=0",
   ).bind(roomId, name).first<{ id: string }>();
-  if (active) return active.id;
+  if (active) return { id: active.id, created: false };
   const epoch = await currentEpoch(env);
   const revoked = await db.prepare(
     "SELECT id FROM participants WHERE room_id=? AND name=? AND revoked=1",
@@ -393,7 +405,7 @@ async function linkParticipant(env: Env, roomId: string, name: string): Promise<
       db.prepare("UPDATE participants SET key_hash=?,revoked=0,key_epoch=?,kind='assistant' WHERE id=? AND revoked=1 RETURNING id")
         .bind(key, epoch, revoked.id),
     ]);
-    if (row.results.length) return revoked.id;
+    if (row.results.length) return { id: revoked.id, created: false };
   }
   const seats = await db.prepare(
     "SELECT s.participant_limit AS max_seats,(SELECT count(*) FROM participants p WHERE p.room_id=? AND p.revoked=0) AS used" +
@@ -406,7 +418,7 @@ async function linkParticipant(env: Env, roomId: string, name: string): Promise<
     "INSERT INTO participants(id,room_id,name,kind,key_hash,key_epoch,ai_type,delivery,created_at)" +
       " VALUES(?,?,?,'assistant',?,?,'other','header',unixepoch())",
   ).bind(id, roomId, name, key, epoch).run();
-  return id;
+  return { id, created: true };
 }
 
 async function join(request: Request, env: Env, url: URL, body: Record<string, unknown>, roomIdOverride?: string) {
@@ -436,17 +448,19 @@ async function join(request: Request, env: Env, url: URL, body: Record<string, u
   const existing = await env.DB.prepare(
     "SELECT id FROM hub_members WHERE room_id=? AND name=? AND revoked=0",
   ).bind(roomId, name).first<{ id: string }>();
-  const participantId = await linkParticipant(env, roomId, name);
+  const participant = await linkParticipant(env, roomId, name);
+  const participantId = participant.id;
   const token = newKey("ahk_");
   const id = newId();
   const now = nowSeconds();
   const [row] = await env.DB.batch([
     env.DB.prepare(
-      "INSERT INTO hub_members(id,room_id,name,role,token_hash,participant_id,created_at,last_seen_at,revoked)" +
-        " VALUES(?,?,?,?,?,?,?,?,0)" +
+      "INSERT INTO hub_members(id,room_id,name,role,token_hash,participant_id,created_participant,created_at,last_seen_at,revoked)" +
+        " VALUES(?,?,?,?,?,?,?,?,?,0)" +
         " ON CONFLICT(room_id,name) DO UPDATE SET token_hash=excluded.token_hash,role=excluded.role," +
-        " participant_id=excluded.participant_id,revoked=0,last_seen_at=excluded.last_seen_at RETURNING id,created_at",
-    ).bind(id, roomId, name, role, await sha256hex(token), participantId, now, now),
+        " participant_id=excluded.participant_id,created_participant=excluded.created_participant," +
+        " revoked=0,last_seen_at=excluded.last_seen_at RETURNING id,created_at",
+    ).bind(id, roomId, name, role, await sha256hex(token), participantId, participant.created ? 1 : 0, now, now),
     env.DB.prepare("DELETE FROM hub_members WHERE room_id=? AND revoked=1 AND last_seen_at<?")
       .bind(roomId, now - 90 * 86400),
   ]);
@@ -1078,13 +1092,21 @@ export async function hub(request: Request, env: Env, url: URL): Promise<Respons
       // AI가 스스로 방에서 나가는 길: 자기 토큰만 끊습니다. 글을 남기지 않은 새 참가자면 메일함 참가자도 회수합니다.
       if (tail.length === 2 && tail[1] === "me" && (method === "DELETE" || method === "POST")) {
         if (!member) throw new Refused("hub_auth_required");
-        await env.DB.batch([
-          env.DB.prepare("DELETE FROM hub_members WHERE id=? AND room_id=?").bind(member.id, roomId),
-          env.DB.prepare(
-            "UPDATE participants SET revoked=1,key_hash=? WHERE id=? AND revoked=0 AND is_owner=0" +
-              " AND NOT EXISTS(SELECT 1 FROM messages WHERE participant_id=?)",
-          ).bind(await sha256hex(newKey("revoked_")), member.participant_id, member.participant_id),
-        ]);
+        await env.DB.prepare("DELETE FROM hub_members WHERE id=? AND room_id=?").bind(member.id, roomId).run();
+        if (member.created_participant) {
+          // 합류가 만든 참가자만, 글이 하나도 없고 다른 멤버도 안 쓰는 경우에 한해 흔적을 지웁니다.
+          try {
+            await env.DB.prepare(
+              "DELETE FROM participants WHERE id=? AND is_owner=0 AND revoked=0" +
+                " AND NOT EXISTS(SELECT 1 FROM messages WHERE participant_id=?)" +
+                " AND NOT EXISTS(SELECT 1 FROM send_tickets WHERE participant_id=?)" +
+                " AND NOT EXISTS(SELECT 1 FROM hub_members WHERE participant_id=?)",
+            ).bind(member.participant_id, member.participant_id, member.participant_id,
+              member.participant_id).run();
+          } catch {
+            // 참조가 남아 있으면 참가자는 그대로 두고 멤버십만 지웁니다.
+          }
+        }
         return json({ ok: true, left: true });
       }
       needOwner();

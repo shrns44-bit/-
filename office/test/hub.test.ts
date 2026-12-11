@@ -456,5 +456,11 @@ describe("2.1 나가기", () => {
     const members = await json<{ members: { name: string; revoked: boolean }[] }>(call(hub("/members"), "GET", spaceKey));
     expect(members.members.some((m) => m.name === "본능")).toBe(false);
     expect(members.members.find((m) => m.name === "피클")?.revoked).toBe(false);
+    // 합류가 만든 참가자(글 없음)는 메일함 참가자 목록에서도 사라집니다.
+    const participants = await json<{ participants: { name: string }[] }>(
+      call(`/api/rooms/${roomId}/participants`, "GET", spaceKey),
+    );
+    expect(participants.participants.some((p) => p.name === "본능")).toBe(false);
+    expect(participants.participants.some((p) => p.name === "피클")).toBe(true);
   });
 });
