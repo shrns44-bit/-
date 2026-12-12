@@ -28,10 +28,15 @@
     {"file": "16-pizza-hall.jpg", "slot": "사진 16", "size": "1200x1600", "memo": "피자·홀 배경"},
     {"file": "17-pizza-close.jpg", "slot": "사진 17", "size": "1600x1200", "memo": "피자 근접(토핑)"},
     {"file": "18-table.jpg", "slot": "사진 18", "size": "1600x1200", "memo": "피자·파스타 테이블"},
-    {"file": "19-pasta.jpg", "slot": "사진 19", "size": "1200x1600", "memo": "베이컨·통마늘 오일 파스타"},
-    {"file": "20-pasta-pizza.jpg", "slot": "사진 20", "size": "1200x1600", "memo": "파스타·피자 함께"}
+    {"file": "19-pasta.jpg", "slot": "사진 19", "size": "1200x1600", "memo": "오일 베이스 푸타네스카 파스타(올리브·케이퍼·마늘·베이컨)"},
+    {"file": "20-pasta-pizza.jpg", "slot": "사진 20", "size": "1200x1600", "memo": "파스타·피자 함께"},
+    {"file": "22-bread-pickle-close.jpg", "slot": "사진 22", "size": "1200x1600", "memo": "식전빵·수제 피클 근접(배우자 촬영)"},
+    {"file": "23-pizza-whole.jpg", "slot": "사진 23", "size": "1200x1600", "memo": "스테이크 샐러드 피자 전체(배우자 촬영)"},
+    {"file": "24-pizza-slice.jpg", "slot": "사진 24", "size": "1200x1600", "memo": "피자 한 조각 근접(배우자 촬영)"},
+    {"file": "25-pasta-oil.jpg", "slot": "사진 25", "size": "1200x1600", "memo": "오일 베이스 푸타네스카 파스타 접사(배우자 촬영)"},
+    {"file": "26-plate-shared.jpg", "slot": "사진 26", "size": "1200x1600", "memo": "앞접시에 덜어 낸 컷(배우자 촬영)"}
   ],
-  "photo_count": 19,
+  "photo_count": 24,
   "videos": [
     {"file": "21-video-ricotta.mp4", "slot": "영상 01", "size": "720x1280", "duration": "16.8s", "memo": "화덕빵을 리코타치즈·오일에 찍어 먹는 장면(클립 2개 이어붙임)"}
   ],
@@ -43,6 +48,7 @@
     "search_url": "https://map.naver.com/p/search/정스참나무화덕피자"
   },
   "disclosure": "이 글은 파블로 체험단으로 4만 원 상당의 이용권을 제공받아 작성했습니다.",
+  "revision": "2026-12-12 11:40 혜수 님 피드백 반영 — 파스타 표기를 '오일 베이스 푸타네스카 파스타'로 통일(통밀·통마늘 표기 삭제), 극찬 표현 삭제 후 담백한 톤, 배우자 사진 5장(22~26) 추가",
   "keywords": ["동백 화덕피자", "정스참나무화덕피자"],
   "tags": ["#동백화덕피자", "#정스참나무화덕피자", "#동백맛집", "#용인맛집", "#기흥맛집", "#동백피자", "#화덕피자", "#스테이크샐러드피자", "#동백파스타", "#파블로체험단"],
   "publish_notes": [
