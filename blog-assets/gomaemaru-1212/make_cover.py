@@ -57,11 +57,11 @@ def main():
     d.line([(x0, 236), (x0 + 96, 236)], fill=ACCENT, width=4)
 
     text(d, (x0, 272), "고매마루", 104, INK, FONT_XB)
-    text(d, (x0, 396), "철판 고등어구이와 오늘의 백반", 46, INK)
+    text(d, (x0, 396), "기흥 공세로 정갈한 한식 한 상", 46, INK)
 
     y = 484
-    for ln in ["하루 아홉 가지 반찬이 바뀌는 백반에",
-               "고등어구이를 한 접시 더 얹어 먹은 점심"]:
+    for ln in ["기흥롯데아울렛 나들이길에 들른",
+               "따뜻하고 든든한 토요일 점심 기록"]:
         text(d, (x0, y), ln, 31, GRAY, FONT_R)
         y += 48
 
@@ -69,10 +69,9 @@ def main():
     text(d, (x0, 656), "기흥롯데아울렛 · 코스트코 · 이케아 주변맛집", 28, ACCENT)
 
     text(d, (x0, 712), "2026년 12월 12일 토요일 점심 · 2인", 26, GRAY, FONT_R)
-    text(d, (x0, 750), "오늘의 백반 2인 + 고등어구이 추가 = 29,000원", 25, GRAY, FONT_R)
 
-    d.rounded_rectangle([x0, 812, x0 + 316, 866], radius=12, fill=WHITE, outline=LINE, width=2)
-    text(d, (x0 + 24, 826), "사진 21장 · 영상 26초", 24, INK)
+    d.rounded_rectangle([x0, 774, x0 + 316, 828], radius=12, fill=WHITE, outline=LINE, width=2)
+    text(d, (x0 + 24, 788), "사진 21장 · 영상 26초", 24, INK)
 
     img.convert("RGB").save(OUT + "01-cover.png")
     print("cover ready", img.size)
