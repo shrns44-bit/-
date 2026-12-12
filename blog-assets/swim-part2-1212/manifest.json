@@ -1,0 +1,35 @@
+{
+  "title": "동백미르휴먼센터 수영 신청 2탄 | 2027년 신규 접수·추첨 일정",
+  "series": "동백미르휴먼센터 새벽 수영 2탄 (2027년 신규 접수·추첨 정리)",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·생각",
+  "representative_image": "cover-swim-part2.png",
+  "article": "article.txt",
+  "images": [
+    {"slot": "사진 01", "file": "photo-01-building-door.jpg", "size": "1200x1600", "where": "도입부, 1탄 링크 아래", "caption": "동백미르휴먼센터 정문"},
+    {"slot": "사진 02", "file": "card-02-schedule.png", "size": "1200x900", "where": "접수·추첨 일정 4줄 목록 바로 아래", "caption": "2027년 신규 접수·추첨 일정 카드"},
+    {"slot": "사진 03", "file": "photo-03-info-desk.jpg", "size": "1200x1600", "where": "'현장은 번호표부터' 첫 문단 아래", "caption": "1층 스포츠센터 안내데스크"},
+    {"slot": "사진 04", "file": "photo-04-notice-board.jpg", "size": "1200x1600", "where": "안내데스크 사진 다음", "caption": "공지사항 게시판·층별 종합안내"},
+    {"slot": "사진 05", "file": "photo-05-parking-entrance.jpg", "size": "1200x1600", "where": "주차 안내 문단 아래", "caption": "지하주차장 입구(높이 2.3m)"},
+    {"slot": "사진 06", "file": "photo-06-pool-rules.jpg", "size": "1200x1600", "where": "'준비물과 이용수칙' 첫 줄", "caption": "수영장 주요 이용수칙·복장 규정 배너"},
+    {"slot": "사진 07", "file": "card-07-checklist.png", "size": "1200x900", "where": "복장 규정 문단 아래", "caption": "새벽 수영 준비물 체크리스트 카드"},
+    {"slot": "사진 08", "file": "photo-08-pouch.jpg", "size": "1200x1600", "where": "마무리 직전", "caption": "수영 준비물을 담은 파우치"}
+  ],
+  "reference": [
+    {"file": "00-thumb-prev-420x236.jpg", "note": "이전에 쓰던 낮은 해상도 썸네일(420x236). 새 표지 cover-swim-part2.png로 교체 권장."}
+  ],
+  "publish_notes": [
+    "'[사진 NN]' 줄 위치에 해당 파일을 올리고, 줄은 지운 뒤 사진 바로 아래에 설명 문장을 한 줄로 남긴다",
+    "대표 이미지는 cover-swim-part2.png(1672x941)로 지정 — 1탄과 같은 아이보리 톤 AI 일러스트, 글자 얹은 표지",
+    "사진은 8장 모두 본문에 들어가며, 카드 이미지(사진 02·07)는 표(table) 대신 이미지로만 넣는다",
+    "인물 얼굴은 촬영 단계에서 이미 블러 처리됨. 추가 모자이크 불필요",
+    "수영장 내부는 촬영 금지라 실제 풀 사진은 넣지 않고 센터 공식 사진 링크로 대체",
+    "제목·본문·태그는 article.txt 그대로 사용, 카테고리는 발행 시 조정 가능"
+  ],
+  "sources": {
+    "접수·추첨 일정": "동백미르휴먼센터 스포츠센터 신규 접수 공지(2026-12-10 기준) — https://www.yongin-sporex.com/m05/1/",
+    "시설·위치": "https://www.yongin-sporex.com/m02/2/",
+    "이용수칙·복장": "현장 탈의실 입구 배너 촬영(2026-12-02)",
+    "준비물": "1탄 원고(2026-12-03 발행) 및 현장 촬영"
+  }
+}
