@@ -1,0 +1,58 @@
+{
+  "shop": "정스참나무화덕피자 (JEONG'S PIZZERIA · 용인 동백)",
+  "platform": "파블로",
+  "campaign": "정스참나무화덕피자 4만 원 이용권 체험단 (2026-12-08 선정 · 인스팅트 신청)",
+  "visit": "2026-12-11(금) 18:30 ~ 19:30 · 2인(배우자 동반) · 예약 없이 방문",
+  "review_due": "2026-12-18",
+  "title": "동백 화덕피자 정스참나무화덕피자 | 485°C 참나무 화덕 스테이크 샐러드 피자 후기",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "맛집·카페",
+  "article": "draft.md",
+  "representative_image": "01-cover.png",
+  "images": [
+    {"file": "01-cover.png", "slot": "대표이미지 · 사진 01", "size": "1672x941", "memo": "16:9 겉표지(스테이크 샐러드 피자 근접컷 + 타이틀)"},
+    {"file": "02-exterior-banner.jpg", "slot": "사진 02", "size": "983x1600", "memo": "건물 안쪽 노란 배너(옆 가게 배너 크롭)"},
+    {"file": "03-sign.jpg", "slot": "사진 03", "size": "1600x1200", "memo": "노란 간판"},
+    {"file": "04-entrance.jpg", "slot": "사진 04", "size": "858x1600", "memo": "복도·메뉴 포스터·칠판( 개인 필기 크롭)"},
+    {"file": "05-menu-art-wall.jpg", "slot": "사진 05", "size": "1200x1600", "memo": "메뉴 일러스트 포스터 벽"},
+    {"file": "06-hall.jpg", "slot": "사진 06", "size": "1600x1200", "memo": "홀 전경"},
+    {"file": "07-bench-wall.jpg", "slot": "사진 07", "size": "1600x1200", "memo": "가죽 벤치·벽 일러스트"},
+    {"file": "08-counter-logo.jpg", "slot": "사진 08", "size": "1600x1200", "memo": "카운터·로고 벽"},
+    {"file": "09-kitchen-counter.jpg", "slot": "사진 09", "size": "1600x1200", "memo": "유리 주방·카운터 소품"},
+    {"file": "10-window-hours.jpg", "slot": "사진 10", "size": "1600x1200", "memo": "창가 자리·영업시간 안내문(11:00~21:00, 월·화 휴무)"},
+    {"file": "11-oven.jpg", "slot": "사진 11", "size": "1600x1200", "memo": "참나무 화덕(J'S PIZZA)"},
+    {"file": "12-packaging-notice.jpg", "slot": "사진 12", "size": "1200x1600", "memo": "남은 음식 셀프 포장 안내"},
+    {"file": "13-bread-ricotta.jpg", "slot": "사진 13", "size": "1031x1600", "memo": "식전 화덕빵·리코타치즈·피클(휴대폰 크롭)"},
+    {"file": "14-ricotta.jpg", "slot": "사진 14", "size": "1200x1600", "memo": "리코타치즈 담는 장면"},
+    {"file": "15-steak-salad-pizza.jpg", "slot": "사진 15", "size": "1200x1600", "memo": "스테이크 샐러드 화덕피자(세로)"},
+    {"file": "16-pizza-hall.jpg", "slot": "사진 16", "size": "1200x1600", "memo": "피자·홀 배경"},
+    {"file": "17-pizza-close.jpg", "slot": "사진 17", "size": "1600x1200", "memo": "피자 근접(토핑)"},
+    {"file": "18-table.jpg", "slot": "사진 18", "size": "1600x1200", "memo": "피자·파스타 테이블"},
+    {"file": "19-pasta.jpg", "slot": "사진 19", "size": "1200x1600", "memo": "베이컨·통마늘 오일 파스타"},
+    {"file": "20-pasta-pizza.jpg", "slot": "사진 20", "size": "1200x1600", "memo": "파스타·피자 함께"}
+  ],
+  "photo_count": 19,
+  "videos": [
+    {"file": "21-video-ricotta.mp4", "slot": "영상 01", "size": "720x1280", "duration": "16.8s", "memo": "화덕빵을 리코타치즈·오일에 찍어 먹는 장면(클립 2개 이어붙임)"}
+  ],
+  "place": {
+    "name": "정스참나무화덕피자",
+    "address": "경기 용인시 기흥구 동백죽전대로527번길 34",
+    "phone": "031-274-7546",
+    "hours": "11:00 ~ 21:00 (매주 월·화 휴무)",
+    "search_url": "https://map.naver.com/p/search/정스참나무화덕피자"
+  },
+  "disclosure": "이 글은 파블로 체험단으로 4만 원 상당의 이용권을 제공받아 작성했습니다.",
+  "keywords": ["동백 화덕피자", "정스참나무화덕피자"],
+  "tags": ["#동백화덕피자", "#정스참나무화덕피자", "#동백맛집", "#용인맛집", "#기흥맛집", "#동백피자", "#화덕피자", "#스테이크샐러드피자", "#동백파스타", "#파블로체험단"],
+  "publish_notes": [
+    "제목·본문 그대로 발행 — '>' 로 시작하는 줄은 네이버 인용구 블록",
+    "'[사진 NN] 파일명' 줄은 그 위치에 해당 이미지를 넣고 줄 자체는 지운다",
+    "01-cover.png(1672x941)를 반드시 대표이미지로 지정",
+    "영상 01 줄 위치에 21-video-ricotta.mp4 업로드(16.8초 · 세로) — 사진과 별도로 영상 1개 요건 충족",
+    "[네이버 플레이스 지도 삽입] 위치에 '장소' 첨부로 정스참나무화덕피자 플레이스 넣기",
+    "본문 최상단 대가성 문구는 지우지 말고 그대로 유지(스폰서배너가 있으면 배너 아래)",
+    "카테고리 맛집·카페 / 태그는 글 하단 [태그] 10개 그대로",
+    "발행 후 파블로 마이페이지에서 리뷰 URL 제출(마감 12/18)"
+  ]
+}
