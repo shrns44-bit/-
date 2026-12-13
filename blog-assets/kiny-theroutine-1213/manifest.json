@@ -35,23 +35,108 @@
     "order_rule": "'사용 전 두피 고민 → 샴푸 중 쿨링감 → 헹군 뒤 산뜻함' 순서 유지"
   },
   "images": [
-    {"file": "01-cover.png", "slot": "대표이미지", "size": "1672x941", "memo": "16:9 겉표지 — 아이보리 리넨+햇살·나뭇잎 그림자, 오른쪽 생성 이미지(브라운 펌프 보틀·와플 타월·유칼립투스·세라믹 접시), 왼쪽 '운동 후 두피 · 쿨링 케어 / 키니 더 루틴 / KINY THE ROUTINE / 두피 세정 · 쿨링 케어 / 데일리 두피 진정 샴푸 500ml / 멘톨 · 카페인 · 판테놀'"},
-    {"file": "02-delivery-box.jpg", "slot": "사진 02", "size": "1400x1867", "memo": "실물 — 택배 상자+종이 완충재. 운송장 모자이크(블러+픽셀화) 완료"},
-    {"file": "03-package-wrap.jpg", "slot": "사진 03", "size": "1400x1867", "memo": "실물 — 벌집 종이 완충재 포장 윗면"},
-    {"file": "04-package-front.jpg", "slot": "사진 04", "size": "1400x1867", "memo": "실물 — 박스 정면 KINY The Routine · 500ml/16.9 fl oz"},
-    {"file": "05-package-top.jpg", "slot": "사진 05", "size": "1400x1867", "memo": "실물 — 박스 윗면 '키니 더 루틴 두피 세정 및 진정 샴푸'"},
-    {"file": "06-bottle-box.jpg", "slot": "사진 06", "size": "1400x1867", "memo": "실물 — 용기+박스 정면 투샷"},
-    {"file": "07-bottle-hand.jpg", "slot": "사진 07", "size": "1400x1867", "memo": "실물 — 손에 든 용기 컷"},
-    {"file": "08-bottle-back.jpg", "slot": "사진 08", "size": "1400x1867", "memo": "실물 — 용기 뒷면 전성분·(주)래더랩·070-4788-7222·Made in Korea"},
-    {"file": "09-bottle-bottom.jpg", "slot": "사진 09", "size": "1400x1867", "memo": "실물 — 용기 바닥 '36191 / 20290909까지'"},
-    {"file": "10-texture-palm.jpg", "slot": "사진 10", "size": "1400x1867", "memo": "실물 — 손바닥 위 투명 젤 제형 클로즈업"},
-    {"file": "11-bathroom.jpg", "slot": "사진 11", "size": "1400x1867", "memo": "실물 — 욕실 샤워실 배경 본품 컷"},
-    {"file": "12-official-hero.jpg", "slot": "사진 12", "size": "1300x1949", "memo": "키니 공식몰 — 라이트블루 배경 제품 단독컷(원본 1601x2400)"},
-    {"file": "13-official-box-bottle.jpg", "slot": "사진 13", "size": "1000x1000", "memo": "스마트스토어 — 박스+용기 정면"},
-    {"file": "14-official-beige.jpg", "slot": "사진 14", "size": "667x1000", "memo": "스마트스토어 — 베이지 배경 용기+박스"},
-    {"file": "15-official-flatlay-camera.jpg", "slot": "사진 15", "size": "667x1000", "memo": "스마트스토어 — 카메라·노트·체인 스타일링 컷"},
-    {"file": "16-official-flatlay-desk.jpg", "slot": "사진 16", "size": "667x1000", "memo": "스마트스토어 — 데스크 위 노트·그립톡·미니 볼륨 스타일링 컷"},
-    {"file": "17-official-multi.jpg", "slot": "사진 17", "size": "667x1000", "memo": "스마트스토어 — 용기 여러 개가 늘어선 컷"}
+    {
+      "file": "01-cover.png",
+      "slot": "대표이미지",
+      "size": "1672x941",
+      "memo": "16:9 겉표지 — 아이보리 리넨+햇살·나뭇잎 그림자, 오른쪽 생성 이미지(브라운 펌프 보틀·와플 타월·유칼립투스·세라믹 접시), 왼쪽 '운동 후 두피 · 쿨링 케어 / 키니 더 루틴 / KINY THE ROUTINE / 두피 세정 · 쿨링 케어 / 데일리 두피 진정 샴푸 500ml / 멘톨 · 카페인 · 판테놀'"
+    },
+    {
+      "file": "02-delivery-box.jpg",
+      "slot": "사진 02",
+      "size": "1400x1867",
+      "memo": "실물 — 택배 상자+종이 완충재. 운송장 모자이크(블러+픽셀화) 완료"
+    },
+    {
+      "file": "03-package-wrap.jpg",
+      "slot": "사진 03",
+      "size": "1400x1867",
+      "memo": "실물 — 벌집 종이 완충재 포장 윗면"
+    },
+    {
+      "file": "04-package-front.jpg",
+      "slot": "사진 04",
+      "size": "1400x1867",
+      "memo": "실물 — 박스 정면 KINY The Routine · 500ml/16.9 fl oz"
+    },
+    {
+      "file": "05-package-top.jpg",
+      "slot": "사진 05",
+      "size": "1400x1867",
+      "memo": "실물 — 박스 윗면 '키니 더 루틴 두피 세정 및 진정 샴푸'"
+    },
+    {
+      "file": "06-bottle-box.jpg",
+      "slot": "사진 06",
+      "size": "1400x1867",
+      "memo": "실물 — 용기+박스 정면 투샷"
+    },
+    {
+      "file": "07-bottle-hand.jpg",
+      "slot": "사진 07",
+      "size": "1400x1867",
+      "memo": "실물 — 손에 든 용기 컷"
+    },
+    {
+      "file": "08-bottle-back.jpg",
+      "slot": "사진 08",
+      "size": "1400x1867",
+      "memo": "실물 — 용기 뒷면 전성분·(주)래더랩·070-4788-7222·Made in Korea"
+    },
+    {
+      "file": "09-bottle-bottom.jpg",
+      "slot": "사진 09",
+      "size": "1400x1867",
+      "memo": "실물 — 용기 바닥 '36191 / 20290909까지'"
+    },
+    {
+      "file": "10-texture-palm.jpg",
+      "slot": "사진 10",
+      "size": "1400x1867",
+      "memo": "실물 — 손바닥 위 투명 젤 제형 클로즈업"
+    },
+    {
+      "file": "11-bathroom.jpg",
+      "slot": "사진 11",
+      "size": "1400x1867",
+      "memo": "실물 — 욕실 샤워실 배경 본품 컷"
+    },
+    {
+      "file": "12-official-hero.jpg",
+      "slot": "사진 12",
+      "size": "1300x1949",
+      "memo": "키니 공식몰 — 라이트블루 배경 제품 단독컷(원본 1601x2400)"
+    },
+    {
+      "file": "13-official-box-bottle.jpg",
+      "slot": "사진 13",
+      "size": "1000x1000",
+      "memo": "스마트스토어 — 박스+용기 정면"
+    },
+    {
+      "file": "14-official-beige.jpg",
+      "slot": "사진 14",
+      "size": "667x1000",
+      "memo": "스마트스토어 — 베이지 배경 용기+박스"
+    },
+    {
+      "file": "15-official-flatlay-camera.jpg",
+      "slot": "사진 15",
+      "size": "667x1000",
+      "memo": "스마트스토어 — 카메라·노트·체인 스타일링 컷"
+    },
+    {
+      "file": "16-official-flatlay-desk.jpg",
+      "slot": "사진 16",
+      "size": "667x1000",
+      "memo": "스마트스토어 — 데스크 위 노트·그립톡·미니 볼륨 스타일링 컷"
+    },
+    {
+      "file": "17-official-multi.jpg",
+      "slot": "사진 17",
+      "size": "667x1000",
+      "memo": "스마트스토어 — 용기 여러 개가 늘어선 컷"
+    }
   ],
   "links": {
     "purchase_smartstore": "https://smartstore.naver.com/ladderlab/products/13788596039",
@@ -83,6 +168,6 @@
   "open_items": [
     "가이드 필수 영상 컷 중 '두피에 거품 내며 손끝으로 마사지하는 장면 / 헹군 뒤 뿌리 볼륨'은 촬영본 4편에 없음 — 현재는 펌핑 제형(711)과 거품(717) 2편으로 대체. 추가 촬영이 되면 3번째 영상으로 보강 가능",
     "전후 비교컷(샴푸 전 정수리 / 드라이 후 뿌리)도 사진에 없어 본문은 문장으로만 서술",
-    "'며칠 써 보고'·'지성두피인 편이라'·'오후가 되면 정수리부터 축 처지고' 등 개인 경험 서술은 사진·상황에 맞춰 쓴 문장 — 장원 님 실제 느낌과 다르면 그 문장만 수정"
+    "'지성두피인 편이라'·'오후가 되면 정수리부터 축 처지고' 등 두피 고민 서술은 사진·상황에 맞춰 쓴 문장 — 장원 님 실제 느낌과 다르면 그 문장만 수정"
   ]
 }
