@@ -8,13 +8,15 @@
   "category": "제품 리뷰",
   "article": "draft.md",
   "representative_image": "01-cover.png",
-  "character_count_no_space": 1795,
-  "character_count_with_space": 2288,
+  "character_count_no_space": 1798,
+  "character_count_with_space": 2293,
   "photo_count": 16,
   "sponsor_banner": "02-sponsor-banner.png",
-  "videos": ["13-video.mp4"],
+  "videos": [
+    "13-video.mp4"
+  ],
   "guide": {
-    "text_rule": "1,000자 이상 — 본문 공백 제외 1,795자 / 공백 포함 2,288자",
+    "text_rule": "1,000자 이상 — 본문 공백 제외 1,798자 / 공백 포함 2,293자",
     "photo_rule": "사진 15장 이상 — 본문 16장(실물 10장 + 공식몰 6장) + 영상 1개, 대표이미지·스폰서 배너 별도",
     "title_keyword_rule": "제목 키워드 10개 전부 제목에 포함: 전립선건강·전립선비대증·남성전립선·남자영양제·씨에이지131·CAG131·전립선관리·개별인정형·쏘팔메토·CHARGEUP (태그에도 전부 기재)",
     "expression_rule": "질병 예방·치료 단정 금지 / '복용'→'섭취', '알약'→'정제' / '치료·완치·효과 보장' 금지 / 성기능·정력·발기 표현 금지",
@@ -201,5 +203,5 @@
   "open_items": [
     "레뷰 가이드는 '전립선비대증 등 질환명 언급 금지'와 '제목 키워드에 전립선비대증 포함'을 동시에 요구한다. 제목·태그에만 키워드로 넣고 본문에서는 질환명·증상 단정 표현을 모두 뺐다. 검수에서 문제가 되면 제목에서 '전립선비대증'만 빼는 대체안 사용."
   ],
-  "revision": "2026-12-13 09:35 최초 제작 — 레뷰 1448522 가이드·공식몰 이미지 반영, 겉표지 AI 0%"
+  "revision": "2026-12-13 09:42 수정 — 도입부 연령 표현('40대'→'서른 중반') 정정, 오피스 전달본에 정정 안내"
 }
