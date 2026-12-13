@@ -1,0 +1,167 @@
+{
+ "shop": "낙지대감 화서역점 (경기 수원시 팔달구 화서동 680-3)",
+ "platform": "더먹자",
+ "campaign": "[수원] 낙지대감 화서역점 낙지철판 2인분+볶음밥 (cp_id 1795395531 · 2026-12-04 선정)",
+ "visit": "2026-12-13(일) 18:00 · 2인 · 예약 없이 방문",
+ "review_due": "2026-12-20",
+ "title": "화서역 낙지 맛집 낙지대감 화서역점 | 스타필드 수원맛집 근처 낙지철판 2인 후기",
+ "blog": "https://blog.naver.com/rgo369",
+ "category": "맛집·카페",
+ "article": "draft.md",
+ "representative_image": "01-cover.png",
+ "images": [
+  {
+   "file": "01-cover.png",
+   "slot": "대표이미지 · 사진 01",
+   "size": "1672x941",
+   "memo": "16:9 겉표지(아이보리 리넨 + 실제 낙지철판 사진, AI 이미지 0%)"
+  },
+  {
+   "file": "02-exterior-night.jpg",
+   "slot": "사진 02",
+   "size": "1600x1200",
+   "memo": "야간 외관 정면 · 간판 '화서역맛집 269-0227' (창가 손님 모자이크)"
+  },
+  {
+   "file": "03-parking-entrance.jpg",
+   "slot": "사진 03",
+   "size": "1200x1600",
+   "memo": "입구·공영주차장 40m 1시간 무료 안내판·수원시 모범음식점 표찰 (손님 모자이크)"
+  },
+  {
+   "file": "04-menu-board.jpg",
+   "slot": "사진 04",
+   "size": "1200x1600",
+   "memo": "메뉴판 (오징어보쌈 17,000 / 낙지철판 20,000 / 산낙지철판 25,000 등)"
+  },
+  {
+   "file": "05-kids-menu.jpg",
+   "slot": "사진 05",
+   "size": "1200x1600",
+   "memo": "어린이 메뉴 포스터 (오징어치즈볶음밥 7,000원)"
+  },
+  {
+   "file": "06-sbs-today.jpg",
+   "slot": "사진 06",
+   "size": "1200x1600",
+   "memo": "SBS 생방송 투데이 2006.7.25 방영 프레임 (출연 손님 컷 모자이크)"
+  },
+  {
+   "file": "07-hall-wall.jpg",
+   "slot": "사진 07",
+   "size": "1600x1200",
+   "memo": "홀·벽면 메뉴판·수원시 남은음식 재사용 안하는 음식점 안내"
+  },
+  {
+   "file": "08-entrance-guide.jpg",
+   "slot": "사진 08",
+   "size": "1600x1200",
+   "memo": "영업시간 11:00~21:40 표지판·오징어보쌈 먹는 방법"
+  },
+  {
+   "file": "09-barley-gangjeong.jpg",
+   "slot": "사진 09",
+   "size": "1080x1070",
+   "memo": "카운터 추억의 보리강정 3,000원 (표창장 벽면 크롭 제외)"
+  },
+  {
+   "file": "10-table-spread.jpg",
+   "slot": "사진 10",
+   "size": "1600x1200",
+   "memo": "낙지철판 상차림 (콩나물무침·무절임·두부김치)"
+  },
+  {
+   "file": "11-cooking.jpg",
+   "slot": "사진 11",
+   "size": "1600x1200",
+   "memo": "조리 중 낙지철판"
+  },
+  {
+   "file": "12-nakji-boiling.jpg",
+   "slot": "사진 12",
+   "size": "1200x1600",
+   "memo": "보글보글 끓는 낙지철판 근접"
+  },
+  {
+   "file": "13-nakji-close.jpg",
+   "slot": "사진 13",
+   "size": "1200x1600",
+   "memo": "낙지 다리 접사"
+  },
+  {
+   "file": "14-nakji-done.jpg",
+   "slot": "사진 14",
+   "size": "1600x1200",
+   "memo": "조리 완료된 낙지철판"
+  },
+  {
+   "file": "15-wasabi-soy.jpg",
+   "slot": "사진 15",
+   "size": "1200x1600",
+   "memo": "와사비간장·앞접시"
+  },
+  {
+   "file": "16-egg-jjim.jpg",
+   "slot": "사진 16",
+   "size": "1200x1600",
+   "memo": "뚝배기 계란찜"
+  },
+  {
+   "file": "17-fried-rice.jpg",
+   "slot": "사진 17",
+   "size": "1200x1600",
+   "memo": "볶음밥"
+  },
+  {
+   "file": "18-fried-rice-vertical.jpg",
+   "slot": "사진 18",
+   "size": "1200x1600",
+   "memo": "볶음밥 세로컷"
+  }
+ ],
+ "videos": [
+  {
+   "file": "19-nakji-plate.mp4",
+   "slot": "영상 01",
+   "size": "1280x720",
+   "duration": "11.0s",
+   "memo": "철판 위 낙지·계란찜·상차림"
+  },
+  {
+   "file": "20-fried-rice.mp4",
+   "slot": "영상 02",
+   "size": "1280x720",
+   "duration": "8.5s",
+   "memo": "볶음밥 완성 장면"
+  }
+ ],
+ "guide": {
+  "keywords": [
+   "스타필드 수원맛집",
+   "화서역 맛집",
+   "화서역 낙지 맛집",
+   "화서역 밥집",
+   "화서동 맛집"
+  ],
+  "keyword_title": "2종 (화서역 낙지 맛집 · 스타필드 수원맛집)",
+  "keyword_body_each": 3,
+  "hashtags": [
+   "#스타필드수원맛집",
+   "#화서역맛집",
+   "#화서동맛집",
+   "#화서역밥집",
+   "#화서역낙지맛집",
+   "#낙지마당"
+  ],
+  "photos_min": 12,
+  "article_chars_min": 1000,
+  "map_required": true,
+  "sponsor_banner_required": false,
+  "disclosure": "이 글은 더먹자 체험단으로 낙지철판 2인분과 볶음밥을 제공받아 작성했습니다."
+ },
+ "notes": [
+  "사진 17장 + 영상 2개",
+  "얼굴 모자이크 4장(02·03·06·07)",
+  "표창장 벽면 크롭(09)"
+ ]
+}
