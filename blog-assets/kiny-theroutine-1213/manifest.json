@@ -1,0 +1,88 @@
+{
+  "shop": "키니(KINY) 더루틴 두피 케어 쿨링 샴푸 500ml",
+  "campaign": "아싸뷰 체험단 — 더루틴 두피 케어 쿨링 샴푸 500ml (29,000원 상당, 배송형·블로그)",
+  "campaign_ids": {
+    "cp_id": "1796093225063",
+    "rv_id": "1557736",
+    "campaign_url": "https://assaview.co.kr/campaign.php?cp_id=1796093225063",
+    "mission_url": "https://assaview.co.kr/my_campaign_detail.php?step=progress&cp_id=1796093225063&rv_id=1557736"
+  },
+  "review_deadline": "2026-12-20 (아싸뷰 '나의 캠페인 > 미션 진행 중' 리뷰 기한 표기 ~12.20 / 캠페인 페이지 선정자 발표 12.17·리뷰 제출은 선정일 기준 +10일)",
+  "visit": "2026-12-13(일) 오전 배송 수령 · 동백동 자택에서 개봉·첫 사용",
+  "title": "지성두피 두피샴푸 추천 | 키니 더루틴 쿨링샴푸 후기",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "살림·가전",
+  "article": "draft.md",
+  "representative_image": "01-cover.png",
+  "cover_size": "1672x941",
+  "character_count_no_space": 2306,
+  "photo_count": 16,
+  "photos_total_with_cover": 17,
+  "videos": [
+    "1000338711-54d3c6f06d7542e3aec71fa944507719.mp4 (6.7초, 1280x720 — 펌프 눌러 손바닥에 제형 덜어내는 장면)",
+    "1000338717-535dac3c6f194f8fb18b84e4629d3ee7.mp4 (3.6초, 1280x720 — 세면대에 거품이 올라온 뒤 용기를 드는 장면)"
+  ],
+  "guide": {
+    "text_rule": "아싸뷰 블로그 미션 — 1,500자 이상(공백 제외 2,306자)",
+    "photo_rule": "사진 15장 이상 — 실물 10장 + 공식몰·스마트스토어 6장 = 16장(대표이미지 포함 17장)",
+    "video_rule": "동영상 1개 이상 필수 — 사용자 촬영 4편 중 2편(제형·거품) 선별",
+    "title_keyword_rule": "제목 키워드 7종 중 2개 이상을 제목과 #태그에 포함 — 이 원고는 '두피샴푸'+'쿨링샴푸' 사용(키니·더루틴샴푸·지성두피샴푸·샴푸추천·키니샴푸·KINY는 태그로 충족)",
+    "body_keyword_rule": "본문 키워드 8종 중 3개 이상, 본문 5회 이상 — 실측 키니 5 / 더루틴 3 / 두피샴푸 1 / 지성두피 3 / 쿨링샴푸 3 / 떡진머리 2 / 정수리냄새 2 / 두피케어 2 (8종 전부 사용, 합계 21회)",
+    "sponsor_rule": "스폰서 배너 — 미션 페이지 '코드 복사'가 복사하는 이미지 링크(450x100)를 본문 맨 위(본문 첫 문단)에 링크로 첨부",
+    "link_rule": "구매 링크 본문 포함 — https://smartstore.naver.com/ladderlab/products/13788596039 (본문 하단 '구매 정보' 항목)",
+    "disclosure_rule": "경제적 대가 관계 명시 — 첫 문단 아래·본문 맨 끝 2회",
+    "privacy_rule": "운송장(동호수 142-3 4층·주문번호·바코드·기사님 성함 '빽07-최나웅'·'용인동백(대)') 모자이크 완료 — 02-delivery-box.jpg, 처리 후 read_file로 직접 확인",
+    "order_rule": "'사용 전 두피 고민 → 샴푸 중 쿨링감 → 헹군 뒤 산뜻함' 순서 유지"
+  },
+  "images": [
+    {"file": "01-cover.png", "slot": "대표이미지", "size": "1672x941", "memo": "16:9 겉표지 — 아이보리 리넨+햇살·나뭇잎 그림자, 오른쪽 생성 이미지(브라운 펌프 보틀·와플 타월·유칼립투스·세라믹 접시), 왼쪽 '운동 후 두피 · 쿨링 케어 / 키니 더 루틴 / KINY THE ROUTINE / 두피 세정 · 쿨링 케어 / 데일리 두피 진정 샴푸 500ml / 멘톨 · 카페인 · 판테놀'"},
+    {"file": "02-delivery-box.jpg", "slot": "사진 02", "size": "1400x1867", "memo": "실물 — 택배 상자+종이 완충재. 운송장 모자이크(블러+픽셀화) 완료"},
+    {"file": "03-package-wrap.jpg", "slot": "사진 03", "size": "1400x1867", "memo": "실물 — 벌집 종이 완충재 포장 윗면"},
+    {"file": "04-package-front.jpg", "slot": "사진 04", "size": "1400x1867", "memo": "실물 — 박스 정면 KINY The Routine · 500ml/16.9 fl oz"},
+    {"file": "05-package-top.jpg", "slot": "사진 05", "size": "1400x1867", "memo": "실물 — 박스 윗면 '키니 더 루틴 두피 세정 및 진정 샴푸'"},
+    {"file": "06-bottle-box.jpg", "slot": "사진 06", "size": "1400x1867", "memo": "실물 — 용기+박스 정면 투샷"},
+    {"file": "07-bottle-hand.jpg", "slot": "사진 07", "size": "1400x1867", "memo": "실물 — 손에 든 용기 컷"},
+    {"file": "08-bottle-back.jpg", "slot": "사진 08", "size": "1400x1867", "memo": "실물 — 용기 뒷면 전성분·(주)래더랩·070-4788-7222·Made in Korea"},
+    {"file": "09-bottle-bottom.jpg", "slot": "사진 09", "size": "1400x1867", "memo": "실물 — 용기 바닥 '36191 / 20290909까지'"},
+    {"file": "10-texture-palm.jpg", "slot": "사진 10", "size": "1400x1867", "memo": "실물 — 손바닥 위 투명 젤 제형 클로즈업"},
+    {"file": "11-bathroom.jpg", "slot": "사진 11", "size": "1400x1867", "memo": "실물 — 욕실 샤워실 배경 본품 컷"},
+    {"file": "12-official-hero.jpg", "slot": "사진 12", "size": "1300x1949", "memo": "키니 공식몰 — 라이트블루 배경 제품 단독컷(원본 1601x2400)"},
+    {"file": "13-official-box-bottle.jpg", "slot": "사진 13", "size": "1000x1000", "memo": "스마트스토어 — 박스+용기 정면"},
+    {"file": "14-official-beige.jpg", "slot": "사진 14", "size": "667x1000", "memo": "스마트스토어 — 베이지 배경 용기+박스"},
+    {"file": "15-official-flatlay-camera.jpg", "slot": "사진 15", "size": "667x1000", "memo": "스마트스토어 — 카메라·노트·체인 스타일링 컷"},
+    {"file": "16-official-flatlay-desk.jpg", "slot": "사진 16", "size": "667x1000", "memo": "스마트스토어 — 데스크 위 노트·그립톡·미니 볼륨 스타일링 컷"},
+    {"file": "17-official-multi.jpg", "slot": "사진 17", "size": "667x1000", "memo": "스마트스토어 — 용기 여러 개가 늘어선 컷"}
+  ],
+  "links": {
+    "purchase_smartstore": "https://smartstore.naver.com/ladderlab/products/13788596039",
+    "sponsor_banner_image": "https://assaview.co.kr/skin/demo/img/banner/sponsor_banner.png",
+    "official_mall": "https://www.kiny.co.kr/products?item=routine"
+  },
+  "facts_verified": {
+    "campaign_mission": "2026-12-13 09:2x 아싸뷰 로그인 상태에서 미션 페이지 직접 확인 — 1,500자↑·사진 15장↑·동영상 포함·구매 링크 포함",
+    "campaign_status": "'나의 캠페인 > 미션 진행 중 2건'에 더루틴(29,000원 상당, 리뷰 기한 ~12.20)과 리브인뮤즈(32,000원 상당, ~12.20) 표시. 제출 전(2) 상태",
+    "price": "스마트스토어 정가 29,000원 → 5% 할인 27,550원(100ml당 5,510원), 무료배송, 평점 4.98(리뷰 165건) — 2026-12-13 조회",
+    "manufacturer": "제조사 기린화장품 / 제조판매원 (주)래더랩(경기 남양주시 식송1로 22) / 품번 KINY-TR-500 / 원산지 국산",
+    "hair_type": "두피타입 지성·민감성, 모든 모발용, 일반샴푸·쿨샴푸",
+    "ingredients": "엘-멘톨, 페퍼민트오일, 티트리잎오일, 살리실릭애씨드, 카페인, 판테놀 (스마트스토어 상세 기준)",
+    "usage": "미온수로 모발을 적신 뒤 적당량을 덜어 물을 충분히 더해 거품을 내고, 손끝으로 두피를 마사지하듯 감은 뒤 깨끗이 헹굼",
+    "scent": "시트러스 프루티 그린 — 자몽·카시스·피치·페퍼민트 → 오키드·그린 노트",
+    "expiry_photo": "용기 바닥 20290909까지 (실물 사진 직접 확인)",
+    "official_mall_note": "kiny.co.kr 더루틴 페이지는 26,000원 표기 + '판매 준비 중' 상태 — 본문 구매 링크는 스마트스토어만 사용"
+  },
+  "publish_notes": [
+    "제목: 지성두피 두피샴푸 추천 | 키니 더루틴 쿨링샴푸 후기 — 그대로 발행",
+    "본문 맨 첫 줄에 스폰서 배너 이미지 링크 첨부: https://assaview.co.kr/skin/demo/img/banner/sponsor_banner.png",
+    "본문 2,306자(공백 제외) — 1,500자 조건 충족",
+    "사진 17장(대표이미지 01-cover + 16장) 올리고, 영상 2편을 '제형과 거품' 문단에 삽입",
+    "태그 11개 그대로 — 제목 키워드 2개(두피샴푸·쿨링샴푸)가 제목과 태그에 모두 들어 있음",
+    "구매 링크 https://smartstore.naver.com/ladderlab/products/13788596039 는 '구매 정보' 항목에 있음 — 링크 유지",
+    "대가성 문구는 첫 문단 아래와 본문 맨 끝 2곳",
+    "발행 후 아싸뷰 미션 페이지에서 '제출하기'로 리뷰 URL 제출 + 사진·영상 원본 ladderlab@naver.com 발송(별도 진행)"
+  ],
+  "open_items": [
+    "가이드 필수 영상 컷 중 '두피에 거품 내며 손끝으로 마사지하는 장면 / 헹군 뒤 뿌리 볼륨'은 촬영본 4편에 없음 — 현재는 펌핑 제형(711)과 거품(717) 2편으로 대체. 추가 촬영이 되면 3번째 영상으로 보강 가능",
+    "전후 비교컷(샴푸 전 정수리 / 드라이 후 뿌리)도 사진에 없어 본문은 문장으로만 서술",
+    "'며칠 써 보고'·'지성두피인 편이라'·'오후가 되면 정수리부터 축 처지고' 등 개인 경험 서술은 사진·상황에 맞춰 쓴 문장 — 장원 님 실제 느낌과 다르면 그 문장만 수정"
+  ]
+}
