@@ -15,24 +15,24 @@
   "article": "draft.md",
   "representative_image": "01-cover.png",
   "cover_size": "1672x941",
-  "character_count_no_space": 2306,
-  "photo_count": 16,
-  "photos_total_with_cover": 17,
+  "character_count_no_space": 3368,
+  "photo_count": 21,
+  "photos_total_with_cover": 22,
   "videos": [
-    "18-video-texture.mp4 (6.7초, 1280x720 — 펌프 눌러 손바닥에 제형 덜어내는 장면, 원본 1000338711-54d3c6f06d7542e3aec71fa944507719.mp4)",
-    "19-video-lather.mp4 (3.6초, 1280x720 — 세면대에 거품이 올라온 뒤 용기를 드는 장면, 원본 1000338717-535dac3c6f194f8fb18b84e4629d3ee7.mp4)"
+    "23-video-texture.mp4 (6.7초, 1280x720 — 펌프 눌러 손바닥에 제형 덜어내는 장면, 원본 1000338711-54d3c6f06d7542e3aec71fa944507719.mp4)",
+    "24-video-lather.mp4 (3.6초, 1280x720 — 세면대에 거품이 올라온 뒤 용기를 드는 장면, 원본 1000338717-535dac3c6f194f8fb18b84e4629d3ee7.mp4)"
   ],
   "guide": {
     "text_rule": "아싸뷰 블로그 미션 — 1,500자 이상(공백 제외 2,306자)",
-    "photo_rule": "사진 15장 이상 — 실물 10장 + 공식몰·스마트스토어 6장 = 16장(대표이미지 포함 17장)",
+    "photo_rule": "사진 15장 이상 — 실물 15장 + 공식몰·스마트스토어 6장 = 21장(대표이미지 포함 22장)",
     "video_rule": "동영상 1개 이상 필수 — 사용자 촬영 4편 중 2편(제형·거품) 선별",
     "title_keyword_rule": "제목 키워드 7종 중 2개 이상을 제목과 #태그에 포함 — 이 원고는 '두피샴푸'+'쿨링샴푸' 사용(키니·더루틴샴푸·지성두피샴푸·샴푸추천·키니샴푸·KINY는 태그로 충족)",
     "body_keyword_rule": "본문 키워드 8종 중 3개 이상, 본문 5회 이상 — 실측 키니 5 / 더루틴 3 / 두피샴푸 1 / 지성두피 3 / 쿨링샴푸 3 / 떡진머리 2 / 정수리냄새 2 / 두피케어 2 (8종 전부 사용, 합계 21회)",
     "sponsor_rule": "스폰서 배너 — 미션 페이지 '코드 복사'가 복사하는 이미지 링크(450x100)를 본문 맨 위(본문 첫 문단)에 링크로 첨부",
     "link_rule": "구매 링크 본문 포함 — https://smartstore.naver.com/ladderlab/products/13788596039 (본문 하단 '구매 정보' 항목)",
     "disclosure_rule": "경제적 대가 관계 명시 — 첫 문단 아래·본문 맨 끝 2회",
-    "privacy_rule": "운송장(동호수 142-3 4층·주문번호·바코드·기사님 성함 '빽07-최나웅'·'용인동백(대)') 모자이크 완료 — 02-delivery-box.jpg, 처리 후 read_file로 직접 확인",
-    "order_rule": "'사용 전 두피 고민 → 샴푸 중 쿨링감 → 헹군 뒤 산뜻함' 순서 유지"
+    "privacy_rule": "운송장 모자이크(02-delivery-box.jpg) 유지 + 12-15 추가컷 상단 4컷 사진 처리 — 14-before-hair.jpg 모자이크, 15-wet-hair.jpg·리브인뮤즈 15-after-hair.jpg 크롭, 처리 후 read_file 직접 확인",
+    "order_rule": "'사용 전 두피 고민 → 샴푸 중 쿨링감 → 헹군 뒤 산뜻함' 순서 유지, 사진 번호(01~22) 순서대로 발행"
   },
   "images": [
     {
@@ -102,38 +102,63 @@
       "memo": "실물 — 욕실 샤워실 배경 본품 컷"
     },
     {
-      "file": "12-official-hero.jpg",
+      "file": "12-lather-hair-1.jpg",
       "slot": "사진 12",
+      "memo": "실물 — 샴푸 중 두피에 거품 올리고 문지르는 뒷모습(위에서 촬영). 원본 0-IMG_2653"
+    },
+    {
+      "file": "13-lather-hair-2.jpg",
+      "slot": "사진 13",
+      "memo": "실물 — 같은 장면 정면 위 각도. 원본 1-IMG_2654"
+    },
+    {
+      "file": "14-before-hair.jpg",
+      "slot": "사진 14",
+      "memo": "실물 — 샴푸 전 뒷모습(정수리 결 뭉침·잔머리 부스스). 상단 왼쪽 벽에 걸린 4컷 사진 모자이크 처리. 원본 1000338758"
+    },
+    {
+      "file": "15-wet-hair.jpg",
+      "slot": "사진 15",
+      "memo": "실물 — 헹군 직후 젖은 모발(결 아래로 정리). 상단에 걸친 4컷 사진 자투리 70px 크롭. 원본 3-IMG_2656"
+    },
+    {
+      "file": "16-after-hair.jpg",
+      "slot": "사진 16",
+      "memo": "실물 — 드라이 후 뒷모습(결 갈라짐·잔머리 정돈). 원본 6-IMG_2660"
+    },
+    {
+      "file": "17-official-hero.jpg",
+      "slot": "사진 17",
       "size": "1300x1949",
       "memo": "키니 공식몰 — 라이트블루 배경 제품 단독컷(원본 1601x2400)"
     },
     {
-      "file": "13-official-box-bottle.jpg",
-      "slot": "사진 13",
+      "file": "18-official-box-bottle.jpg",
+      "slot": "사진 18",
       "size": "1000x1000",
       "memo": "스마트스토어 — 박스+용기 정면"
     },
     {
-      "file": "14-official-beige.jpg",
-      "slot": "사진 14",
+      "file": "19-official-beige.jpg",
+      "slot": "사진 19",
       "size": "667x1000",
       "memo": "스마트스토어 — 베이지 배경 용기+박스"
     },
     {
-      "file": "15-official-flatlay-camera.jpg",
-      "slot": "사진 15",
+      "file": "20-official-flatlay-camera.jpg",
+      "slot": "사진 20",
       "size": "667x1000",
       "memo": "스마트스토어 — 카메라·노트·체인 스타일링 컷"
     },
     {
-      "file": "16-official-flatlay-desk.jpg",
-      "slot": "사진 16",
+      "file": "21-official-flatlay-desk.jpg",
+      "slot": "사진 21",
       "size": "667x1000",
       "memo": "스마트스토어 — 데스크 위 노트·그립톡·미니 볼륨 스타일링 컷"
     },
     {
-      "file": "17-official-multi.jpg",
-      "slot": "사진 17",
+      "file": "22-official-multi.jpg",
+      "slot": "사진 22",
       "size": "667x1000",
       "memo": "스마트스토어 — 용기 여러 개가 늘어선 컷"
     }
@@ -158,16 +183,27 @@
   "publish_notes": [
     "제목: 지성두피 두피샴푸 추천 | 키니 더루틴 쿨링샴푸 후기 — 그대로 발행",
     "본문 맨 첫 줄에 스폰서 배너 이미지 링크 첨부: https://assaview.co.kr/skin/demo/img/banner/sponsor_banner.png",
-    "본문 2,306자(공백 제외) — 1,500자 조건 충족",
-    "사진 17장(대표이미지 01-cover + 16장) 올리고, 영상 2편을 '제형과 거품' 문단에 삽입",
+    "본문 3,368자(공백 제외) — 1,500자 조건 충족",
+    "사진 22장(대표이미지 01-cover + 21장)을 01→22 번호 순서대로 올리고, 영상 2편(23·24)을 '제형과 거품' 문단에 삽입",
     "태그 11개 그대로 — 제목 키워드 2개(두피샴푸·쿨링샴푸)가 제목과 태그에 모두 들어 있음",
     "구매 링크 https://smartstore.naver.com/ladderlab/products/13788596039 는 '구매 정보' 항목에 있음 — 링크 유지",
     "대가성 문구는 첫 문단 아래와 본문 맨 끝 2곳",
     "발행 후 아싸뷰 미션 페이지에서 '제출하기'로 리뷰 URL 제출 + 사진·영상 원본 ladderlab@naver.com 발송(별도 진행)"
   ],
   "open_items": [
-    "가이드 필수 영상 컷 중 '두피에 거품 내며 손끝으로 마사지하는 장면 / 헹군 뒤 뿌리 볼륨'은 촬영본 4편에 없음 — 현재는 펌핑 제형(711)과 거품(717) 2편으로 대체. 추가 촬영이 되면 3번째 영상으로 보강 가능",
-    "전후 비교컷(샴푸 전 정수리 / 드라이 후 뿌리)도 사진에 없어 본문은 문장으로만 서술",
+    "가이드 필수 영상 컷 중 '두피에 거품 내며 손끝으로 마사지하는 장면 / 헹군 뒤 뿌리 볼륨' 영상은 아직 없음 — 12-15 사진(12·13·16)으로 보강했고, 영상이 추가되면 25번으로 넣을 수 있음",
     "'지성두피인 편이라'·'오후가 되면 정수리부터 축 처지고' 등 두피 고민 서술은 사진·상황에 맞춰 쓴 문장 — 장원 님 실제 느낌과 다르면 그 문장만 수정"
-  ]
+  ],
+  "photo_updates_1215": {
+    "added": [
+      "12-lather-hair-1.jpg",
+      "13-lather-hair-2.jpg",
+      "14-before-hair.jpg",
+      "15-wet-hair.jpg",
+      "16-after-hair.jpg"
+    ],
+    "sources": "거품·젖은·말린 후 3컷은 혜수 님 비서 전달(2026-12-15 07:23, 0-IMG_2653·1-IMG_2654·3-IMG_2656·6-IMG_2660), 샴푸 전 1컷은 장원 님 촬영(1000338758)",
+    "privacy": "14-before-hair 상단 4컷 사진 모자이크·15-wet-hair 상단 자투리 크롭 후 read_file로 직접 확인",
+    "split": "두 편 중복 없음 — 더루틴은 거품 2컷+전(1000338758)+젖은(3-IMG_2656)+후(6-IMG_2660), 리브인뮤즈는 전(1000338884)+젖은(4-IMG_2657)+후(7-IMG_2661)"
+  }
 }
