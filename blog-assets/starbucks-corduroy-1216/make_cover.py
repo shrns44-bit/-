@@ -9,7 +9,7 @@ import random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 BASE = "work/kimbiseo-dashboard/blog-assets/starbucks-corduroy-1216/"
-ILLUST = "work/tmp/cover-illust.png"
+ILLUST = "work/kimbiseo-dashboard/blog-assets/starbucks-corduroy-1216/cover-illust.png"
 FONT_XB = "/workspace/fonts/Pretendard-ExtraBold.otf"
 FONT_B = "/workspace/fonts/Pretendard-Bold.otf"
 FONT_R = "/workspace/fonts/Pretendard-Regular.otf"
