@@ -22,19 +22,35 @@ robots.txt            검색엔진 수집 차단
 404.html              없는 주소로 들어오면 현황판으로 이동
 ```
 
+## 화면 구조 (2026-12-17 전면 개편)
+
+- **상단 고정 탭** `#tabs` — `전체 / 📅 일정 / ✅ 할 일 / 📦 배송·부수입 / 📈 증시`. 섹션마다 `data-tab`이 붙어 있고 스크립트가 표시를 바꿉니다(상태는 `sessionStorage`).
+- **요약 KPI 4칸** `#kpi` — 부수입·오늘 일정·배송 중·오늘 챙길 일. 오늘 챙길 일은 `data-pri="now"` 미완료 개수로 자동 계산됩니다.
+- **접이식 메모** `details.fold` — 긴 설명은 summary(한 줄 요약) + `.fold-body`(원문).
+- **일정** `#sched .item[data-cat=visit|review|life]` — `.meta`는 한 줄 요약, 원문은 `details .full`. 필터 버튼은 `#schedFilters`.
+- **챙길 일** `#todo .todo[data-key][data-pri=now|week|later]` — 체크 상태는 `localStorage`의 `dash_todo_*` 키로 저장(키를 바꾸면 체크가 사라집니다). 필터는 `#todoFilters`.
+- **플랫폼** `#pfMain`(주요 10곳) + `#pfRest`(나머지 12곳, `#pfMore` 토글).
+- **배송** `#parcels` — 택배사·상태·시각만. `#reserve`는 예약 전이 0곳이면 한 줄, `#rvList`에 `.rv` 행이 생기면 자동으로 펼쳐집니다.
+
 ## 내용 갱신 방법
 
-`index.html` 안의 값만 바꾸고 커밋·푸시하면 1~2분 뒤 사이트에 반영됩니다.
+`index.html` 안의 값만 바꾸고 커밋·푸시하면 1~2분 뒤 사이트에 반영됩니다(구조·클래스는 유지).
 
 | 위치 | 무엇을 고치나 |
 | --- | --- |
-| `<header>` 아래 `.sub` | 최종 업데이트 시각 |
-| `#bar` 스크립트의 `182000 / 300000` | 부수입 확정 금액·목표 |
-| `.big .amount`, `.pct` | 부수입 확정 금액 표시 |
-| `#sched .item` | 체험단 일정 (`data-date`에 날짜·시간) |
-| 할 일 카드 `.todo` | 진행 중 항목 |
-| 증시 카드 `.stk` | 지수·종목 시세 |
-| 채널 카드 `.chan` | 블로그·인스타 편수 |
+| `header .sub`, `#market h2 .tag`, `footer` | 최종 업데이트 시각 |
+| 스크립트의 `510400 / 300000` | 부수입 확정 금액·목표(게이지) |
+| `#income .amount`, `.pct`, `.barmeta`, `.chips`, `.stat-grid`, `.inc-break .inc-row` | 부수입 확정 금액·구성·항목별 내역 |
+| `#parcels .pcl` | 배송 상태(택배사·단계·시각) |
+| `#reserve #rvList .rv` | 예약 전 체험단(0곳이면 비움) |
+| `#sched .item` | 체험단·개인 일정 (`data-date`, `data-cat`) |
+| `#platforms .pf`, `.kpi4`, `.apppanel` | 플랫폼별 현황·신청 건수 |
+| `#todo .todo` | 챙길 일(`data-key` 유지) |
+| `#points .pt` | 포인트 잔액 |
+| `#market .mt` | 지수·ETF·종목·코인 시세 |
+| `#channels .chan` | 블로그·인스타·쓰레드·크몽 편수 |
+
+> 스크립트가 계산하는 값(게이지 폭, D-day, `#todoTag`, `#kpiTodo`, 필터 개수)은 손으로 고치지 않습니다.
 
 > 공개 페이지이므로 **전화번호·집 주소·계좌번호·송장번호·비밀번호·사내 메일은 넣지 않습니다.** `robots.txt`와 `noindex` 메타로 검색 노출도 막아 두었습니다.
 
