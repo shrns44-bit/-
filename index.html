@@ -191,6 +191,17 @@
   .cbar .cs{font-size:9.5px;font-weight:900;color:var(--ok-ink);background:var(--ok-bg);border-radius:999px;padding:2px 7px;white-space:nowrap}
   .cbar .cl{margin-left:auto;font:inherit;font-size:10px;font-weight:800;color:var(--muted);background:none;border:0;padding:3px 0 3px 6px;cursor:pointer;flex:0 0 auto}
 
+  /* ---------- 예약 전 목록 (0곳이면 숨김) ---------- */
+  .rv-list{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+  .rv{display:flex;gap:8px;align-items:flex-start;background:var(--card2);border:1px dashed var(--line2);border-radius:12px;padding:8px 10px}
+  .rv .n{flex:0 0 16px;font-size:11px;font-weight:900;color:var(--accent);text-align:center;line-height:1.5}
+  .rv .b{flex:1;min-width:0}
+  .rv .nm{font-size:12px;font-weight:900;letter-spacing:-.2px;line-height:1.35}
+  .rv .nm i{font-style:normal;font-size:9.5px;font-weight:700;color:var(--muted);margin-left:4px}
+  .rv .req{font-size:10.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+  .rv .req b{color:var(--text);font-weight:800}
+  .item > .dday{align-self:center;margin-left:auto}
+
   /* ---------- income ---------- */
   .big{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
   .amount{font-size:27px;font-weight:900;letter-spacing:-1.4px;line-height:1}
@@ -600,10 +611,11 @@
   <section class="card is-compact" id="reserve" data-tab="sched">
     <div class="cbar">
       <span class="ci" aria-hidden="true">📞</span>
-      <b>예약 전 체험단 0곳</b>
-      <span class="cs">전부 예약 완료</span>
+      <b id="rvCount">예약 전 체험단 0곳</b>
+      <span class="cs" id="rvDone">전부 예약 완료</span>
       <button class="cl" type="button" id="rvBtn" aria-expanded="false" aria-controls="rvNote">메모</button>
     </div>
+    <div class="rv-list" id="rvList" hidden></div>
     <div id="rvNote" hidden><div class="fold-body" style="padding:7px 0 0"><b>12/14 15:48 택이네조개전골 영통점(12/19 18:00 2인)을 장원 님이 직접 전화해 예약 확정</b>하면서 <b>12월 예약 전 체험단은 0곳</b>이 됐어요 — 전부 예약 확정 완료! 예약이 끝나면 이 목록에서 빼고 일정·확정 내역에만 남겨요. 돈돈대패(12/22)·메밀단편(12/14)·안경마을(12/16)·타이어월드(12/18 14:00)·하노이별(12/28)·용인오복순대(12/29)·부잣집설렁탕(12/21)·대패미가(12/15)도 예약이 끝나 빠졌어요. 영일수산은 12/13 장원 님이 직접 취소, 옴스커크 3차는 12/14 취소로 결정해 뺐어요. 강경불고기 수원고색점(포포몬 5만)은 <b>12/20(일) 18:00~19:00 확정</b>(12/15 19:00에서 이동 · 12/15 장원 님 지시)으로 일정 카드에 넣었어요(예약 없이 방문 · 전화·문자 X · 리뷰 마감 2027-01-02).</div></div>
   </section>
 
@@ -1937,6 +1949,17 @@
       if (open) panel.removeAttribute('hidden'); else panel.setAttribute('hidden', '');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+  })();
+
+  /* ===== 예약 전 목록이 생기면 카드 펼치기 ===== */
+  (function(){
+    var list = $('#rvList');
+    if (!list) return;
+    var n = list.querySelectorAll('.rv').length;
+    if (!n) return;
+    list.removeAttribute('hidden');
+    var c = $('#rvCount'); if (c) c.textContent = '예약 전 체험단 ' + n + '곳';
+    var d = $('#rvDone'); if (d) d.hidden = true;
   })();
 
   /* ===== 예약 전 메모 ===== */
