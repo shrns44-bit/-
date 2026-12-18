@@ -3,6 +3,9 @@
 
 12-13 확정 규칙: 따뜻한 아이보리 리넨 톤 배경 / 오른쪽 주제 일러스트(사진 아님) /
 왼쪽 핵심 정보 3~6줄. 배경·레이아웃은 work/kmong-promo/make_assets.py의 linen_background()를 그대로 사용.
+
+12-18 수정: 사용자 요청("표지에 글이 너무 많아 좀 더 간략하게")으로 왼쪽 문구를
+핵심만 남겨 크게, 여백이 시원하게 보이도록 재구성.
 """
 import sys
 
@@ -38,23 +41,27 @@ def make_cover(out, illus, kicker, big, big2, lines, date):
     x0 = 112
     max_w = W - pw - x0 - 48
 
+    # 상단 지역·업체명
     s = fit_text(d, kicker, 30, FONT_B, max_w)
-    d.text((x0, 138), kicker, font=font(s, FONT_B), fill=GREEN)
-    d.line([(x0, 196), (x0 + 92, 196)], fill=GREEN, width=4)
+    d.text((x0, 150), kicker, font=font(s, FONT_B), fill=GREEN)
+    d.line([(x0, 208), (x0 + 92, 208)], fill=GREEN, width=4)
 
-    b1 = fit_text(d, big, 116, FONT_XB, max_w)
-    d.text((x0, 236), big, font=font(b1, FONT_XB), fill=INK)
+    # 큰 제목 2줄
+    b1 = fit_text(d, big, 126, FONT_XB, max_w)
+    d.text((x0, 268), big, font=font(b1, FONT_XB), fill=INK)
 
-    b2 = fit_text(d, big2, 78, FONT_XB, max_w)
-    d.text((x0, 374), big2, font=font(b2, FONT_XB), fill=TERRA)
+    b2 = fit_text(d, big2, 84, FONT_XB, max_w)
+    d.text((x0, 420), big2, font=font(b2, FONT_XB), fill=TERRA)
 
-    y = 512
+    # 짧은 요약 2줄
+    y = 612
     for ln in lines:
-        s = fit_text(d, ln, 27, FONT_R, max_w)
-        d.text((x0, y), ln, font=font(s, FONT_R), fill=GRAY)
-        y += 50
+        s = fit_text(d, ln, 36, FONT_SB, max_w)
+        d.text((x0, y), ln, font=font(s, FONT_SB), fill=GRAY)
+        y += 70
 
-    d.text((x0, 818), date, font=font(23, FONT_R), fill=(150, 134, 120))
+    # 날짜
+    d.text((x0, 806), date, font=font(24, FONT_R), fill=(150, 134, 120))
     cover.save(BASE + out, optimize=True)
     print(out, cover.size)
 
@@ -63,15 +70,12 @@ if __name__ == "__main__":
     make_cover(
         "00-cover.png",
         BASE + "assets/illust-tireworld-portrait.png",
-        "용인 처인구 · 타이어월드 용인IC점",
+        "용인 · 타이어월드 용인IC점",
         "휠 얼라인먼트",
-        "18만 원 상당 체험 후기",
+        "18만 원 체험 후기",
         [
-            "경기 용인시 처인구 백옥대로 1228 (유방동)",
-            "휠 얼라인먼트 6만 · 타이어 위치교환 3만",
-            "고속 휠 밸런스 6만 · 엔진룸 청소 3만",
-            "엔진룸 스팀 세척·코팅 + 타이어 광택 케어",
-            "셀토스 쏠림 잡은 솔직 후기 · 리뷰노트 협찬",
+            "고속 휠 밸런스 · 엔진룸 스팀 청소",
+            "셀토스 쏠림 잡은 솔직 후기",
         ],
-        "직접 다녀온 솔직 후기 · 2026. 12. 18.",
+        "2026. 12. 18.",
     )
