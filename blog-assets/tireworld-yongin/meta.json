@@ -1,0 +1,399 @@
+{
+  "title": "용인 타이어 교체·휠 얼라인먼트 타이어월드 용인IC점 | 셀토스 18만 원 상당 체험 솔직 후기",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "자동차·드라이브",
+  "date": "2026-12-18",
+  "campaign": {
+    "platform": "리뷰노트",
+    "id": "1577018",
+    "name": "[경기/용인시] 타이어월드 용인IC점",
+    "type": "방문형 · 블로그",
+    "visit": "2026-12-18 14:00",
+    "review_deadline": "2026-12-27",
+    "provided": "얼라인먼트 6만원 + 위치교환 3만원 + 고속밸런스 6만원 + 엔진룸 청소 3만원 (총 18만원 상당)",
+    "maintain_months": 6
+  },
+  "place": {
+    "name": "타이어월드 용인IC점",
+    "address": "경기 용인시 처인구 백옥대로 1228 (유방동)",
+    "phone": "031-321-9555",
+    "hours": "매장 09:00~19:00 / 리뷰노트 체험 가능 시간 12:00~17:00 (월~일, 당일 예약·방문 불가)",
+    "naver_map_search": "타이어월드 용인IC점",
+    "lat": 37.2443676,
+    "lng": 127.212977
+  },
+  "cover": "00-cover.png",
+  "article": "post.md",
+  "article_txt": "article.txt",
+  "disclosure_banner": {
+    "file": "disclosure-banner.webp",
+    "url": "https://reviewnote.cloud/gongjeong/v3/image.webp?applyId=3cef47e0-730b-4c68-88df-9367213f92ad",
+    "size": "116x50",
+    "text": "리뷰노트 #협찬",
+    "placement": "글 최상단 (리뷰노트 가이드: 공정위 문구 배너는 글 상단에 배치. 네이버 에디터 사진 첨부 → 링크(URL)로 이미지 삽입)"
+  },
+  "keywords": {
+    "search_keywords": [
+      "유림동 타이어",
+      "용인 타이어",
+      "처인구 타이어"
+    ],
+    "mission_keywords_pool": [
+      "용인 타이어",
+      "용인 타이어 교체",
+      "처인구 타이어",
+      "금호타이어",
+      "한국타이어",
+      "미쉐린타이어",
+      "휠 얼라인먼트"
+    ],
+    "used_in_article": [
+      "용인 타이어",
+      "용인 타이어 교체",
+      "처인구 타이어",
+      "금호타이어",
+      "휠 얼라인먼트"
+    ],
+    "counts": {
+      "타이어월드 용인IC점": 4,
+      "용인 타이어": 3,
+      "용인 타이어 교체": 3,
+      "처인구 타이어": 1,
+      "금호타이어": 4,
+      "휠 얼라인먼트": 6,
+      "유림동 타이어": 1
+    },
+    "not_used": [
+      "한국타이어",
+      "미쉐린타이어"
+    ]
+  },
+  "hashtags": [
+    "#용인타이어",
+    "#용인타이어교체",
+    "#처인구타이어",
+    "#유림동타이어",
+    "#타이어월드용인IC점",
+    "#휠얼라인먼트",
+    "#금호타이어",
+    "#고속밸런스",
+    "#엔진룸스팀세척",
+    "#타이어광택",
+    "#셀토스",
+    "#셀토스휠얼라인먼트",
+    "#용인IC",
+    "#처인구정비소",
+    "#리뷰노트"
+  ],
+  "images": [
+    {
+      "order": 1,
+      "file": "photo-01-exterior-lot.jpg",
+      "src": "1000339124",
+      "desc": "백옥대로변 노란 외벽 매장 외관과 깃발·주차 공터",
+      "masked": "남의 트럭 번호판 + 원거리 흰 SUV·검은 세단 번호판"
+    },
+    {
+      "order": 2,
+      "file": "photo-02-sign-building.jpg",
+      "src": "1000339125",
+      "desc": "옥상 간판 '타이어☆월드 321-9555 용인IC점'",
+      "masked": ""
+    },
+    {
+      "order": 3,
+      "file": "photo-03-sign-entrance.jpg",
+      "src": "1000339128",
+      "desc": "매장 입구 '타이어☆월드 321-9555 용인IC점' 간판과 안내판",
+      "masked": ""
+    },
+    {
+      "order": 4,
+      "file": "photo-04-banner-tire-change.jpg",
+      "src": "1000339126",
+      "desc": "'타이어 교체는 지금이 정답입니다' 현수막",
+      "masked": ""
+    },
+    {
+      "order": 5,
+      "file": "photo-05-kumho-entrance.jpg",
+      "src": "1000339129",
+      "desc": "금호타이어 취급점 입구와 타이어 더미",
+      "masked": ""
+    },
+    {
+      "order": 6,
+      "file": "photo-06-kumho-banner.jpg",
+      "src": "1000339127",
+      "desc": "'금호타이어가 만들고 보증합니다' 현수막과 타이어",
+      "masked": "유리창 반사 인물"
+    },
+    {
+      "order": 7,
+      "file": "photo-07-waiting-massage.jpg",
+      "src": "1000339135",
+      "desc": "대기실 안마의자와 가죽 소파",
+      "masked": ""
+    },
+    {
+      "order": 8,
+      "file": "photo-08-waiting-room.jpg",
+      "src": "1000339137",
+      "desc": "대기실 전경(가죽 소파·티테이블·데스크)",
+      "masked": ""
+    },
+    {
+      "order": 9,
+      "file": "photo-09-coffee.jpg",
+      "src": "1000339136",
+      "desc": "커피머신·종이컵·티백 (COFFEE & TEA)",
+      "masked": ""
+    },
+    {
+      "order": 10,
+      "file": "photo-10-notice-window.jpg",
+      "src": "1000339132",
+      "desc": "창문 '타이어 파손 무상교체' 안내문",
+      "masked": "유리창 반사 번호판 323거 8024"
+    },
+    {
+      "order": 11,
+      "file": "photo-11-lift-mechanic.jpg",
+      "src": "1000339130",
+      "desc": "리프트에 올라간 셀토스와 작업자",
+      "masked": "작업자 얼굴, 번호판 323거 8024"
+    },
+    {
+      "order": 12,
+      "file": "photo-12-lift-side.jpg",
+      "src": "1000339151",
+      "desc": "리프트 위 셀토스 측면과 얼라인먼트 타깃",
+      "masked": ""
+    },
+    {
+      "order": 13,
+      "file": "photo-13-alignment-target.jpg",
+      "src": "1000339144",
+      "desc": "뒷바퀴 얼라인먼트 타깃 클로즈업",
+      "masked": ""
+    },
+    {
+      "order": 14,
+      "file": "photo-14-rear-alignment.jpg",
+      "src": "1000339156",
+      "desc": "리프트 위 셀토스 후면(타깃 장착)",
+      "masked": "번호판 323거 8024"
+    },
+    {
+      "order": 15,
+      "file": "photo-15-door-open-work.jpg",
+      "src": "1000339157",
+      "desc": "도어를 열고 휠·허브를 점검하는 모습",
+      "masked": "번호판 323거 8024"
+    },
+    {
+      "order": 16,
+      "file": "photo-16-alignment-console.jpg",
+      "src": "1000339175",
+      "desc": "레이저빔 얼라인먼트 장비와 콘솔",
+      "masked": ""
+    },
+    {
+      "order": 17,
+      "file": "photo-17-alignment-monitor.jpg",
+      "src": "1000339160",
+      "desc": "얼라인먼트 모니터(셀토스 SP2 2WD 수치)",
+      "masked": ""
+    },
+    {
+      "order": 18,
+      "file": "photo-18-wheel-tire.jpg",
+      "src": "1000339196",
+      "desc": "휠·타이어 클로즈업 (235/45R18)",
+      "masked": ""
+    },
+    {
+      "order": 19,
+      "file": "photo-19-balance-screen.jpg",
+      "src": "1000339178",
+      "desc": "고속 휠 밸런스 화면 (105g·135g)",
+      "masked": ""
+    },
+    {
+      "order": 20,
+      "file": "photo-20-balance-machine.jpg",
+      "src": "1000339179",
+      "desc": "밸런스 머신에 장착된 타이어",
+      "masked": ""
+    },
+    {
+      "order": 21,
+      "file": "photo-21-tire-gloss.jpg",
+      "src": "1000339209",
+      "desc": "타이어 광택제로 타이어를 닦는 작업자",
+      "masked": "작업자 얼굴"
+    },
+    {
+      "order": 22,
+      "file": "photo-22-tire-gloss-spray.jpg",
+      "src": "1000339211",
+      "desc": "타이어 광택 스프레이와 브러시",
+      "masked": "작업자 얼굴"
+    },
+    {
+      "order": 23,
+      "file": "photo-23-engine-before-wide.jpg",
+      "src": "1000339185",
+      "desc": "엔진룸 스팀 세척 전 (와이드, 후드 연 상태)",
+      "masked": "앞유리 주차 연락처 010-4210-0216"
+    },
+    {
+      "order": 24,
+      "file": "photo-24-engine-before-close.jpg",
+      "src": "1000339187",
+      "desc": "엔진룸 스팀 세척 전 (근접 — 먼지·기름때)",
+      "masked": ""
+    },
+    {
+      "order": 25,
+      "file": "photo-25-engine-before-hood.jpg",
+      "src": "1000339188",
+      "desc": "엔진룸 스팀 세척 전 (후드 연 와이드)",
+      "masked": "앞유리 주차 연락처 010-4210-0216"
+    },
+    {
+      "order": 26,
+      "file": "photo-26-engine-steam.jpg",
+      "src": "1000339200",
+      "desc": "엔진룸 스팀 세척 중 (스팀과 장갑 낀 손)",
+      "masked": ""
+    },
+    {
+      "order": 27,
+      "file": "photo-27-engine-steam-close.jpg",
+      "src": "1000339199",
+      "desc": "엔진룸 스팀 세척 중 (근접)",
+      "masked": ""
+    },
+    {
+      "order": 28,
+      "file": "photo-28-engine-after.jpg",
+      "src": "1000339208",
+      "desc": "엔진룸 스팀 세척·코팅 후",
+      "masked": ""
+    },
+    {
+      "order": 29,
+      "file": "photo-29-engine-after-close.jpg",
+      "src": "1000339212",
+      "desc": "엔진룸 스팀 세척·코팅 후 (근접 — 윤기)",
+      "masked": ""
+    },
+    {
+      "order": 30,
+      "file": "photo-30-engine-after-2.jpg",
+      "src": "1000339207",
+      "desc": "엔진룸 스팀 세척·코팅 후 (후드 연 와이드)",
+      "masked": ""
+    },
+    {
+      "order": 31,
+      "file": "photo-31-engine-before-after.jpg",
+      "src": "1000339187+1000339212",
+      "desc": "엔진룸 청소 전(BEFORE, 왼쪽)·후(AFTER, 오른쪽) 좌우 비교 컷 1600x900 (라벨·캡션 포함)",
+      "masked": ""
+    }
+  ],
+  "videos": [
+    {
+      "order": 1,
+      "file": "v01-alignment-lift.mp4",
+      "src": "1000339152",
+      "duration": "13.7s",
+      "size": "1280x720",
+      "desc": "리프트 위 얼라인먼트 타깃을 단 셀토스 측면 (무음)"
+    },
+    {
+      "order": 2,
+      "file": "v02-alignment-monitor.mp4",
+      "src": "1000339159",
+      "duration": "15.0s (원본 28.7s 중 앞 15초)",
+      "size": "720x1280",
+      "desc": "얼라인먼트 모니터 수치가 바뀌는 장면 (무음)"
+    },
+    {
+      "order": 3,
+      "file": "v03-balance-machine.mp4",
+      "src": "1000339176",
+      "duration": "5.3s",
+      "size": "720x1280",
+      "desc": "밸런스 머신에서 타이어가 회전하는 장면 (무음)"
+    },
+    {
+      "order": 4,
+      "file": "v04-engine-steam.mp4",
+      "src": "1000339192",
+      "duration": "13.1s",
+      "size": "720x1280",
+      "desc": "엔진룸 스팀 세척 장면 (무음)"
+    }
+  ],
+  "gifs": [
+    {
+      "order": 1,
+      "file": "g01-wheel-target.gif",
+      "src": "1000339140",
+      "duration": "3.4s (27프레임)",
+      "size": "400x712",
+      "desc": "앞바퀴 얼라인먼트 타깃 클로즈업 (무음 GIF)"
+    },
+    {
+      "order": 2,
+      "file": "g02-engine-steam.gif",
+      "src": "1000339201",
+      "duration": "3.6s (29프레임, 원본 9.8s 중 2.5~6.0초)",
+      "size": "400x712",
+      "desc": "엔진룸 스팀 세척 클로즈업 (무음 GIF)"
+    }
+  ],
+  "masked": [
+    "photo-01-exterior-lot.jpg — 남의 트럭 번호판(89바 …) + 원거리 흰 SUV·검은 세단 번호판 3곳 모자이크",
+    "photo-06-kumho-banner.jpg — 유리창 반사 인물 모자이크",
+    "photo-10-notice-window.jpg — 유리창 반사 번호판 323거 8024 모자이크",
+    "photo-11-lift-mechanic.jpg — 작업자 얼굴 + 번호판 323거 8024 모자이크",
+    "photo-14-rear-alignment.jpg — 번호판 323거 8024 모자이크",
+    "photo-15-door-open-work.jpg — 번호판 323거 8024 모자이크",
+    "photo-21-tire-gloss.jpg — 작업자 얼굴 모자이크",
+    "photo-22-tire-gloss-spray.jpg — 작업자 얼굴 모자이크",
+    "photo-23-engine-before-wide.jpg — 앞유리 주차 연락처 010-4210-0216 모자이크",
+    "photo-25-engine-before-hood.jpg — 앞유리 주차 연락처 010-4210-0216 모자이크",
+    "v01~v04·g01~g02 — 번호판·얼굴·연락처 미등장(프레임 확인), 오디오 전부 제거(무음)"
+  ],
+  "excluded": [
+    "1000339214·1000339215 — 기아오토큐 기흥점 앞 사진 (계획서대로 제외)",
+    "1000339236 — 한국24 화면 스크린샷 (무관)",
+    "1000339139·1000339147 — 리어 번호판이 크게 보이는 영상이라 제외",
+    "1000339169·1000339181 — 작업자 얼굴이 나오는 영상이라 제외",
+    "미사용 사진(18장, 흐름 중복·유사 컷): 1000339131·1000339133·1000339134·1000339145·1000339150·1000339161·1000339166·1000339167·1000339172·1000339173·1000339174·1000339184·1000339186·1000339197·1000339198·1000339205·1000339206·1000339210"
+  ],
+  "guide_checklist": {
+    "업체명_타이어월드_용인IC점_2~3회_이상": "4회 (제목·본문·안내·태그)",
+    "지역명_포함": "용인·처인구·용인IC·유방동·유림동",
+    "글자수_1000자_이상": "본문 공백 포함 약 4,658자 / 공백 제외 약 3,630자",
+    "키워드_3~5개": "용인 타이어 · 용인 타이어 교체 · 처인구 타이어 · 금호타이어 · 휠 얼라인먼트 (5개) + 유림동 타이어",
+    "사진_15장_이상": "31장 (개별 사진 30장 + 엔진룸 전/후 비교 컷 1장)",
+    "동영상_or_GIF": "무음 MP4 4편 + GIF 2개",
+    "지도_첨부": "post.md [지도 첨부 위치] — 네이버 지도 '타이어월드 용인IC점' 장소 첨부",
+    "공정위_표기": "본문 최상단 리뷰노트 #협찬 배너(URL/파일) + 하단 [disclosure]",
+    "6개월_유지": "가이드 명시"
+  },
+  "publisher_note": "post.md의 [사진 NN]·[동영상 vNN]·[GIF gNN] 위치에 같은 이름의 파일을 순서대로 넣고, [공정위 배너]는 본문 맨 위에, [대표 이미지]는 그 아래에 대표사진으로 지정해 주세요. [사진 23]~[사진 30]은 엔진룸 청소 전 3장·스팀 세척 중 2장·코팅 후 3장이며, [사진 31]은 같은 각도 전/후를 나란히 붙인 비교 컷입니다. [지도 첨부 위치]에는 네이버 지도에서 '타이어월드 용인IC점'을 검색해 장소를 첨부해 주세요. 태그는 [tags] 줄의 15개를 그대로 넣어 주세요. 원고 문체·문단은 그대로 유지해 주세요.",
+  "compare_image": "photo-31-engine-before-after.jpg",
+  "stats": {
+    "body_chars_incl_space": 4658,
+    "body_chars_excl_space": 3630,
+    "photos": 31,
+    "videos": 4,
+    "gifs": 2
+  }
+}
