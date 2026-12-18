@@ -66,7 +66,7 @@ def make_cover(out, illus, kicker, big, sub, lines, date):
 if __name__ == "__main__":
     make_cover(
         "00-cover.png",
-        BASE + "assets/illust-autoq-portrait.png",
+        BASE + "assets/illust-wheel-hero.png",
         "용인 기흥 · 셀토스 내돈내산 정비",
         "기아오토큐 기흥점",
         "셀토스 18인치 순정 휠 교체 후기",
