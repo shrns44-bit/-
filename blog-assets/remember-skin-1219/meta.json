@@ -1,0 +1,398 @@
+{
+  "title": "두피 지루성피부염 해결법 찾아 용인 동백 리멤버피부과 갔다가 토요일 1시간 반 대기…7층은약국 106,980원 내돈내산",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·기록 (목록에 '일상·생각'으로 보이면 그쪽)",
+  "date": "2026-12-19",
+  "type": "내돈내산 (협찬·대가 없음 — 공정위 배너/협찬 문구 없음)",
+  "status": "승인 완료 — 발행 요청 (2026-12-19 15:15~15:16 노장원 님 최종 승인)",
+  "places": [
+    {
+      "name": "리멤버피부과의원 용인점",
+      "address": "경기 용인시 기흥구 동백중앙로 283 골드프라자 A동 7층 704호",
+      "phone": "031-895-4921",
+      "hours": "평일 10:00~19:00 (점심 13:00~14:00) / 토요일 09:30~14:30 (점심시간 없음) / 일·공휴일 휴진",
+      "holiday": "12월 24일(목) 오후 휴진, 12월 25일(금)~1월 3일(일) 휴진",
+      "director": "피부과 전문의 신문섭",
+      "naver_map_search": "리멤버피부과의원 용인점"
+    },
+    {
+      "name": "7층은약국",
+      "address": "경기 용인시 기흥구 동백중앙로 283 골드프라자 A동 7층 703호",
+      "phone": "031-548-1235",
+      "hours": "평일 10:00~19:00 / 토요일 09:30~14:30 / 일·공휴일 휴무 (현장 유리문 기준)",
+      "naver_map_search": "7층은약국"
+    }
+  ],
+  "visit": {
+    "date": "2026-12-19 (토) 오전",
+    "wait": "예약 없이 방문, 약 1시간 반 대기",
+    "experience": "시설 깔끔·신식 / 원장님 설명 매우 자세, 3가지 증상(두피 지루성피부염·등 뾰루지→보통여드름·입술 튼 것→접촉피부염) 구분 진단 / 접수 카운터 응대는 다소 까칠하고 딱딱하게 느껴짐"
+  },
+  "diagnosis": [
+    {
+      "symptom": "두피",
+      "disease": "지루성피부염",
+      "code": "L219",
+      "type": "급여",
+      "days": 7
+    },
+    {
+      "symptom": "입술이 튼 것",
+      "disease": "접촉피부염",
+      "code": "L249",
+      "type": "급여(부상병)",
+      "days": 7
+    },
+    {
+      "symptom": "등 뾰루지",
+      "disease": "보통여드름",
+      "code": "L700",
+      "type": "비급여",
+      "days": 28
+    }
+  ],
+  "cost": {
+    "hospital_total": 26900,
+    "hospital_covered_copay": 6900,
+    "hospital_noncovered": 20000,
+    "hospital_total_bill": 43310,
+    "hospital_public_share": 16410,
+    "pharmacy_total": 80080,
+    "pharmacy_7day": 29700,
+    "pharmacy_7day_covered_copay": 7700,
+    "pharmacy_7day_noncovered": 22000,
+    "pharmacy_7day_bill_total": 47960,
+    "pharmacy_28day": 50380,
+    "total": 106980,
+    "insurance_claimable": 36600,
+    "insurance_exempt": 70380,
+    "note": "병원 26,900 + 약국 80,080 = 106,980. 약국에서 별도 구매한 메디폼 EGF 스팟패치는 미포함."
+  },
+  "meds": {
+    "7day": [
+      "듀오벡스액 100g(비급여 22,000)",
+      "프레베이액 0.25%",
+      "타리베정",
+      "셀레지온정"
+    ],
+    "28day": [
+      "미노씬캡슐 50mg(1일 2회, 28일)",
+      "디투오겔(아다팔렌 0.1%)"
+    ]
+  },
+  "cover": "cover.png (00-cover.png 동일 사본)",
+  "article": "post.md",
+  "article_txt": "article.txt",
+  "preview": "preview.md",
+  "checklist_md": "checklist.md",
+  "hashtags": [
+    "#용인피부과",
+    "#동백피부과",
+    "#동백역피부과",
+    "#기흥구피부과",
+    "#용인동백피부과",
+    "#동백약국",
+    "#동백은약국",
+    "#리멤버피부과",
+    "#리멤버피부과용인",
+    "#7층은약국",
+    "#지루성피부염",
+    "#두피지루성피부염",
+    "#지루성피부염해결법",
+    "#지루성피부염피부과추천",
+    "#용인피부과상담후기",
+    "#접촉피부염",
+    "#등뾰루지",
+    "#보통여드름",
+    "#듀오벡스액",
+    "#프레베이액",
+    "#미노씬",
+    "#디투오겔",
+    "#피부과내돈내산",
+    "#피부과실손보험",
+    "#피부과실비청구",
+    "#여드름실비",
+    "#삼성생명실손",
+    "#피부과대기시간",
+    "#토요일피부과",
+    "#연말휴진"
+  ],
+  "links": [],
+  "images": [
+    {
+      "order": 1,
+      "file": "photo-16-namecard.jpg",
+      "src": "1000339349",
+      "desc": "원장님 명함(신문섭 원장·공개 병원 정보)",
+      "masked": "",
+      "photo_no": 16
+    },
+    {
+      "order": 2,
+      "file": "photo-09-consult-room.jpg",
+      "src": "1000339343",
+      "desc": "상담실",
+      "masked": "",
+      "photo_no": 9
+    },
+    {
+      "order": 3,
+      "file": "photo-12-hylacell-board.jpg",
+      "src": "1000339339",
+      "desc": "국소질환·히라셀 보드 + 공기청정기",
+      "masked": "",
+      "photo_no": 12
+    },
+    {
+      "order": 4,
+      "file": "photo-17-duobex-preba.jpg",
+      "src": "1000339366",
+      "desc": "듀오벡스액 100g·프레베이액 0.25%(7일분)",
+      "masked": "영수증·복약안내문(환자 이름) 크롭 + 회전",
+      "photo_no": 17
+    },
+    {
+      "order": 5,
+      "file": "photo-20-pills.jpg",
+      "src": "1000339371",
+      "desc": "흰 정제 2종",
+      "masked": "상단 복약안내문(환자 이름·교부번호) 크롭",
+      "photo_no": 20
+    },
+    {
+      "order": 6,
+      "file": "photo-18-dituo-gel.jpg",
+      "src": "1000339364",
+      "desc": "디투오겔 박스·미노씬 약통",
+      "masked": "하단 영수증 크롭 + 회전",
+      "photo_no": 18
+    },
+    {
+      "order": 7,
+      "file": "photo-19-minocycline.jpg",
+      "src": "1000339370",
+      "desc": "미노씬캡슐 50mg(1일 2회·28일분)",
+      "masked": "약봉투 이름 없음 확인",
+      "photo_no": 19
+    },
+    {
+      "order": 8,
+      "file": "photo-01-clinic-entrance.jpg",
+      "src": "1000339333",
+      "desc": "리멤버피부과 입구·GRAND OPEN 배너",
+      "masked": "직원 3명 얼굴 모자이크",
+      "photo_no": 1
+    },
+    {
+      "order": 9,
+      "file": "photo-02-building-sign.jpg",
+      "src": "1000339362",
+      "desc": "골드프라자 7층 안내판(리멤버피부과·은약국)",
+      "masked": "",
+      "photo_no": 2
+    },
+    {
+      "order": 10,
+      "file": "photo-05-lobby.jpg",
+      "src": "1000339336",
+      "desc": "대기실 라운지",
+      "masked": "",
+      "photo_no": 5
+    },
+    {
+      "order": 11,
+      "file": "photo-07-waiting-window.jpg",
+      "src": "1000339335",
+      "desc": "창가 소파",
+      "masked": "창가 환자 모자이크 + 하단 크롭",
+      "photo_no": 7
+    },
+    {
+      "order": 12,
+      "file": "photo-10-logo-wall.jpg",
+      "src": "1000339346",
+      "desc": "Remember Skin Clinic 로고 벽",
+      "masked": "",
+      "photo_no": 10
+    },
+    {
+      "order": 13,
+      "file": "photo-11-clinic-fields.jpg",
+      "src": "1000339354",
+      "desc": "진료 분야 안내판",
+      "masked": "",
+      "photo_no": 11
+    },
+    {
+      "order": 14,
+      "file": "photo-13-water-purifier.jpg",
+      "src": "1000339340",
+      "desc": "정수기·종이컵",
+      "masked": "FREE WiFi QR 모자이크",
+      "photo_no": 13
+    },
+    {
+      "order": 15,
+      "file": "photo-14-venta-humidifier.jpg",
+      "src": "1000339341",
+      "desc": "벤타 가습기",
+      "masked": "FREE WiFi QR 모자이크",
+      "photo_no": 14
+    },
+    {
+      "order": 16,
+      "file": "photo-15-christmas-tree.jpg",
+      "src": "1000339348",
+      "desc": "카운터 크리스마스 트리",
+      "masked": "",
+      "photo_no": 15
+    },
+    {
+      "order": 17,
+      "file": "photo-08-hallway-tv.jpg",
+      "src": "1000339344",
+      "desc": "복도 TV(울쎄라피 프라임 안내)",
+      "masked": "",
+      "photo_no": 8
+    },
+    {
+      "order": 18,
+      "file": "photo-06-waiting-room.jpg",
+      "src": "1000339342",
+      "desc": "대기실·접수 데스크",
+      "masked": "직원 5명 얼굴 + 환자 뒷모습 모자이크",
+      "photo_no": 6
+    },
+    {
+      "order": 19,
+      "file": "photo-23-pharmacy-banners.jpg",
+      "src": "1000339361",
+      "desc": "7층은약국·리멤버피부과 배너 2종",
+      "masked": "",
+      "photo_no": 23
+    },
+    {
+      "order": 20,
+      "file": "photo-24-pharmacy-entrance.jpg",
+      "src": "1000339360",
+      "desc": "복도에서 본 7층은약국 입구",
+      "masked": "왼쪽 학원 배너 QR 크롭",
+      "photo_no": 24
+    },
+    {
+      "order": 21,
+      "file": "photo-25-pharmacy-door.jpg",
+      "src": "1000339357",
+      "desc": "약국 유리문 영업시간",
+      "masked": "좌우 반전 + 유리문 반사 인영 모자이크",
+      "photo_no": 25
+    },
+    {
+      "order": 22,
+      "file": "photo-26-pharmacy-counter.jpg",
+      "src": "1000339356",
+      "desc": "약국 카운터",
+      "masked": "약사면허증·약국등록증·표창장·상패·아기사진 모자이크",
+      "photo_no": 26
+    },
+    {
+      "order": 23,
+      "file": "photo-27-pharmacy-vitamins.jpg",
+      "src": "1000339355",
+      "desc": "약국 영양제·일반의약품 진열",
+      "masked": "",
+      "photo_no": 27
+    },
+    {
+      "order": 24,
+      "file": "photo-28-pharmacy-patches.jpg",
+      "src": "1000339358",
+      "desc": "약국 밴드·패치 진열",
+      "masked": "",
+      "photo_no": 28
+    },
+    {
+      "order": 25,
+      "file": "photo-29-pharmacy-fridge.jpg",
+      "src": "1000339359",
+      "desc": "약국 냉장고(드링크·유산균 등)",
+      "masked": "",
+      "photo_no": 29
+    },
+    {
+      "order": 26,
+      "file": "photo-21-mediform.jpg",
+      "src": "1000339367",
+      "desc": "메디폼 EGF 스팟패치",
+      "masked": "우하단 약제비 영수증 모자이크 + 크롭",
+      "photo_no": 21
+    },
+    {
+      "order": 27,
+      "file": "photo-22-cost-card.jpg",
+      "src": "생성(인포그래픽)",
+      "desc": "비용·실손 정리 카드(1200x900)",
+      "masked": "",
+      "photo_no": 22
+    },
+    {
+      "order": 28,
+      "file": "photo-03-holiday-notice.jpg",
+      "src": "1000339334",
+      "desc": "12월 휴진 안내 칠판(12/24 오후, 12/25~1/3)",
+      "masked": "",
+      "photo_no": 3
+    },
+    {
+      "order": 29,
+      "file": "photo-04-hours-door.jpg",
+      "src": "1000339345",
+      "desc": "진료시간 유리문(평일 10:00~19:00·토 09:30~14:30)",
+      "masked": "좌우 반전(안쪽에서 찍힌 거울 글자 복원)",
+      "photo_no": 4
+    }
+  ],
+  "masked": [
+    "photo-01 — 유리문 안쪽 직원 3명 얼굴 모자이크",
+    "photo-06 — 직원 5명 얼굴 + 환자 뒷모습 모자이크",
+    "photo-07 — 창가 쪽 환자 모자이크 + 하단 검은 패딩 크롭",
+    "photo-13·14 — FREE WiFi QR코드 모자이크",
+    "photo-17·18·20 — 영수증·복약안내문(환자 이름·교부번호) 크롭(17·18은 90° 회전 복원)",
+    "photo-21 — 우하단 약제비 영수증 모자이크 + 크롭",
+    "photo-24 — 왼쪽 학원 배너(QR) 크롭",
+    "photo-25 — 좌우 반전(거울 글자 복원) + 유리문 반사 인영 모자이크",
+    "photo-26 — 약사면허증·약국등록증·표창장·상패·'우리 아기' 사진 모자이크",
+    "photo-04 — 좌우 반전(유리문 안쪽에서 찍힌 글자 복원)"
+  ],
+  "excluded": [
+    "1000339350·1000339351 — 처방전 2장 (환자 이름·주민번호·교부번호 등 개인정보) → 사진 사용 안 함, 텍스트 수치로만 정리",
+    "1000339352 — 진료비(약제비) 납입 확인서 (환자 이름·고객번호·사업자 정보) → 사진 사용 안 함",
+    "1000339353 — 진료비 세부내역서 (환자 이름·주민번호·고객번호) → 사진 사용 안 함",
+    "1000339363·1000339365·1000339368·1000339369 — 7층은약국 영수증 2건(각 2컷) (환자 이름 등) → 사진 사용 안 함",
+    "1000339332 — GRAND OPEN 배너 단독 컷(유사)",
+    "1000339337 — 대기실 다른 각도(유사)",
+    "1000339338 — 인증패·장비 배너 진열(비필수)",
+    "1000339347 — 복도 다른 각도(유사)",
+    "sha256 중복: 1000339349(명함)·1000339355·1000339311 각 1개 제외"
+  ],
+  "publisher_note": "post.md의 [사진 NN]·[이미지 카드] 줄에 적힌 파일명 그대로, 본문에 나오는 순서대로(증상→해결법 흐름으로 재배치됨) 넣고 [대표 이미지] cover.png를 본문 맨 위에 넣어 대표사진으로 지정해 주세요. 내돈내산이므로 공정위 배너·협찬 문구는 넣지 마세요. [tags] 줄의 해시태그 30개를 그대로 모두 넣고, **...** 부분은 굵게 처리해 주세요. 지도는 네이버 지도에서 '리멤버피부과의원 용인점'과 '7층은약국' 2곳을 각각 첨부해 주세요. 발행 후 공개 URL과 스크린샷을 회신해 주세요.",
+  "stats": {
+    "body_chars_incl_space": 7724,
+    "body_chars_excl_space": 6036,
+    "photos": 28,
+    "cards": 1,
+    "images_total": 29,
+    "hashtags": 30
+  },
+  "checklist": [
+    "내돈내산 — 공정위 배너/협찬 문구 없음",
+    "대표 이미지 cover.png (1672x941, 아이보리 리넨 규칙)",
+    "사진 29장(photo-01~photo-29, photo-22는 비용 카드) 순서대로 삽입",
+    "해시태그 30개 전부 [tags] 그대로",
+    "지도 첨부 2곳: 리멤버피부과의원 용인점 · 7층은약국",
+    "카테고리: 일상·기록",
+    "발행 후 URL + 스크린샷 회신"
+  ],
+  "structure": "증상 → 해결법 (도입 → ① 증상 3가지 구분 진단·처방·관리법 → ② 용인 피부과 상담후기 → ③ 7층은약국 → ④ 비용·실손 팁 → ⑤ 연말 휴진·방문 체크 → 총평)",
+  "rewrite_note": "2026-12-19 15시 혜수 님(@mujeolim4) 희망 방향(증상→해결법, 키워드 지루성피부염 피부과추천·지루성피부염 해결법·용인 피부과 상담후기)으로 리라이팅. 사진 29장·cover.png·photo-22-cost-card.jpg는 그대로 두고 삽입 순서만 재배치. meta.json images[].order는 새 삽입 순번, photo_no는 원래 파일 번호."
+}
