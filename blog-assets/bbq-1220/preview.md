@@ -202,7 +202,7 @@ BBQ용인죽전점 (경기 용인시 수지구 푸른솔로 88)
 - 스폰서 배너/대가성 문구: **없음(내돈내산)**
 
 ## 9. 남은 것
-1. GitHub `shrns44-bit/-` `blog-assets/bbq-1220/` 커밋·푸시 및 raw 검증
+1. ~~GitHub `shrns44-bit/-` `blog-assets/bbq-1220/` 커밋·푸시 및 raw 검증~~ ✅ 완료 (커밋 `1c3e39936f0857d3f7d560702145357e687bcec4` · raw base `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/bbq-1220/`)
 2. `@키링` 오피스 방 2순위 발행 요청 전송 → 1순위 택이네조개전골 영통점 발행 후 진행
 3. 발행 후 피클 라이브 검수(굵게 47곳·사진 9장 순서·영상·장소·태그 30개·배너 없음·원본 크기)
 4. (선택) 장원 님 맛 소감 한 줄 — 오면 반영

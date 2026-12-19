@@ -44,4 +44,4 @@
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/bbq-1220/`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/bbq-1220/`
-- 커밋: `__COMMIT__`
+- 커밋: `1c3e39936f0857d3f7d560702145357e687bcec4`

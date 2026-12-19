@@ -72,4 +72,4 @@
 
 ## 7. GitHub 정보
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/bbq-1220/`
-- 커밋 해시: `__COMMIT__` (푸시 후 확정)
+- 커밋 해시: `1c3e39936f0857d3f7d560702145357e687bcec4` (푸시 후 확정)
