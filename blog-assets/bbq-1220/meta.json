@@ -1,0 +1,127 @@
+{
+  "package": "bbq-1220",
+  "title": "BBQ 신메뉴 쏘이뿜 솔직 후기 | 용인죽전점 핫황금올리브치킨 크리스피·모둠볼 금요일 야식 추천",
+  "title_candidates": [
+    "BBQ 신메뉴 쏘이뿜 솔직 후기 | 용인죽전점 핫황금올리브치킨 크리스피·모둠볼 금요일 야식 추천",
+    "용인 맛집 BBQ 용인죽전점 | 신메뉴 쏘이뿜·핫황금올리브치킨 크리스피·모둠볼 포장 후기",
+    "금요일 야식 치킨 추천 | BBQ 쏘이뿜·핫황금올리브 크리스피·치즈볼 내돈내산 58,900원 후기"
+  ],
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "맛집·카페",
+  "visibility": "전체공개",
+  "type": "내돈내산 솔직 후기 (협찬 아님 — 스폰서 배너·대가성 문구 없음)",
+  "priority": "2순위 — 1순위 택이네조개전골 영통점 발행 후 진행",
+  "status": "패키지 완성 (2026-12-20) — 노장원 님 최종 승인('두개 다 키링이한테 보내서 블로그작성하고') · GitHub 업로드·@키링 2순위 발행 요청 완료",
+  "date": "2026-12-18",
+  "ordering": {
+    "type": "포장",
+    "datetime": "2026-12-18 20:13 금요일 밤 야식 파티",
+    "store": "BBQ 용인죽전점",
+    "address": "경기 용인시 수지구 푸른솔로 88 (지번 죽전동 1261, 도담마을 우미이노스빌 상가동 102호)",
+    "phone": "031-262-8206",
+    "naver_place_id": "11799350",
+    "items": [
+      {"name": "핫황금올리브치킨 크리스피", "option": "L닭다리 (+3,000원)", "price": 27000, "qty": 1},
+      {"name": "쏘이뿜 (영수증 표기: 쏘이봄)", "option": "L콤보 (+4,000원)", "price": 25900, "qty": 1},
+      {"name": "BBQ 모둠볼(6개)", "option": null, "price": 6000, "qty": 1}
+    ],
+    "total": 58900,
+    "origin": "닭고기 국내산",
+    "note": "소스 기본 미제공 — 황금올리브 치킨(한마리·닭다리·윙&봉·콤보·순살) 주문 시 별도 소스 제공 없음(2026년 3월 5일부 적용), 양념치킨소스 기본 미제공",
+    "drinks": "콜라·스프라이트는 별도 구매(영수증 품목 아님) — 본문에 '따로 챙겨 두었어요'로 표기"
+  },
+  "menu_research": {
+    "쏘이뿜": {
+      "official_name": "쏘이뿜",
+      "receipt_name": "쏘이봄",
+      "launch": "2026-12-04",
+      "desc": "간장치킨. 마늘·양파를 튀기듯 볶은 향미유에 간장을 가열하는 '소이 로스팅' 공법의 특제 소이소스를 튀긴 치킨에 붓으로 발라 바삭함을 살림",
+      "official_prices": {"한마리": 21900, "순살": 23900, "닭다리": 24900, "윙&봉": 24900, "콤보": 25900},
+      "sources": ["https://bbq.co.kr/events/199", "https://www.newsis.com/view/NISX20261204_0003895598", "https://biz.chosun.com/distribution/food/2026/12/04/F7HCSVKPR5CF3GK2M7RSA7X5FU/", "https://pakoc.net/bbq-%EC%8F%98%EC%9D%B4%EB%BF%9C-%EA%B0%84%EC%9E%A5%EC%B9%98%ED%82%A8-%EC%86%94%EC%A7%81-%ED%9B%84%EA%B8%B0/"],
+      "receipt_match": "영수증 쏘이봄 L콤보 25,900원 = 공식 콤보 가격과 일치"
+    },
+    "핫황금올리브치킨 크리스피": {
+      "desc": "하바네로 고추와 가람 마살라 향신료를 더한 핫황금올리브치킨 시리즈 베스트 메뉴",
+      "official_prices": {"한마리": 24000, "반마리": 13000, "닭다리_변경": "+3000 → 27000"},
+      "sources": ["https://m.bbq.co.kr/menu/menuList_ajax.asp", "https://chimmelier.org/menu/14"],
+      "receipt_match": "영수증 핫황금올리브치킨 크리스피 L닭다리(+3,000) 27,000원"
+    },
+    "BBQ 모둠볼(6개)": {
+      "desc": "황금알치즈볼·크림치즈볼 각 3개 모둠",
+      "price": 6000,
+      "sources": ["https://chimmelier.org/menu/82", "https://m.bbq.co.kr/menu/menu_base.asp"],
+      "note": "사진 6알은 황금빛 타원형 — '모둠볼'로만 표기, 정확 구성은 확인 필요(선택)"
+    },
+    "박스": {
+      "lineage2m": "리니지2M 7주년 '디스트로이어' 협업 한정 박스 — 협업 세트 4종 2026-12-02~12-18 판매",
+      "cass": "측면 BBQ X CASS 콜라보 문구 / 스파클링 레몬보이 소개",
+      "sources": ["https://www.fnnews.com/news/202612020921190236", "https://www.ddaily.co.kr/page/view/2026120217273755756"]
+    }
+  },
+  "restaurant": {
+    "name": "BBQ용인죽전점",
+    "address": "경기 용인시 수지구 푸른솔로 88 (지번 죽전동 1261, 도담마을 우미이노스빌 상가동 102호)",
+    "phone": "031-262-8206",
+    "naver_place_url": "https://map.naver.com/p/entry/place/11799350",
+    "naver_place_id": "11799350"
+  },
+  "cover": {
+    "file": "cover.png",
+    "size": "1672x941",
+    "rule": "12-13 아이보리 리넨 규칙 + 12-19 3줄 개정 — 따뜻한 자연광 풀블리드 통이미지(촬영본 1000339291) + 왼쪽 아이보리 페이드, 잔글씨·날짜 없음",
+    "lines": ["BBQ 신메뉴 쏘이뿜", "핫황금올리브·모둠볼", "내돈내산 야식 후기"],
+    "script": "assets/make_cover.py"
+  },
+  "photo_count": 9,
+  "photos": [
+    {"n": 1, "file": "photo-01-takeout-bags.jpg", "orig": "1000339279", "desc": "포장 봉투 2개 + 콜라·스프라이트 (배경 약봉투·약품·가방 블러)"},
+    {"n": 2, "file": "photo-02-table-set.jpg", "orig": "1000339281", "desc": "상 차림 가로 — 두 박스 + 음료 + 모둠볼 + 치킨무 (상단 우측 약봉투·약품·휴대폰·가방 블러)"},
+    {"n": 3, "file": "photo-03-table-set-2.jpg", "orig": "1000339282", "desc": "상 차림 세로(다른 각도) — 상단 우측 약봉투·약품 블러"},
+    {"n": 4, "file": "photo-04-boxes-open.jpg", "orig": "1000339284", "desc": "두 박스 오픈 + 모둠볼 6개 탑뷰 (90° 회전 가로)"},
+    {"n": 5, "file": "photo-05-full-spread.jpg", "orig": "1000339291", "desc": "풀샷 (대표 컷·표지 소스, 우측 상단 약상자 블러)"},
+    {"n": 6, "file": "photo-06-ssoibom-closeup.jpg", "orig": "1000339286", "desc": "쏘이뿜(콤보) 클로즈업"},
+    {"n": 7, "file": "photo-07-hot-crispy-closeup.jpg", "orig": "1000339285", "desc": "핫황금올리브치킨 크리스피 클로즈업"},
+    {"n": 8, "file": "photo-08-hot-crispy-drumstick.jpg", "orig": "1000339292", "desc": "핫황금올리브치킨 크리스피 닭다리 한입 컷"},
+    {"n": 9, "file": "photo-09-receipt.jpg", "orig": "1000339280", "desc": "영수증 (정방향 회전, 주문번호 0065·사업자번호·대표자 블러)"}
+  ],
+  "excluded_photos": {
+    "1000339278": "배달 봉투 클로즈업 — 초점 흐림 + 기존 블러 자국",
+    "1000339283": "1000339284와 사실상 동일 컷(중복) → 베스트 1장(284)만 채택"
+  },
+  "videos": [
+    {"role": "main", "file": "video/bbq-chicken-party.mp4", "orig": "1000339288", "duration_s": 15.67, "size": "960x540", "fps": 30, "codec": "H.264 yuv420p 무음", "bytes": 2507584, "desc": "쏘이뿜 콤보 → 핫황금올리브치킨 크리스피 → 모둠볼 팬(PAN) 샷"}
+  ],
+  "stats": {
+    "chars_incl_space": 3402,
+    "chars_excl_space": 2709,
+    "title_len": 53,
+    "photos": 9,
+    "videos": 1,
+    "hashtags": 30,
+    "bold_pairs": 47
+  },
+  "hashtags": ["#BBQ", "#BBQ신메뉴", "#BBQ쏘이뿜", "#쏘이뿜", "#쏘이봄", "#핫황금올리브치킨", "#핫황금올리브크리스피", "#황금올리브치킨", "#BBQ모둠볼", "#황금알치즈볼", "#치즈볼", "#BBQ용인죽전점", "#용인죽전BBQ", "#죽전맛집", "#용인맛집", "#수지맛집", "#죽전치킨", "#용인치킨", "#수지치킨", "#BBQ치킨", "#치킨추천", "#금요일야식", "#야식추천", "#치킨맛집", "#포장치킨", "#치킨포장", "#내돈내산", "#치킨파티", "#신메뉴추천", "#BBQ추천"],
+  "links": [
+    {"label": "네이버 지도 BBQ용인죽전점", "url": "https://map.naver.com/p/entry/place/11799350"}
+  ],
+  "sponsor_banner": null,
+  "disclosure": null,
+  "article": "post.md",
+  "article_txt": "article.txt",
+  "preview": "preview.md",
+  "checklist_md": "checklist.md",
+  "readme": "README.md",
+  "preview_sheet": "preview-sheet.jpg",
+  "scripts": ["make_photos.py", "assets/make_cover.py"],
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/bbq-1220/",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/bbq-1220/",
+    "commit": "__COMMIT__"
+  },
+  "notes": [
+    "내돈내산 — 스폰서 배너·대가성 문구 없음",
+    "메뉴명: 공식 표기 '쏘이뿜'(제목·썸네일·본문 주 표기), 영수증 표기 '쏘이봄'은 본문에 안내 문장으로만 표기",
+    "장원 님 맛 소감은 아직 미반영 (담백하게 비주얼·메뉴 정보 중심)"
+  ]
+}
