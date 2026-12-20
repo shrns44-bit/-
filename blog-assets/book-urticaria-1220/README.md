@@ -33,4 +33,5 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/book-urticaria-1220/`
-- `meta.json`의 `github.commit`·`github.raw_base`, `office.message_ids` 참조 (푸시·전송 후 기입)
+- 커밋 `fc3000bfe3ca81b6606bfac2a17eac3df51f5c8e` (short `fc3000b`) · 21/21 파일 raw HTTP 200 + sha256 일치
+- 오피스 `#1042` 개요 / `#1043~#1045` 원고 / `#1047~#1048` 사진 / `#1049` 태그·체크 — 발행 URL 회신 대기

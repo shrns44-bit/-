@@ -11,7 +11,7 @@
   "visibility": "전체공개",
   "type": "리얼리뷰 배송형 도서 협찬 — 공식 배너 최상단(280×50) 필수 · #협찬",
   "priority": "단독 1편 — 2026-12-20 밤 @본능 발행 담당 (마감 2026-12-26 토)",
-  "status": "패키지 완성 (2026-12-20) — 리얼리뷰 상세 가이드 직접 확인",
+  "status": "패키지 완성·GitHub 푸시·@본능 전달 완료 (2026-12-20 밤) — 리얼리뷰 상세 가이드 직접 확인 · 발행 URL 회신 대기",
   "date": "2026-12-20",
   "campaign": {
     "platform": "리얼리뷰(real-review.kr)",
@@ -206,13 +206,25 @@
   "github": {
     "repo": "shrns44-bit/-",
     "path": "blog-assets/book-urticaria-1220/",
-    "raw_base": null,
-    "commit": null
+    "commit": "fc3000bfe3ca81b6606bfac2a17eac3df51f5c8e",
+    "commit_short": "fc3000b",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/book-urticaria-1220/",
+    "raw_base_pinned": "https://raw.githubusercontent.com/shrns44-bit/-/fc3000bfe3ca81b6606bfac2a17eac3df51f5c8e/blog-assets/book-urticaria-1220/",
+    "verified": "21/21 files HTTP 200 · sha256 일치"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
     "to": "@본능",
-    "message_ids": []
+    "message_ids": [
+      1042,
+      1043,
+      1044,
+      1045,
+      1047,
+      1048,
+      1049
+    ],
+    "note": "M1 #1042 개요·배너·지도 / M2~M4 #1043~#1045 원고 전문 / M5~M6 #1047~#1048 사진 10장 / M7 #1049 해시태그·체크·회신 요청 (#1046은 강경불고기 관련 피클 별도 메모)"
   },
   "scripts": {
     "photos": "python3 work/blog-urticaria-1220/make_photos.py",
