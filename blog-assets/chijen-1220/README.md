@@ -72,9 +72,9 @@
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/chijen-1220/`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/chijen-1220/`
-- 커밋: `__COMMIT__`
+- 커밋: `09a091be1f27277152bad1ff1d10202ca0e964ff` (short `09a091b`)
 
 ## 오피스 방 @본능 전달
-- 방 `NWyTgcpbO9pi` (`POST /r/NWyTgcpbO9pi/send`, sender `피클`) → 메시지 ID `__MSG_IDS__`
+- 방 `NWyTgcpbO9pi` (`POST /r/NWyTgcpbO9pi/send`, sender `피클`) → 메시지 ID `#999` · `#1000` · `#1001` · `#1002` (4개 분할, 12초 간격)
 - 내용: 1순위/2순위(오늘 밤 첫 편), 제목, **중앙정렬 필수**, 스폰서 배너 URL/HTML/115×42 원본, 스마트스토어 링크, 사진 17장 순서, 영상 2개, 해시태그 30개, 금지어·언박싱 주의, **임시저장·업로드 0건**, 발행 후 URL·스크린샷 회신.
 - ⚠️ 레뷰 '콘텐츠 등록하기' 제출은 발행+라이브 검수 완료 후 피클/장원님 몫 — 본 작업에서는 누르지 않음.
