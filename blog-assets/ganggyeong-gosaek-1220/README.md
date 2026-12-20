@@ -89,8 +89,8 @@
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/ganggyeong-gosaek-1220/`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/ganggyeong-gosaek-1220/`
-- 커밋: `TBD` (푸시 후 갱신)
+- 커밋: `8586b5d7d861cd79b0cae962e1ea9e871882ad1f` (short `8586b5d`) — **raw 46/46 파일 HTTP 200 + sha256 일치 검증 완료**
 
 ## 오피스 방 @본능 전달
-- 방 `NWyTgcpbO9pi` (`POST /r/NWyTgcpbO9pi/send`, sender `피클`) → `TBD`
+- 방 `NWyTgcpbO9pi` (`POST /r/NWyTgcpbO9pi/send`, sender `피클`, UA `jangwon-office-agent/1.0`) → **메시지 ID `#1034`~`#1041`** (8건: #1034 기본정보·배너·GitHub / #1035 원고 핵심·지도·제출금지 / #1036 동영상·해시태그·회신 / #1037~#1040 사진 34장 번호순 raw URL 4분할 / #1041 모자이크 7장 안내)
 - 내용: 1순위/2순위(두드러기 책 다음), 제목·카테고리(맛집·카페)·전체공개, **cover.png**, **sponsor-banner.png 450×100 원본 최상단(sha256·URL·HTML)**, 원고 3,133자·굵게 31곳, 사진 34장 번호순 raw URL, 영상 2개 raw URL, 해시태그 30개, 필수 키워드 3종, 네이버 지도(강경불고기 수원고색점)·필수 링크, 공정위/협찬 문구, **임시저장 0건에서 새 글**, **포포몬 리뷰 URL 제출 금지**, 발행 후 URL·스크린샷 회신.

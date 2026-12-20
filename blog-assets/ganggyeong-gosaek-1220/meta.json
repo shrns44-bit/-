@@ -11,7 +11,7 @@
   "visibility": "전체공개 (6개월 유지)",
   "type": "포포몬(POPOMON) 방문형 체험단 협찬 — 방문+블로그+영수증리뷰 · 캠페인 #348640 · 스폰서 배너 최상단(450×100 원본) 필수",
   "priority": "2순위 (1순위 《두드러기 다르게 보기》 리얼리뷰 책 발행 후) — @본능 발행 담당",
-  "status": "최종 패키지 완성 · @본능 발행 요청 (2026-12-20 밤)",
+  "status": "최종 패키지 완성 · GitHub 푸시·raw 46/46 HTTP 200 검증 · @본능 발행 요청 #1034~#1041 (2026-12-20 밤)",
   "date": "2026-12-20",
   "campaign": {
     "platform": "포포몬(POPOMON)",
@@ -525,12 +525,22 @@
     "repo": "shrns44-bit/-",
     "path": "blog-assets/ganggyeong-gosaek-1220/",
     "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/ganggyeong-gosaek-1220/",
-    "commit": "TBD"
+    "commit": "8586b5d7d861cd79b0cae962e1ea9e871882ad1f",
+    "commit_short": "8586b5d"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
     "to": "@본능",
-    "message_ids": []
+    "message_ids": [
+      "#1034",
+      "#1035",
+      "#1036",
+      "#1037",
+      "#1038",
+      "#1039",
+      "#1040",
+      "#1041"
+    ]
   },
   "scripts": {
     "photos": "python3 work/blog-ganggyeong-1220/make_photos.py",
