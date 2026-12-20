@@ -76,7 +76,7 @@
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/mastic-1220/`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/mastic-1220/`
-- 커밋: `__COMMIT__`
+- 커밋: `36569ecb8117c8c8b01b2e831b4be13bea98a115 (short `36569ec`)`
 
 ## 오피스 방 전송
-- 방 `NWyTgcpbO9pi` · `@본능` · **2순위 (1순위 치젠프리 #1448892 다음)** · 메시지 ID `__MSG_IDS__`
+- 방 `NWyTgcpbO9pi` · `@본능` · **2순위 (1순위 치젠프리 #1448892 다음)** · 메시지 ID ` #1003~#1006 (2026-12-20, 4건 분할 전송)`

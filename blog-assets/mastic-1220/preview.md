@@ -198,6 +198,6 @@ sponsor-banner.png (115×42 원본 그대로, 리사이즈 금지) — 본문 �
 ```
 
 ## ⑦ GitHub · 오피스 전달
-- GitHub `shrns44-bit/-` · `blog-assets/mastic-1220/` · 커밋 `__COMMIT__`
+- GitHub `shrns44-bit/-` · `blog-assets/mastic-1220/` · 커밋 `36569ecb8117c8c8b01b2e831b4be13bea98a115 (short `36569ec`)`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/mastic-1220/`
-- 오피스 방 `NWyTgcpbO9pi` @본능 **2순위** 발행 요청 — 메시지 ID `__MSG_IDS__`
+- 오피스 방 `NWyTgcpbO9pi` @본능 **2순위** 발행 요청 — 메시지 ID ` #1003~#1006`

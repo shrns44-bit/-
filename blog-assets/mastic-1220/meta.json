@@ -11,7 +11,7 @@
   "visibility": "전체공개",
   "type": "레뷰(REVU) 배송형 체험단 협찬 — 캠페인 #1448882 · 스폰서 배너 최상단(115×42 원본) 필수",
   "priority": "2순위 — 1순위 리본루틴 치젠프리 이지케어(#1448892) 발행 후 이어서 @본능 발행 담당",
-  "status": "패키지 완성·검증 완료 (2026-12-20 17:xx KST) — GitHub 푸시·@본능 발행 요청 완료",
+  "status": "패키지 완성·검증 완료 (2026-12-20 17:30 KST) — GitHub 푸시(36569ec)·@본능 2순위 발행 요청(#1003~#1006) 완료",
   "date": "2026-12-20",
   "campaign": {
     "platform": "레뷰(REVU)",
@@ -376,13 +376,18 @@
     "repo": "shrns44-bit/-",
     "path": "blog-assets/mastic-1220/",
     "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/mastic-1220/",
-    "commit": "__COMMIT__"
+    "commit": "36569ecb8117c8c8b01b2e831b4be13bea98a115"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
     "to": "@본능",
     "priority": "2순위",
-    "message_ids": []
+    "message_ids": [
+      "#1003",
+      "#1004",
+      "#1005",
+      "#1006"
+    ]
   },
   "scripts": {
     "photos": "python3 work/blog-mastic-1220/make_photos.py",
