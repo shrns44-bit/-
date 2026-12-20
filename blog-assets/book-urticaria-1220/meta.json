@@ -214,25 +214,27 @@
   "github": {
     "repo": "shrns44-bit/-",
     "path": "blog-assets/book-urticaria-1220/",
-    "commit": "fc3000bfe3ca81b6606bfac2a17eac3df51f5c8e",
-    "commit_short": "fc3000b",
+    "commit": "39456e0c6d1e912c73248599c86e5a1c6ecc022f",
+    "commit_short": "39456e0",
+    "previous_commit": "fc3000bfe3ca81b6606bfac2a17eac3df51f5c8e",
     "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/book-urticaria-1220/",
-    "raw_base_pinned": "https://raw.githubusercontent.com/shrns44-bit/-/fc3000bfe3ca81b6606bfac2a17eac3df51f5c8e/blog-assets/book-urticaria-1220/",
-    "verified": "21/21 files HTTP 200 · sha256 일치"
+    "raw_base_pinned": "https://raw.githubusercontent.com/shrns44-bit/-/39456e0c6d1e912c73248599c86e5a1c6ecc022f/blog-assets/book-urticaria-1220/",
+    "verified": "21/21 files HTTP 200 · sha256 일치 (2026-12-21)"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
     "to": "@본능",
+    "reply_to": 1052,
     "message_ids": [
-      1042,
-      1043,
-      1044,
-      1045,
-      1047,
-      1048,
-      1049
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064
     ],
-    "note": "M1 #1042 개요·배너·지도 / M2~M4 #1043~#1045 원고 전문 / M5~M6 #1047~#1048 사진 10장 / M7 #1049 해시태그·체크·회신 요청 (#1046은 강경불고기 관련 피클 별도 메모)"
+    "note": "2026-12-21 안전 수정본 재전달 — M1 #1058 개요·변경점·배너·지도 / M2~M4 #1059~#1061 원고 전문 3건 / M5~M6 #1062~#1063 사진 10장 / M7 #1064 해시태그 30개·체크·회신 요청 (구버전 #1042~#1049는 폐기)"
   },
   "scripts": {
     "photos": "python3 work/blog-urticaria-1220/make_photos.py",
@@ -251,5 +253,10 @@
     "rewritten_tone": "책을 펼쳐 목차·구성·질문을 살펴보는 소개 톤. 가상 독서 소감·투병기·의료 조언 없음. 공식 부제 '현실 두드러기 치료 안내서'와 공식 목차 원문만 그대로 인용.",
     "photo_09_card": "근본 치료 문구 2곳·치료법/치료 원리 문구 제거 후 재생성(photo-10은 공식 부제·공식 목차 원문 인용이라 유지)",
     "safe_tone_note": "궁금한 점이나 증상이 있으면 진료 중인 의료진과 상담이 우선이라고 안내"
+  },
+  "preview_sheet": {
+    "file": "preview-sheet.jpg",
+    "size": "1680x1380",
+    "bytes": 305816
   }
 }
