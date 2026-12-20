@@ -1,0 +1,546 @@
+{
+  "package": "ganggyeong-gosaek-1220",
+  "title": "수원맛집 강경불고기 수원고색점 | 고색동맛집 숯불석쇠 소불고기 한상 · 오목천맛집 후기",
+  "title_candidates": [
+    "수원맛집 강경불고기 수원고색점 | 고색동맛집 숯불석쇠 소불고기 한상 · 오목천맛집 후기",
+    "강경불고기 수원고색점 후기 | 고색동맛집 숯불석쇠 소불고기·무한리필 쌈채소 셀프바",
+    "수원 고색동맛집 강경불고기 수원고색점 | 오목천맛집 옛날 소불고기 가족 외식 후기"
+  ],
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "맛집·카페",
+  "visibility": "전체공개 (6개월 유지)",
+  "type": "포포몬(POPOMON) 방문형 체험단 협찬 — 방문+블로그+영수증리뷰 · 캠페인 #348640 · 스폰서 배너 최상단(450×100 원본) 필수",
+  "priority": "2순위 (1순위 《두드러기 다르게 보기》 리얼리뷰 책 발행 후) — @본능 발행 담당",
+  "status": "최종 패키지 완성 · @본능 발행 요청 (2026-12-20 밤)",
+  "date": "2026-12-20",
+  "campaign": {
+    "platform": "포포몬(POPOMON)",
+    "id": "348640",
+    "name": "[경기/수원시]강경불고기 수원고색",
+    "url": "https://popomon.com/next/campaign/348640",
+    "type": "블로그 + 영수증리뷰 + 방문형",
+    "benefit": "5만 원 상당 식사이용권 (추가 금액은 체험단 결제)",
+    "party_size": "2명 (부부 동행 가능)",
+    "visit": "2026-12-20(일) 18:00~19:00 · 예약 없이 방문(전화·문자 X)",
+    "review_deadline": "2027-01-02",
+    "receipt_review": "영수증리뷰는 방문 당일 작성 (장원 님 몫)",
+    "visit_confirm": "방문 후 포포몬 화면 '방문확인' 버튼 (피클/장원 님 몫)",
+    "mission": [
+      "스폰서 배너",
+      "3000자↑",
+      "30장↑",
+      "동영상 첨부",
+      "지도 첨부",
+      "제목 키워드",
+      "해시태그",
+      "링크 첨부"
+    ],
+    "title_body_keywords": [
+      "수원맛집",
+      "고색동맛집",
+      "오목천맛집"
+    ],
+    "keyword_rule": "제목 1회·본문 3회 이상 반복 (#수원맛집 #고색동맛집 #오목천맛집)",
+    "hashtags": [
+      "#수원회식",
+      "#수원맛집",
+      "#고색동맛집",
+      "#오목천맛집",
+      "#오목천역맛집",
+      "#수원단체",
+      "#수원고기집",
+      "#수원불고기",
+      "#고색동회식",
+      "#고색동맛집추천"
+    ],
+    "required_link": "https://naver.me/xM53yIgE",
+    "map_url": "https://map.naver.com/p/entry/place/2069480876",
+    "sponsor_banner": {
+      "url": "https://popomon.com/bottomImgView/348640/222429",
+      "html": "<a href=\"https://popomon.com/bottomImgView/348640/222429\"><img src=\"https://popomon.com/bottomImgView/348640/222429\" width=\"450\" height=\"100\" alt=\"포포몬 체험단 스폰서 배너\"></a>",
+      "file": "sponsor-banner.png",
+      "size": "450x100",
+      "bytes": 6394,
+      "sha256": "3a28dc25fdbd0f06c4d60c3a9028d046e7133394631a335d1222fd3ce3950385",
+      "content": "이 글은 주식회사 플랜비컴퍼니를 통해 본 업체에서 제품 또는 서비스를 제공받아 작성된 글입니다.",
+      "rule": "본문 최상단(대표 이미지 바로 아래)에 1개만, 원본 크기 그대로 — 축소·재생성 금지"
+    },
+    "disclosure": "이 글은 포포몬(POPOMON) 체험단으로 5만 원 상당의 식사이용권을 제공받아 작성했습니다. (5만 원 초과분은 본인 부담)"
+  },
+  "store": {
+    "name": "강경불고기 수원고색점",
+    "address": "경기 수원시 권선구 오목천로 121, 1·2·3층 (캠페인 표기: 고색동 912-11 / 오목천로121번길 1)",
+    "phone": "031-291-2221",
+    "hours": "매일 11:00~21:00 (라스트오더 20:30) · 브레이크타임 없음",
+    "parking": "건물 앞 전용 무료 주차장 넓음",
+    "map": "https://map.naver.com/p/entry/place/2069480876 (네이버 place 2069480876)",
+    "kakao_map": "https://map.kakao.com/place/638088575",
+    "rating": "네이버 별점 4.95 · 리뷰 498 (방문자 405·블로그 82) — 2026-12-20 09:58 조사 기준",
+    "features": [
+      "2F 카운터·2·3층 매장",
+      "한옥 목조 인테리어",
+      "6인룸·20인룸 단체석",
+      "유아의자·아기식기",
+      "Self Bar(쌈채소 안개 분사 쇼케이스·반찬·월남쌈) 무한리필",
+      "후식 커피머신·강경식혜(4,000원)",
+      "강경 벌꿀·명가꽈배기·강정 판매대",
+      "벽면 ‘숯불석쇠 강경 強硬’ 사인·83번째 강경불고기"
+    ]
+  },
+  "menu_2026_12": {
+    "note": "가격·메뉴는 2026-12-20 조사(네이버 지도 등록 메뉴·카카오맵 메뉴판·현장 주문서 확인) 기준",
+    "ordered": [
+      {
+        "item": "옛날소불고기 2인분",
+        "price": 44000
+      },
+      {
+        "item": "계란찜",
+        "price": 5000
+      },
+      {
+        "item": "공깃밥 2개",
+        "price": 2000
+      }
+    ],
+    "ordered_total": 51000,
+    "voucher": 50000,
+    "overpay": "초과분 1,000원 본인 부담",
+    "service": "소불고기 주문 시 소고기뭇국 서비스 제공 (주문서·1인1식 안내판 확인)",
+    "items": [
+      "강경 식 숯불 불고기 19,000원/인 (전복·새우 포함, 1인 가능, 김치찌개 서비스)",
+      "옛날 식 서울 불고기 22,000원/인 (2인 이상, 소고기뭇국 서비스)",
+      "바싹 구워 소불고기 22,000원/인 (2인 이상)",
+      "요가파이어 소갈비찜 25,000원/인 · 돼지갈비찜 19,000원/인 (2인 이상)",
+      "숯불로 구운 불고기 16,000원/인 · 매콤 제육 불고기 16,000원/인",
+      "계란찜 5,000원 · 새우 4마리 추가 5,000원 · 메밀 냉면 8,000원 · 공깃밥 1,000원",
+      "셀프바 무한리필 — 불고기 주문 시 무료 (사이드만 주문 시 1인 3,000원)",
+      "소주·맥주 5,000원 · 음료 2,000원 · 강경식혜 4,000원"
+    ]
+  },
+  "cover": {
+    "file": "cover.png",
+    "size": "1672x941",
+    "sha256": "2bf6592249c7cf5a2c3109d21589b79c709b7ca61396608c737cfb9801111908",
+    "rule": "아이보리 리넨 배경 + 따뜻한 앰버·차콜 포인트 + 오른쪽 대표 실사 카드(photo-26 소불고기 + photo-29 계란찜, AI 생성 아님) + 왼쪽 핵심 3줄만(잔글씨·날짜 없음)",
+    "lines": [
+      "강경불고기",
+      "수원고색점",
+      "숯불석쇠 한상"
+    ],
+    "script": "assets/make_cover.py"
+  },
+  "photo_count": 34,
+  "photos": [
+    {
+      "n": 1,
+      "file": "images/photo-01-exterior-night.jpg",
+      "source": "1000339565",
+      "kind": "원본 사진",
+      "desc": "건물 야간 외관 (2F 강경불고기) — 배너 010-4020-9915 모자이크·하단 크롭",
+      "sha256": "a5a8a40d967320e63cb8b03ec5ba0285698a90762cb3c30f55df3822c101d426"
+    },
+    {
+      "n": 2,
+      "file": "images/photo-02-entrance-poster.jpg",
+      "source": "1000339587",
+      "kind": "원본 사진",
+      "desc": "입구 대형 포스터 ‘강경 強硬 — 83번째 강경불고기’",
+      "sha256": "fad886066dfaea6ecd7f94f34efb39a4ec1afc08eb794b61df5c7e37ee9cc7f5"
+    },
+    {
+      "n": 3,
+      "file": "images/photo-03-entrance-sign.jpg",
+      "source": "1000339567",
+      "kind": "원본 사진",
+      "desc": "입구 라이트박스 안내판 (강경불고기 2F·3F)",
+      "sha256": "351e1a2973fdc20254e12e8963694b9deca5bbfa69ff56d95275b240bd7f4a22"
+    },
+    {
+      "n": 4,
+      "file": "images/photo-04-elevator.jpg",
+      "source": "1000339568",
+      "kind": "원본 사진",
+      "desc": "엘리베이터 강경불고기 2F 안내 스티커",
+      "sha256": "49d1a8c975c24b89e5f4c11103fe991ee734df4ede21b72f5c3d359123ae95d9"
+    },
+    {
+      "n": 5,
+      "file": "images/photo-05-counter.jpg",
+      "source": "1000339570",
+      "kind": "원본 사진",
+      "desc": "2F 카운터 — Wi-Fi 비번 메모 모자이크",
+      "sha256": "b3c670d3ef7e1afb77f19203b7755a37c4edd317d96c20be1458faf71f49828c"
+    },
+    {
+      "n": 6,
+      "file": "images/photo-06-hall.jpg",
+      "source": "1000339571",
+      "kind": "원본 사진",
+      "desc": "홀 내부 전경 — 손님 얼굴 2곳 모자이크",
+      "sha256": "b575b1d45a2697c1246a2c9b076278c9a181831c453a835a2a055ce651af232f"
+    },
+    {
+      "n": 7,
+      "file": "images/photo-07-interior.jpg",
+      "source": "1000339585",
+      "kind": "원본 사진",
+      "desc": "매장 내부 인테리어·셀프바 입구",
+      "sha256": "31f85daf2f250e86474ab37ca83a80eb8714e7a54ca8b3c5bc6a8eedd05c7c38"
+    },
+    {
+      "n": 8,
+      "file": "images/photo-08-brand-sign.jpg",
+      "source": "1000339624",
+      "kind": "원본 사진",
+      "desc": "벽면 ‘숯불석쇠 강경 強硬’ 로고 사인",
+      "sha256": "271b539ec64ad115bd22d1db6b1485eef7892400732580ea1a0b2b1f3e643a99"
+    },
+    {
+      "n": 9,
+      "file": "images/photo-09-aging-fridge.jpg",
+      "source": "1000339584",
+      "kind": "원본 사진",
+      "desc": "냉장 숙성고 ‘숯불 향 가득 담아 드리오리다’",
+      "sha256": "7a54ba06935f2de67cc545b208fe06247b994d1dc0799c1d109dc291a3bf6142"
+    },
+    {
+      "n": 10,
+      "file": "images/photo-10-howto-bulgogi.jpg",
+      "source": "1000339581",
+      "kind": "원본 사진",
+      "desc": "벽면 안내판 ‘강경불고기 맛있게 먹는 법’",
+      "sha256": "db9974bd712e7f50a408f7c578a89139b851ac2c5bd9f8c4aeddf3a739843974"
+    },
+    {
+      "n": 11,
+      "file": "images/photo-11-howto-seoul.jpg",
+      "source": "1000339583",
+      "kind": "원본 사진",
+      "desc": "벽면 안내판 ‘옛날 소불고기 더 맛있게 즐기는 방법’",
+      "sha256": "06e405111958ed2a0e09c91873603581eac93382050b8fdf7a93016f50c7c811"
+    },
+    {
+      "n": 12,
+      "file": "images/photo-12-service-board.jpg",
+      "source": "1000339582",
+      "kind": "원본 사진",
+      "desc": "벽면 안내판 ‘1인 1식 주문 시 서비스 제공’",
+      "sha256": "3337deec6262920b3b80416d8d63e257dbe87711a890a3fff2635beea04ffcb0"
+    },
+    {
+      "n": 13,
+      "file": "images/photo-13-selfbar.jpg",
+      "source": "1000339572",
+      "kind": "원본 사진",
+      "desc": "Self Bar 전체 — 손님·직원 얼굴 모자이크",
+      "sha256": "abae9a91e69b2c00ae0dc9bafea7da459cd5498fb2b134171ed13203a6b6683d"
+    },
+    {
+      "n": 14,
+      "file": "images/photo-14-veggie-fog.jpg",
+      "source": "1000339580",
+      "kind": "원본 사진",
+      "desc": "안개 분사 신선 쌈채소 셀프바",
+      "sha256": "8b10a530f5f6993deffce80a33328c90f0182d6d4cda5f317c786ede8e5ae501"
+    },
+    {
+      "n": 15,
+      "file": "images/photo-15-veggie-showcase.jpg",
+      "source": "혜수 IMG_2857",
+      "kind": "혜수 님 사진",
+      "desc": "쌈채소 쇼케이스 (상추·깻잎·고추)",
+      "sha256": "e6e40e4424369227401e921561488c86e3aab53b93e5ae03054af71253008406"
+    },
+    {
+      "n": 16,
+      "file": "images/photo-16-veggie-pick.jpg",
+      "source": "1000339579",
+      "kind": "원본 사진",
+      "desc": "셀프바에서 쌈채소 담는 손 (적겨자·적근대·청양고추)",
+      "sha256": "9f336fefb207cecac846da4efa389919b5f7e5cd91b9cb127bf95ec0e6b3d3be"
+    },
+    {
+      "n": 17,
+      "file": "images/photo-17-banchan-bar.jpg",
+      "source": "혜수 IMG_2856",
+      "kind": "혜수 님 사진",
+      "desc": "반찬 셀프바 (백김치·양파장아찌·파김치·깍두기·마늘·쌈장·날계란)",
+      "sha256": "a125d066094730c930896921ac10e6c30bc523fe66e49ffdc97ae45ced6ec37c"
+    },
+    {
+      "n": 18,
+      "file": "images/photo-18-wolnam-bar.jpg",
+      "source": "1000339574",
+      "kind": "원본 사진",
+      "desc": "월남쌈 셀프바 — 손님 얼굴 2곳 모자이크",
+      "sha256": "975575d153e0765bd06bf08527a45fa6044410b532888533f16bd3ab6a914750"
+    },
+    {
+      "n": 19,
+      "file": "images/photo-19-wolnam-water.jpg",
+      "source": "1000339594",
+      "kind": "원본 사진",
+      "desc": "월남쌈 물그릇 + 채소 플레이트",
+      "sha256": "bb0c88414f380e0debb4aa9d09a62cfabfb9f66d7721362b806cc2dbfac5ca87"
+    },
+    {
+      "n": 20,
+      "file": "images/photo-20-veggie-closeup.jpg",
+      "source": "1000339593",
+      "kind": "원본 사진",
+      "desc": "쌈채소 클로즈업 (상추·적상추·청경채)",
+      "sha256": "852b00f3431946cf0c8429765207aaacbbc35cf857da0be36880bf1150540220"
+    },
+    {
+      "n": 21,
+      "file": "images/photo-21-veggie-benefits.jpg",
+      "source": "혜수 IMG_2858",
+      "kind": "혜수 님 사진",
+      "desc": "벽면 ‘쌈채소의 효능’ 안내판",
+      "sha256": "2ab9ed2a34ec984d2ae41523c2a8fa95d17653ca928822d8caa85d2c1cadd05b"
+    },
+    {
+      "n": 22,
+      "file": "images/photo-22-table-aerial.jpg",
+      "source": "1000339598",
+      "kind": "원본 사진",
+      "desc": "테이블 전체 항공샷 — 주문서 모자이크 (주문번호·시각·메뉴)",
+      "sha256": "85f644eb8c14fca50e8fe31d0ed0c7035d4a15e4ced04b6ba88eabd3753cf997"
+    },
+    {
+      "n": 23,
+      "file": "images/photo-23-full-spread.jpg",
+      "source": "1000339600",
+      "kind": "원본 사진",
+      "desc": "전체 한 상차림",
+      "sha256": "d320aa39d5febe22171de249cabbacb5f9f609ebac7dc2cbce4b408f57d4da35"
+    },
+    {
+      "n": 24,
+      "file": "images/photo-24-bulgogi-wide.jpg",
+      "source": "1000339601",
+      "kind": "원본 사진",
+      "desc": "옛날 소불고기 철판 + 파채 + 쌈채소",
+      "sha256": "65feea05f602aaaa24e9d5b5f74e481841bcb0124a3abec3f7f680acc52277f4"
+    },
+    {
+      "n": 25,
+      "file": "images/photo-25-bulgogi-closeup.jpg",
+      "source": "1000339609",
+      "kind": "원본 사진",
+      "desc": "옛날 소불고기 클로즈업 (파채 듬뿍)",
+      "sha256": "e4001e92394244de437fb5044033fafd6ffae0be6a2e7eecfa821b77e6eb60a7"
+    },
+    {
+      "n": 26,
+      "file": "images/photo-26-bulgogi-hyesu.jpg",
+      "source": "혜수 IMG_2859",
+      "kind": "혜수 님 사진",
+      "desc": "파채 올라간 소불고기 메인 근접샷",
+      "sha256": "54c7da5f5494affba386e40cf64d8d2ee4bfb02aa6346c36f42b445d2e16b4d9"
+    },
+    {
+      "n": 27,
+      "file": "images/photo-27-perilla-wrap.jpg",
+      "source": "1000339615",
+      "kind": "원본 사진",
+      "desc": "깻잎 쌈밥 + 소불고기 한 입",
+      "sha256": "464d511f2ab1636885ed2286bb655675b636df6c9f3074b70edae6f14e95fe01"
+    },
+    {
+      "n": 28,
+      "file": "images/photo-28-wolnam-bite.jpg",
+      "source": "1000339613",
+      "kind": "원본 사진",
+      "desc": "월남쌈 라이스페이퍼 한 입",
+      "sha256": "cc8d808eb7f4543d107ab642f6fcaf1042b09b806d1bb0c6eb8aaeb39d721a2b"
+    },
+    {
+      "n": 29,
+      "file": "images/photo-29-egg-steam.jpg",
+      "source": "1000339616",
+      "kind": "원본 사진",
+      "desc": "뚝배기 계란찜",
+      "sha256": "b2458aa1d1b7081d05e4172dbfb2ac748ad1be8e4eef5a98cb95b0805d832cc6"
+    },
+    {
+      "n": 30,
+      "file": "images/photo-30-egg-spoon.jpg",
+      "source": "1000339622",
+      "kind": "원본 사진",
+      "desc": "계란찜 스푼 클로즈업",
+      "sha256": "07efa8914df201769e533cbc60c44cb22aed65f3b86a4b0650ea690f5936f563"
+    },
+    {
+      "n": 31,
+      "file": "images/photo-31-rice-soup.jpg",
+      "source": "1000339597",
+      "kind": "원본 사진",
+      "desc": "유기그릇 공깃밥 + 소고기뭇국 + 반찬 세팅",
+      "sha256": "b2697eaf229e4e5288bcee93e557d7a5f119c18f1e1bd18b7f080bc47dbf859a"
+    },
+    {
+      "n": 32,
+      "file": "images/photo-32-hetgae-bottle.jpg",
+      "source": "1000339599",
+      "kind": "원본 사진",
+      "desc": "강경 헛개수 물병 클로즈업",
+      "sha256": "e94575a07662dde7f916bdad6538e478c490516f148c17e4ab58afd582d330f2"
+    },
+    {
+      "n": 33,
+      "file": "images/photo-33-dessert.jpg",
+      "source": "1000339590",
+      "kind": "원본 사진",
+      "desc": "후식 커피머신·강경식혜 냉장고 — 손님 얼굴 모자이크",
+      "sha256": "a249d3cca821e9236c567aa20252a253bf4781c13f431da4f38c9854ee4c3ecd"
+    },
+    {
+      "n": 34,
+      "file": "images/photo-34-card.jpg",
+      "source": "1000339625",
+      "kind": "원본 사진",
+      "desc": "명함 뒷면 (가맹문의 1899-6475)",
+      "sha256": "99d62b09077f9cf787f1fbf21125d9034986aee488f2a1453e4f8d552da44eb2"
+    }
+  ],
+  "excluded_sources": [
+    {
+      "file": "1000339564-f22ca841d7e848acbf7d0a5dbba302f8.jpg",
+      "reason": "1000339565 외관과 중복 — 9565 사용"
+    },
+    {
+      "file": "1000339575-fcb25ab7fb7b44e5a60be2683b1375f2.jpg",
+      "reason": "1000339574 월남쌈 셀프바와 중복 — 9574 사용"
+    },
+    {
+      "file": "1000339580-20734db2ea6a41f4bb33eae238cd0aa6.jpg",
+      "reason": "1000339580-8d9b3c31과 사실상 동일 컷 — 1장만 사용"
+    },
+    {
+      "file": "1000339581-55635044d66e4fe0a4f87b63abb2bb85.jpg",
+      "reason": "1000339581-16435d65 중복 — 16435d65 사용"
+    },
+    {
+      "file": "1000339582-100ce88fa7624090bd069a36705b1bfb.jpg",
+      "reason": "1000339582-78c5dd05 중복 컷 — 1장만 사용"
+    },
+    {
+      "file": "1000339576-37922fe6be5f4e65acb6fd81d68f19b7.jpg",
+      "reason": "‘쌈채소의 효능’ 안내판 중복 — 혜수 님 IMG_2858 사용"
+    },
+    {
+      "file": "1000339578-b788ea8985264b1f831a3eba2783be5e.jpg",
+      "reason": "빈 접시 — 불필요"
+    },
+    {
+      "file": "1000339563-169847724eaa41fe8422bfc022e1192b.jpg",
+      "reason": "장식 화분(가맹축하 화환) — 본문 흐름과 무관"
+    },
+    {
+      "file": "1000339588 / 1000339591 / 1000339592 / 1000339586 / 1000339589 / 1000339569 / 1000339602 / 1000339608 / 1000339610 / 1000339611 / 1000339612 / 1000339614 / 1000339623 / 1000339626 등",
+      "reason": "분량·중복 정리로 미사용 (필요 컷은 34장에 포함) 또는 개인정보(명함 앞면 계좌·대표자명) 미사용"
+    }
+  ],
+  "videos": [
+    {
+      "n": 1,
+      "file": "video/ganggyeong-bulgogi-pan.mp4",
+      "source": "1000339605",
+      "duration": "12.83s",
+      "size": 2401824,
+      "spec": "H.264 yuv420p 960×540 30fps 무음 faststart",
+      "sha256": "500aeb6c610ded685e8fb64889bd5eba370f1166ba387b7e9232c09be478dfcd",
+      "desc": "철판 위 소불고기 파채 클로즈업 → 한 상차림으로 팬"
+    },
+    {
+      "n": 2,
+      "file": "video/ganggyeong-egg-steam.mp4",
+      "source": "1000339618",
+      "duration": "16.00s",
+      "size": 1474346,
+      "spec": "H.264 yuv420p 960×540 30fps 무음 faststart",
+      "sha256": "18988c5d4c6f8957f1d4bb8c0ba5f913f9a55c6584ea25c76d40f74032f4cfbd",
+      "desc": "뚝배기 계란찜에 숟가락 들이미는 장면"
+    }
+  ],
+  "privacy_masks": [
+    {
+      "file": "photo-01-exterior-night.jpg",
+      "source": "1000339565",
+      "what": "배너·건물 벽면 휴대폰 010-4020-9915 모자이크 + 하단 차량 번호판·1층 내부 크롭"
+    },
+    {
+      "file": "photo-05-counter.jpg",
+      "source": "1000339570",
+      "what": "카운터 Wi-Fi 비밀번호 메모 모자이크"
+    },
+    {
+      "file": "photo-06-hall.jpg",
+      "source": "1000339571",
+      "what": "홀 손님 얼굴 2곳 모자이크"
+    },
+    {
+      "file": "photo-13-selfbar.jpg",
+      "source": "1000339572",
+      "what": "셀프바 앞 손님·냉장고 너머 직원 얼굴 모자이크"
+    },
+    {
+      "file": "photo-18-wolnam-bar.jpg",
+      "source": "1000339574",
+      "what": "부스·오른쪽 끝 손님 얼굴 모자이크"
+    },
+    {
+      "file": "photo-22-table-aerial.jpg",
+      "source": "1000339598",
+      "what": "주문서(주문번호·시각·메뉴) 모자이크"
+    },
+    {
+      "file": "photo-33-dessert.jpg",
+      "source": "1000339590",
+      "what": "후식 코너 뒤쪽 손님 얼굴 3곳 모자이크"
+    }
+  ],
+  "stats": {
+    "body_chars_with_spaces": 3133,
+    "body_chars_without_spaces": 2488,
+    "title_body_keywords": {
+      "수원맛집": 3,
+      "고색동맛집": 3,
+      "오목천맛집": 3
+    },
+    "bold_pairs": 31,
+    "photo_count": 34,
+    "video_count": 2,
+    "hashtag_count": 30,
+    "required_hashtag_10_included": true,
+    "emojis": 23,
+    "has_disclosure": true,
+    "naver_map_link": true,
+    "required_link_count": 1
+  },
+  "tags": "#수원회식 #수원맛집 #고색동맛집 #오목천맛집 #오목천역맛집 #수원단체 #수원고기집 #수원불고기 #고색동회식 #고색동맛집추천 #강경불고기 #강경불고기수원고색점 #고색동 #수원권선구맛집 #권선구맛집 #오목천역 #숯불석쇠 #소불고기 #월남쌈 #쌈채소무한리필 #셀프바무한리필 #계란찜 #소고기뭇국 #유기그릇 #수원가족외식 #부모님외식 #수원회식장소 #수원단체모임 #포포몬체험단 #협찬",
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/ganggyeong-gosaek-1220/",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/ganggyeong-gosaek-1220/",
+    "commit": "TBD"
+  },
+  "office": {
+    "room": "NWyTgcpbO9pi",
+    "to": "@본능",
+    "message_ids": []
+  },
+  "scripts": {
+    "photos": "python3 work/blog-ganggyeong-1220/make_photos.py",
+    "cover": "python3 work/blog-ganggyeong-1220/assets/make_cover.py",
+    "sheet": "preview-sheet.jpg (34장 컨택트시트)"
+  },
+  "notes": [
+    "혜수 님 실제 소감 반영: “깔끔하고 부모님이랑 오시기 좋을 것 같다”",
+    "주문 내역은 현장 주문서(1000339598, 마스킹 전 확인) 기준: 옛날소불고기 2인 44,000 + 계란찜 5,000 + 공깃밥 2개 2,000 = 51,000원 (5만 원 이용권 + 1,000원 본인 부담)",
+    "명함 앞면(1000339626)은 대표자 성명·계좌번호가 있어 미사용, 뒷면(1000339625, 가맹문의 1899-6475)만 사용",
+    "포포몬 리뷰 URL 제출 금지 — @본능은 발행 후 URL만 회신, 피클 라이브 검수 후 장원 님 확인받아 등록"
+  ]
+}
