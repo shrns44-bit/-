@@ -1,0 +1,48 @@
+{
+  "slug": "miga-huoguo-1223",
+  "created_at": "2026-12-23",
+  "owner": "노장원 (@rojangwon44) · 블로그 rgo369 (동백살림러)",
+  "type": "내돈내산 (협찬 없음 · 배너 없음)",
+  "title": "[내돈내산] 수지구청역 맛집 미가훠궈양고기 통 양다리 구이 회식 후기 (예약·주차·영업시간 총정리)",
+  "title_alternatives": [
+    "[내돈내산] 수지구청역 미가훠궈양고기 통 양다리 구이 회식 후기 (예약·주차·영업시간 총정리)",
+    "수지구청역 미가훠궈양고기 내돈내산 | 회식으로 먹은 숯불 통 양다리 구이 후기"
+  ],
+  "category": "맛집·카페",
+  "visibility": "전체공개",
+  "cover": {"file": "cover.png", "size": [1672, 941], "sha256": "265506a15e67da983e648ae0cb19598360b342308ffdd9aa2fa6a596a0152b5b", "text_lines": ["수지구청역", "미가훠궈양고기", "통 양다리 구이 · 내돈내산"], "base_illustration": "assets/illust-lamb-base.png (images 생성 워터컬러)"},
+  "source": {
+    "user_memo": "미가양꼬치 회식 갔고 양다리 최고 예약 해서 꼭 또 사고싶다",
+    "received_dir": "memory/clones/5541cd70-mujeolim4/pickle/2026-12-22-2201/received/",
+    "photos_used": 7,
+    "videos_excluded": [
+      {"file": "0-IMG_2896-222d3043d82c48fb983ec9aceec0fdc2.mp4", "reason": "직원(셰프) 얼굴·상반신 노출 (마스크 착용해도 인물 노출) → 미사용"},
+      {"file": "1-IMG_2895-67c07bf880264efb87d856f756c20d2c.mp4", "reason": "통 양다리 클로즈업이나 손·머리 일부 노출 → 미사용"}
+    ]
+  },
+  "photos": [
+    {"no": "01", "file": "photo-01-lamb-closeup.jpg", "src": "2-IMG_2893-ddbf75c0602d4f6cb44e6a021db694cc.jpg", "size": [1200, 941], "desc": "숯불 위 통 양다리 구이 클로즈업", "edit": "왼쪽 끝 손 크롭 90px", "sha256": "d8e6c851121f23b13d846624988f74abf420f6f829fc8c08f06cd936fe2500cb"},
+    {"no": "02", "file": "photo-02-lamb-front.jpg", "src": "4-IMG_2894-f8ba6a3bd26644e0bc56f152bfcaf1cf.jpg", "size": [1200, 900], "desc": "숯불 위 통 양다리 구이 정면", "edit": "배경 인물 3명(상반신·턱·손) + 왼쪽 손잡이 손 픽셀화·블러, 맥주병 2개 유지", "sha256": "d43bcbb70da56fbaad47b1b22e16de024390506fb04ac24c963e1daa73e7991b"},
+    {"no": "03", "file": "photo-03-table-11.jpg", "src": "3-IMG_2892-509ccfc3d9cf4d328713ee4872f532d4.jpg", "size": [1200, 900], "desc": "11번 단체석 내부 (화구+인덕션 겸용)", "edit": "없음", "sha256": "a2438257a3141cd7d6208584fa8fe06a0adf08e531f242a67fdfef08f7ee7c92"},
+    {"no": "04", "file": "photo-04-hall.jpg", "src": "8-IMG_2888-f12e07b3b7a749abaceb333f7bb8279b.jpg", "size": [1200, 938], "desc": "넓은 홀 전경 (붉은 사각 등·사자석)", "edit": "왼쪽 끝 분홍 옷 사람 크롭 82px + 안쪽 1곳 블러", "sha256": "403cc82483069a79d0e09565bf543748fab9cac3cff75c4340b61c7e568b960e"},
+    {"no": "05", "file": "photo-05-interior.jpg", "src": "7-IMG_2889-79aee4f9130240c2b6b4cd9fde80f832.jpg", "size": [1200, 900], "desc": "홀 안쪽 — 말 조형물·'미가 훠궈' 천", "edit": "없음 (조형물만)", "sha256": "9d4652f52a3f1dd9e170326d3c2f885050eac7a6dfcd167ca60b0f7c31727b64"},
+    {"no": "06", "file": "photo-06-counter.jpg", "src": "5-IMG_2890-9d1a7c0f43284bf1bcf9172073a1cf71.jpg", "size": [1200, 900], "desc": "카운터·금색 용 조각·도자기 장식", "edit": "없음 (포스기 화면 2대 확대 확인 결과 글자 판독 불가 → 블러 불필요)", "sha256": "960f77231b51f2fe657f586a4ff929391ae13d4b3a3e0199b5e8bca2c3f092b6"},
+    {"no": "07", "file": "photo-07-selfbar.jpg", "src": "6-IMG_2891-2e5e9e198d924f6290c662ba9727abfb.jpg", "size": [1200, 900], "desc": "셀프코너·소스바", "edit": "없음", "sha256": "770b5f47cd255694c744f357b54e7adec14ca0768d1e59c1e3fb37c9ca0697f4"}
+  ],
+  "stats": {"body_chars_with_space": 2695, "body_chars_no_space": 2092, "article_chars_incl_markers": 3144, "bold_count": 47, "emoji_count": 24, "tags_count": 30},
+  "place": {
+    "name": "미가훠궈양고기",
+    "category": "중식",
+    "address": "경기 용인시 수지구 풍덕천로140번길 15 미성빌딩 1층 (풍덕천동 723-4)",
+    "phone": "031-272-2222",
+    "hours": "월~토 11:30~01:00 / 일 11:30~23:00 (카카오맵 기준 · 변동 가능)",
+    "subway": "신분당선 수지구청역 1번 출구 399m, 도보 7분",
+    "parking": "건물 주차장 3~5층 (공개 후기 기준 평일 3시간·주말 4시간 무료 안내 · 변동 가능)",
+    "kakaomap": "http://place.map.kakao.com/12065307",
+    "prices_public": {"양다리바비큐": "98,000원 (하루 전 예약 필수 · 3~4인분)", "북경오리": "110,000원 (하루 전 예약 필수 · 3~4인분)", "훠궈A세트": "88,000원", "훠궈B세트": "78,000원"},
+    "verified_from": ["카카오맵 place 12065307 (2026-12-23 조회)", "공개 후기 (네이버 블로그 등)"]
+  },
+  "files": ["post.md", "article.txt", "tags.txt", "checklist.md", "meta.json", "README.md", "preview.md", "preview-sheet.jpg", "cover.png", "images/photo-01..07", "make_photos.py", "assets/make_cover.py", "assets/illust-lamb-base.png"],
+  "github": {"repo": "shrns44-bit/-", "path": "blog-assets/miga-huoguo-1223/", "commit": null, "raw_base": null},
+  "office": {"room": "NWyTgcpbO9pi", "message_ids": [], "replied_to": null}
+}
