@@ -43,8 +43,8 @@
 
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/miga-huoguo-1223/`
-- 커밋: `(PUSH_AFTER_FILL)`
-- raw base: `(PUSH_AFTER_FILL)`
+- 커밋: `72973752ef598eef04c6e58f07552575dbcf0c16` (short `7297375`) — **raw 16/16 HTTP 200 + sha256 일치 검증 완료**
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/72973752ef598eef04c6e58f07552575dbcf0c16/blog-assets/miga-huoguo-1223/`
 
 ## 오피스 방 @본능 전달
-- 방 `NWyTgcpbO9pi` → 메시지 ID `(PUSH_AFTER_FILL)`
+- 방 `NWyTgcpbO9pi` → **메시지 ID `#1109`~`#1114`** (6건, `ok:true`): #1109 기본정보·raw / #1110~#1112 원고 전문 3분할 / #1113 사진 7장 URL / #1114 해시태그 30개·체크리스트·회신 요청
