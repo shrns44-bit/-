@@ -203,14 +203,24 @@
   "github": {
     "repo": "shrns44-bit/-",
     "path": "blog-assets/tlj-dessert-1223/",
-    "commit": null,
-    "raw_base": null,
-    "verified": null
+    "commit": "28da2f5801ae3e76710760bc6dbe1820ee2e6dd9",
+    "commit_short": "28da2f5",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/28da2f5801ae3e76710760bc6dbe1820ee2e6dd9/blog-assets/tlj-dessert-1223/",
+    "verified": "raw 19/19 HTTP 200 + sha256 일치"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
-    "message_ids": [],
-    "sent_at": null,
-    "result": null
+    "message_ids": [
+      1143,
+      1144,
+      1145,
+      1146,
+      1147,
+      1148,
+      1149,
+      1150
+    ],
+    "sent_at": "2026-12-23",
+    "result": "ok:true"
   }
 }
