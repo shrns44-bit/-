@@ -66,7 +66,7 @@
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/daiso-1223/`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/daiso-1223/`
-- 커밋: (푸시 후 갱신)
+- 커밋: `38d51e3b6e31ddcbe787496ec31c5d0cd256ebca` (short `38d51e3`) — raw 34/34 HTTP 200 + sha256 일치 검증 완료
 
 ## 오피스 방 @본능 전달
 - 방 `NWyTgcpbO9pi` → (전송 후 갱신)
