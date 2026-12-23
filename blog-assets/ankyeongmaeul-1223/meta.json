@@ -387,12 +387,25 @@
  "github": {
   "repo": "shrns44-bit/-",
   "path": "blog-assets/ankyeongmaeul-1223",
-  "commit": null,
-  "raw_base": null
+  "commit": "562d6c63483bea4be4e13be707136bdb941eeee3",
+  "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/562d6c63483bea4be4e13be707136bdb941eeee3/blog-assets/ankyeongmaeul-1223/"
  },
  "office": {
   "room": "NWyTgcpbO9pi",
-  "message_ids": []
+  "message_ids": [
+   1134,
+   1135,
+   1136,
+   1137,
+   1138,
+   1139,
+   1140,
+   1141,
+   1142
+  ],
+  "sent_at": "2026-12-23 22:05 KST",
+  "status": "ok:true 9/9",
+  "note": "@본능 발행 요청 — 원고 전문 3분할 + 사진 24장·동영상 2개 URL 4분할 + 해시태그·체크리스트"
  },
  "files": {
   "post": "post.md",

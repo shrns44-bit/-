@@ -88,5 +88,8 @@
 - 사진 24장 전부 `read_file`로 시각 검수(블러·크롭·개인정보 제거 확인)
 
 ## GitHub & 오피스
-- GitHub: 저장소 `shrns44-bit/-` · `blog-assets/ankyeongmaeul-1223/` → 커밋 해시·raw URL은 `meta.json` 참조
-- 오피스 방 '내 비서들'(`NWyTgcpbO9pi`) → **@본능 발행 요청** 메시지 ID: `meta.json`의 `office.message_ids`
+- GitHub: 저장소 `shrns44-bit/-` · `blog-assets/ankyeongmaeul-1223/`
+  - 패키지 커밋: `562d6c63483bea4be4e13be707136bdb941eeee3` (short `562d6c6`) — 39개 파일 raw 200 + sha256 일치 검증 완료
+  - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/562d6c63483bea4be4e13be707136bdb941eeee3/blog-assets/ankyeongmaeul-1223/`
+  - 참고: 이 커밋 뒤 `69e560b`(다이소 패키지)가 이어 붙어 main HEAD에 우리 패키지가 그대로 포함되어 있음(확인)
+- 오피스 방 '내 비서들'(`NWyTgcpbO9pi`) → **@본능 발행 요청** 메시지 **ID #1134~#1142** (9건, 전부 `ok:true`): #1134 기본정보·raw / #1135~#1137 원고 전문 3분할 / #1138~#1141 사진 24장·동영상 2개 URL / #1142 해시태그 30개·체크리스트·회신 요청
