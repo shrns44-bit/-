@@ -205,6 +205,7 @@
     "path": "blog-assets/tlj-dessert-1223/",
     "commit": "28da2f5801ae3e76710760bc6dbe1820ee2e6dd9",
     "commit_short": "28da2f5",
+    "followup_commit": "505f939cf07c0804446d8119f5b6dc568873bf63",
     "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/28da2f5801ae3e76710760bc6dbe1820ee2e6dd9/blog-assets/tlj-dessert-1223/",
     "verified": "raw 19/19 HTTP 200 + sha256 일치"
   },

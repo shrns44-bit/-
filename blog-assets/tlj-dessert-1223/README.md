@@ -55,7 +55,7 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/tlj-dessert-1223/`
-- 커밋: `28da2f5801ae3e76710760bc6dbe1820ee2e6dd9` (short `28da2f5`) — **raw 19/19 HTTP 200 + sha256 일치 검증 완료**
+- 커밋: `28da2f5801ae3e76710760bc6dbe1820ee2e6dd9` (short `28da2f5`) — **raw 19/19 HTTP 200 + sha256 일치 검증 완료** · 후속 `505f939cf07c0804446d8119f5b6dc568873bf63` (README·meta에 커밋·전송 ID 반영)
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/28da2f5801ae3e76710760bc6dbe1820ee2e6dd9/blog-assets/tlj-dessert-1223/`
 - 오피스 방 `NWyTgcpbO9pi` `@본능` 전달: **메시지 ID `1143`~`1150`** (8건, 모두 `ok:true`)
   - 1143 요청 헤더(제목·카테고리·내돈내산·3순위·raw) / 1144~1146 원고 전문 3분할 / 1147~1148 사진 8장 URL 2분할 / 1149 동영상 2개 URL / 1150 해시태그 30개·체크리스트·회신 요청
