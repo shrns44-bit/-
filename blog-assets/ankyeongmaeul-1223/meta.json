@@ -1,0 +1,405 @@
+{
+ "package": "blog-ankyeongmaeul-1223",
+ "campaign": {
+  "platform": "강남맛집 체험단",
+  "cp_id": "2372538",
+  "benefit": "6만 원 체험권(1인 기준)",
+  "visited": "2026-12-23 18:00~19:00",
+  "review_deadline": "2026-12-25",
+  "result_announce": "2026-12-26",
+  "place_url": "https://naver.me/G99VF4Vf",
+  "place_id": "32198679"
+ },
+ "store": {
+  "name": "안경마을 수지점",
+  "address": "경기 용인시 수지구 수지로296번길 52 (풍덕천동 1089-2)",
+  "landmark": "수지구청역 2번 출구 151m",
+  "phone": "031-265-7706",
+  "hours": "매일 10:00~20:40 (일요일 20:00 표기 차이 있음 · 방문 전 확인)",
+  "parking": "무료 주차 + 무료 발렛 (여성회관 주차장·매장 앞 공영주차장)"
+ },
+ "title": "용인안경 안경마을 수지점 | 리뉴얼 오픈 안경테 할인·렌즈 반값, 가격대별 안경테 총정리 (용인안경점·풍덕천동안경·용인선글라스·용인수지선글라스)",
+ "category": "패션·쇼핑 후기 (없으면 일상·기록)",
+ "visibility": "전체공개 · 검색허용",
+ "disclosure": "이 글은 강남맛집 체험단으로 6만 원 체험권을 제공받아 작성했습니다.",
+ "sponsor_banner": "본문 최상단 — 강남맛집 공식 스폰서 배너 (비로그인 확인 불가 → @본능이 로그인 후 캠페인 페이지 '스폰서 배너 복사'로 부착)",
+ "stats": {
+  "body_chars_with_spaces": 2354,
+  "body_chars_no_spaces": 1887,
+  "bold_count": 20,
+  "photo_count": 24,
+  "video_count": 2,
+  "hashtag_count": 30,
+  "title_len": 80
+ },
+ "keywords": {
+  "용인안경": {
+   "title": 2,
+   "body_all": 8,
+   "body_standalone": 4
+  },
+  "용인안경점": {
+   "title": 1,
+   "body_all": 4,
+   "body_standalone": 4
+  },
+  "용인선글라스": {
+   "title": 1,
+   "body_all": 4,
+   "body_standalone": 4
+  },
+  "풍덕천동안경": {
+   "title": 1,
+   "body_all": 4,
+   "body_standalone": 4
+  },
+  "용인수지선글라스": {
+   "title": 1,
+   "body_all": 4,
+   "body_standalone": 4
+  }
+ },
+ "forbidden_terms": {
+  "벤아이옵티컬": 0,
+  "VEN EYE": 0,
+  "135,000": 0
+ },
+ "cover": {
+  "file": "cover.png",
+  "size": [
+   1672,
+   941
+  ],
+  "lines": [
+   "용인안경",
+   "안경마을 수지점",
+   "리뉴얼 오픈 · 안경테 할인 · 렌즈 반값"
+  ],
+  "font": "GowunBatang/GowunDodum",
+  "illustration": "assets/illust-glasses-base.png (images 생성 워터컬러)"
+ },
+ "photos": [
+  {
+   "file": "images/01.jpg",
+   "source": "1000339726-aa08d07e27394f97ba31a44eeb4a8fa2.jpg",
+   "note": "매장 정면 야경 간판·매장 내부 직원 얼굴 블러",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 228866,
+   "sha256_16": "c9637a62eb038914"
+  },
+  {
+   "file": "images/02.jpg",
+   "source": "1000339725-f5c299ce904c47db9a4d5aa9b4489740.jpg",
+   "note": "파란 안경 포인트 간판 + 노란 키즈 코너 · 좌측 120px 크롭(이웃 가게 전화번호 제거)",
+   "size": [
+    830,
+    1200
+   ],
+   "bytes": 175192,
+   "sha256_16": "0d3656c7e2153cd7"
+  },
+  {
+   "file": "images/03.jpg",
+   "source": "1000339700-cd9959f95530471aadf9c2f9448dfd33.jpg",
+   "note": "매장 내부 전경",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 259444,
+   "sha256_16": "8461981bab2194b5"
+  },
+  {
+   "file": "images/04.jpg",
+   "source": "1000339713-1fa19a93c694433a826e02c3235bf1cc.jpg",
+   "note": "선글라스·상담석 유리 쇼케이스",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 238848,
+   "sha256_16": "eb6ff03d9a34960d"
+  },
+  {
+   "file": "images/05.jpg",
+   "source": "1000339715-13c21d2f17084665a604779595a0486c.jpg",
+   "note": "선글라스 벽면 진열",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 157267,
+   "sha256_16": "22a46f9671666548"
+  },
+  {
+   "file": "images/06.jpg",
+   "source": "1000339709-69517098a9494985957b43701e72e7ae.jpg",
+   "note": "심플한 안경테 19,000원",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 301888,
+   "sha256_16": "e7cdf878597a0784"
+  },
+  {
+   "file": "images/07.jpg",
+   "source": "1000339704-27bb0673109a4df68e6e2be85569ed02.jpg",
+   "note": "가벼운 안경테 29,000원 · 손님 손·패딩 블러(다각형)",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 318840,
+   "sha256_16": "b0b1792de0ed829b"
+  },
+  {
+   "file": "images/08.jpg",
+   "source": "1000339708-74c379cbed4943858ff2e3b1f8648789.jpg",
+   "note": "티탄 안경테 39,000원",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 290759,
+   "sha256_16": "fe7246217ec3c1f9"
+  },
+  {
+   "file": "images/09.jpg",
+   "source": "1000339705-9d9eb45634154246929760ef7be5b5bc.jpg",
+   "note": "멋진 패션 뿔테 39,000원",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 287900,
+   "sha256_16": "fe32d3aa2fe5f537"
+  },
+  {
+   "file": "images/10.jpg",
+   "source": "1000339711-ed9c7c0da4b64d36a4db46394e86456a.jpg",
+   "note": "시크한 하금테 49,000원",
+   "size": [
+    900,
+    1200
+   ],
+   "bytes": 229692,
+   "sha256_16": "8232e5e99bc58641"
+  },
+  {
+   "file": "images/11.jpg",
+   "source": "1000339716-441312af3c6040578f40335b91b3e54f.jpg",
+   "note": "유명 브랜드 안경 균일가전 50,000원 (페레가모, O&X, 발만 등)",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 272380,
+   "sha256_16": "6c8a49d8abe89953"
+  },
+  {
+   "file": "images/12.jpg",
+   "source": "1000339706-1be9fbe13de04614aae41417b40422a7.jpg",
+   "note": "고급 울템 59,000원",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 310135,
+   "sha256_16": "9acae2d1268eb275"
+  },
+  {
+   "file": "images/13.jpg",
+   "source": "1000339707-96bad2ac24b1473990d9f9338dc54769.jpg",
+   "note": "고급 금장 안경테 79,000원",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 326765,
+   "sha256_16": "086b88ef770dc3a7"
+  },
+  {
+   "file": "images/14.jpg",
+   "source": "1000339714-e39a0ade4b2d4b8b872f92be285d6803.jpg",
+   "note": "수입·고급 브랜드 코너 (Silhouette, ByWP, MONTBLANC, KIVULI 등)",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 318425,
+   "sha256_16": "a84e154a74c7aa3f"
+  },
+  {
+   "file": "images/15.jpg",
+   "source": "1000339703-c6e9ca97fd534c24b3dc6e334790f123.jpg",
+   "note": "콘택트렌즈 벽면",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 326641,
+   "sha256_16": "b6de88eda6006d27"
+  },
+  {
+   "file": "images/16.jpg",
+   "source": "1000339702-80910e34552f4433a763eb651e4df9a9.jpg",
+   "note": "어린이/키즈 선글라스·안경 노란 진열대",
+   "size": [
+    900,
+    1200
+   ],
+   "bytes": 195761,
+   "sha256_16": "8a2535ba1571f0af"
+  },
+  {
+   "file": "images/17.jpg",
+   "source": "1000339721-b21059ae074340a2b05f3d4799916b1e.jpg",
+   "note": "고객전용 무료 카페 (커피머신·정수기·음료 냉장고·아이스크림 냉동고)",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 243721,
+   "sha256_16": "1e21d31f22627d6d"
+  },
+  {
+   "file": "images/18.jpg",
+   "source": "1000339723-e314b65ea5a84fc6a99fbcaf9c103430.jpg",
+   "note": "검안실 (HUVITZ·TOPCON) · 모니터 화면 블러",
+   "size": [
+    900,
+    1200
+   ],
+   "bytes": 161587,
+   "sha256_16": "6a36952872751717"
+  },
+  {
+   "file": "images/19.jpg",
+   "source": "1000339722-076862ef25da4c118587bdbe75b075aa.jpg",
+   "note": "카운터·콘택트렌즈 벽면·렌즈 가공 공간",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 229702,
+   "sha256_16": "01fbdf9d50cc5107"
+  },
+  {
+   "file": "images/20.jpg",
+   "source": "1000339710-00a739ba71dc4c6b81d1752f6a8f25c0.jpg",
+   "note": "고른 투명 아세테이트×실버 메탈 콤비 안경테",
+   "size": [
+    900,
+    1200
+   ],
+   "bytes": 124207,
+   "sha256_16": "568d3ca2a9d74c54"
+  },
+  {
+   "file": "images/21.jpg",
+   "source": "1000339738-1e0c7a8d8041404f989bf0c05fb8a576.jpg",
+   "note": "완성 안경 정면 (탁자)",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 157689,
+   "sha256_16": "c298160f24ea62d1"
+  },
+  {
+   "file": "images/22.jpg",
+   "source": "1000339737-6369acf7de734311b27131d72c673542.jpg",
+   "note": "완성 안경 탑다운 (탁자)",
+   "size": [
+    1200,
+    900
+   ],
+   "bytes": 225310,
+   "sha256_16": "a87b6e36f6e9064d"
+  },
+  {
+   "file": "images/23.jpg",
+   "source": "1000339736-9ab0d32b51184816b81165028115991b.jpg",
+   "note": "미에로화이바 + 투명 케이스",
+   "size": [
+    900,
+    1200
+   ],
+   "bytes": 190409,
+   "sha256_16": "a125e6464aebf892"
+  },
+  {
+   "file": "images/24.jpg",
+   "source": "1000339735-b4f6248a6c1546c19f0b44c69e19de40.jpg",
+   "note": "미에로화이바 + 크리스마스 리스 돼지 키링 + 투명 케이스",
+   "size": [
+    900,
+    1200
+   ],
+   "bytes": 228112,
+   "sha256_16": "c2535466d37e786b"
+  }
+ ],
+ "videos": [
+  {
+   "file": "video/video-01-store-tour.mp4",
+   "source": "1000339718-5f4156c1c8754dbcbf10c0b9b40799be.mp4",
+   "duration": "11.13s",
+   "size": "720x1280",
+   "audio": "removed(무음)",
+   "bytes": 4501615,
+   "note": "매장 투어 — 얼굴 없음(유리 반사에 촬영자 실루엣만)"
+  },
+  {
+   "file": "video/video-02-glasses-closeup.mp4",
+   "source": "1000339740-259e308438d440989a3741f4138af61d.mp4",
+   "duration": "9.53s",
+   "size": "720x1280",
+   "audio": "removed(무음)",
+   "bytes": 2112308,
+   "note": "완성 안경 클로즈업"
+  }
+ ],
+ "excluded": {
+  "sensitive": "1000339701 — 와이파이 비밀번호·QR코드·SC제일은행 계좌번호·예금주 성명 노출",
+  "duplicate": [
+   "1000339712 (9713 중복)",
+   "1000339724 (9723 검안실 다른 각도)"
+  ],
+  "unused": [
+   "1000339698",
+   "1000339699",
+   "1000339717",
+   "1000339727",
+   "1000339728",
+   "1000339729",
+   "1000339732",
+   "1000339733"
+  ],
+  "receipt": "1000339813 — 본문 미사용(지시)",
+  "unrelated": "1000339677 (리뷰플레이스 화면)"
+ },
+ "edits": "pixelation 대신 Gaussian blur 사용: 01(직원 얼굴) · 07(손님 손·패딩, 다각형 마스크) · 18(검안실 모니터). 02는 좌측 120px 크롭으로 이웃가게 전화번호 제거.",
+ "github": {
+  "repo": "shrns44-bit/-",
+  "path": "blog-assets/ankyeongmaeul-1223",
+  "commit": null,
+  "raw_base": null
+ },
+ "office": {
+  "room": "NWyTgcpbO9pi",
+  "message_ids": []
+ },
+ "files": {
+  "post": "post.md",
+  "article": "article.txt",
+  "checklist": "checklist.md",
+  "preview": "preview.md",
+  "preview_sheet": "preview-sheet.jpg",
+  "tags": "tags.txt"
+ }
+}
