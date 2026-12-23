@@ -1,0 +1,309 @@
+{
+  "package": "daiso-1223",
+  "title": "다이소 내돈내산 하울 | 12,000원 다이소 꿀템·추천템 8종 (맥세이프 케이스·일주일 약통·링링글리터네일)",
+  "title_candidates": [
+    "다이소 내돈내산 하울 | 12,000원 다이소 꿀템·추천템 8종 (맥세이프 케이스·일주일 약통·링링글리터네일)",
+    "다이소 추천템 8종 내돈내산 하울 | 12,000원 알뜰쇼핑 (일주일 약통·맥세이프 케이스·링링글리터네일)",
+    "용인 다이소 용인시청점 내돈내산 후기 | 12,000원에 산 다이소 꿀템 8종 솔직 리뷰"
+  ],
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "살림·가전",
+  "visibility": "전체공개 · 검색허용",
+  "type": "100% 내돈내산 솔직 후기 (협찬 아님 — 스폰서 배너·대가성 문구 없음)",
+  "priority": "2순위 — 안경마을 수지점(강남맛집 체험단, 마감 2026-12-25) 발행 후 진행",
+  "status": "패키지 완성 (2026-12-23) — GitHub 업로드·@본능 전달",
+  "date": "2026-12-23",
+  "store": {
+    "name": "다이소 용인시청점",
+    "address": "경기 용인시 처인구 중부대로 1143",
+    "map_url": "https://naver.me/GowfQZGb"
+  },
+  "purchases": {
+    "total": 12000,
+    "count": 8,
+    "items": [
+      {
+        "name": "아이폰 14Pro 맥세이프 호환 케이스",
+        "price": 3000,
+        "qty": 1
+      },
+      {
+        "name": "갤럭시 S23 플러스 맥세이프 클리어 케이스 (MOLAN CANO)",
+        "price": 3000,
+        "qty": 1
+      },
+      {
+        "name": "거치가 가능한 일주일 약통 7개입",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "헤어브러시 커버망 40매입",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "503 베이스 아이섀도 브러시 (ABOUT BRUSH)",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "마모 플랫 브러시",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "롱 헤어롤 41mm 2개입",
+        "price": 1000,
+        "qty": 1
+      },
+      {
+        "name": "링링글리터네일 #3 플래쉬실버 10ml (품번 1048790)",
+        "price": 1000,
+        "qty": 1
+      }
+    ]
+  },
+  "cover": {
+    "file": "cover.png",
+    "size": "1672x941",
+    "rule": "12-13 아이보리 리넨 + 12-19 3줄 개정 — 왼쪽 핵심 3줄만(잔글씨·날짜 없음), 오른쪽 워터컬러 일러스트(약통·글리터 네일·맥세이프 케이스)",
+    "lines": [
+      "다이소 내돈내산",
+      "12,000원 알뜰쇼핑 8종",
+      "약통·글리터네일·케이스"
+    ],
+    "script": "assets/make_cover.py",
+    "base": "assets/illust-daiso-base.png"
+  },
+  "photo_count": 15,
+  "photos": [
+    {
+      "n": 1,
+      "file": "photo-01-daiso-sign.jpg",
+      "orig": "3-IMG_2915 (혜수 님 수신)",
+      "desc": "다이소 간판 야경 — 처리 없음"
+    },
+    {
+      "n": 2,
+      "file": "photo-02-window-info.jpg",
+      "orig": "1-IMG_2913 (혜수 님 수신)",
+      "desc": "외부 유리창 안내문(현금 없는 매장·다이소몰·기프트카드) — 처리 없음"
+    },
+    {
+      "n": 3,
+      "file": "photo-03-entrance.jpg",
+      "orig": "2-IMG_2914 (혜수 님 수신)",
+      "desc": "출입문·주차 안내 — 좌측 끝 손님 얼굴 + 가운데 뒷머리 모자이크"
+    },
+    {
+      "n": 4,
+      "file": "photo-04-store-1f.jpg",
+      "orig": "4-IMG_2916 (혜수 님 수신)",
+      "desc": "1층 내부(액세서리·뷰티·계산대) — 우측 끝 손님 얼굴 모자이크"
+    },
+    {
+      "n": 5,
+      "file": "photo-05-christmas-decor.jpg",
+      "orig": "5-IMG_2918 (혜수 님 수신)",
+      "desc": "천장 '메리 크리스마스' 장식·배너 — 하단 손님 머리 제거 크롭(하단 96px)"
+    },
+    {
+      "n": 6,
+      "file": "photo-06-store-2f.jpg",
+      "orig": "7-IMG_2917 (혜수 님 수신)",
+      "desc": "2층 안내·엘리베이터·시즌/건강 코너 — 중앙 모자 손님 + 우측 손님 얼굴 모자이크"
+    },
+    {
+      "n": 7,
+      "file": "photo-07-haul-8.jpg",
+      "orig": "9-IMG_2922 (혜수 님 수신)",
+      "desc": "구매 품목 8종 전체샷(네일 포함) — 처리 없음"
+    },
+    {
+      "n": 8,
+      "file": "photo-08-haul-7.jpg",
+      "orig": "8-IMG_2920 (혜수 님 수신)",
+      "desc": "구매 품목 7종 정면샷(네일 제외) — 처리 없음"
+    },
+    {
+      "n": 9,
+      "file": "photo-09-pill-fill.jpg",
+      "orig": "1000339816 (노장원 님)",
+      "desc": "일주일 약통 채우는 중 — 영양제병 라벨 블러"
+    },
+    {
+      "n": 10,
+      "file": "photo-10-pill-fill-2.jpg",
+      "orig": "1000339814 (노장원 님)",
+      "desc": "일주일 약통 채우는 중 2 — 좌 95px·상 80px 크롭(약국 영수증 조각 제거) + 약병 라벨 블러"
+    },
+    {
+      "n": 11,
+      "file": "photo-11-pill-closeup.jpg",
+      "orig": "1000339824 (노장원 님)",
+      "desc": "약통 한 칸 클로즈업 — 처리 없음"
+    },
+    {
+      "n": 12,
+      "file": "photo-12-pill-done.jpg",
+      "orig": "1000339825 (노장원 님)",
+      "desc": "완성된 일주일 약통 7개입 — 처리 없음"
+    },
+    {
+      "n": 13,
+      "file": "photo-13-case-iphone14pro.jpg",
+      "orig": "1000339830 영상 0.3초 프레임",
+      "desc": "아이폰 14Pro 맥세이프 케이스 장착 스틸컷 — 처리 없음"
+    },
+    {
+      "n": 14,
+      "file": "photo-14-nail-closeup.jpg",
+      "orig": "10-IMG_2923 (혜수 님 수신)",
+      "desc": "링링글리터네일 #3 플래쉬실버 클로즈업 — 처리 없음"
+    },
+    {
+      "n": 15,
+      "file": "photo-15-nail-hand.jpg",
+      "orig": "1000339835 (노장원 님)",
+      "desc": "링링글리터네일 바른 손 인증샷 — 처리 없음"
+    }
+  ],
+  "excluded_photos": {
+    "0-IMG_2912": "불판 사진(다른 글 폭) — 다이소와 무관",
+    "6-IMG_2919": "8-IMG_2920과 동일한 7종 정면샷(중복) → 더 선명한 8 채택",
+    "0-IMG_2924 / 11-IMG_2925 / 12-IMG_2921": "혜수 님 수신 동영상 3개 — 매장 미표기(다이소 아님) → 미사용"
+  },
+  "videos": [
+    {
+      "n": 1,
+      "file": "video-01-pill-fill.mp4",
+      "orig": "1000339819",
+      "duration_s": 6.33,
+      "size": "960x540",
+      "bytes": 791773,
+      "desc": "약통 칸에 영양제·약 채우기(가로)"
+    },
+    {
+      "n": 2,
+      "file": "video-02-pill-fill-2.mp4",
+      "orig": "1000339821",
+      "duration_s": 9.53,
+      "size": "540x960",
+      "bytes": 1367837,
+      "desc": "약통 칸 채우기(세로)"
+    },
+    {
+      "n": 3,
+      "file": "video-03-pill-assemble.mp4",
+      "orig": "1000339822",
+      "duration_s": 28.33,
+      "size": "960x540",
+      "bytes": 4314184,
+      "desc": "약통 칸 끼워 조립 전체 과정(가로)"
+    },
+    {
+      "n": 4,
+      "file": "video-04-case-unbox.mp4",
+      "orig": "1000339827",
+      "duration_s": 28.43,
+      "size": "540x960",
+      "bytes": 5408808,
+      "desc": "맥세이프 케이스 개봉·끼우기(세로)"
+    },
+    {
+      "n": 5,
+      "file": "video-05-case-fit.mp4",
+      "orig": "1000339830",
+      "duration_s": 4.9,
+      "size": "540x960",
+      "bytes": 848867,
+      "desc": "케이스 끼운 아이폰 14Pro 클로즈업(세로)"
+    },
+    {
+      "n": 6,
+      "file": "video-06-nail-apply.mp4",
+      "orig": "1000339832",
+      "duration_s": 15.5,
+      "size": "540x960",
+      "bytes": 2312324,
+      "desc": "링링글리터네일 바르기(세로)"
+    }
+  ],
+  "excluded_videos": {
+    "1000339828": "맥세이프 케이스 착용 영상 — 휴대폰 잠금화면에 사람 얼굴이 잠깐 비쳐 제외(원본 폴더 그대로)"
+  },
+  "stats": {
+    "chars_excl_space": 1315,
+    "chars_incl_space": 1717,
+    "title_len": 61,
+    "photos": 15,
+    "videos": 6,
+    "hashtags": 30,
+    "bold_pairs": 36
+  },
+  "hashtags": [
+    "#다이소",
+    "#다이소용인시청점",
+    "#용인다이소",
+    "#처인구다이소",
+    "#다이소내돈내산",
+    "#다이소내돈내산하울",
+    "#내돈내산",
+    "#다이소추천템",
+    "#다이소꿀템",
+    "#다이소알뜰쇼핑",
+    "#다이소쇼핑",
+    "#다이소하울",
+    "#다이소맥세이프케이스",
+    "#다이소맥세이프",
+    "#맥세이프케이스",
+    "#아이폰14프로케이스",
+    "#갤럭시S23플러스케이스",
+    "#다이소일주일약통",
+    "#일주일약통",
+    "#약통",
+    "#다이소링링글리터네일",
+    "#링링글리터네일",
+    "#다이소네일",
+    "#글리터네일",
+    "#플래쉬실버",
+    "#다이소헤어롤",
+    "#다이소브러시",
+    "#다이소방문후기",
+    "#용인다이소추천템",
+    "#다이소쇼핑후기"
+  ],
+  "links": [
+    {
+      "label": "다이소 용인시청점 지도",
+      "url": "https://naver.me/GowfQZGb"
+    }
+  ],
+  "sponsor_banner": null,
+  "disclosure": null,
+  "article": "post.md",
+  "article_txt": "article.txt",
+  "preview": "preview.md",
+  "checklist_md": "checklist.md",
+  "readme": "README.md",
+  "preview_sheet": "preview-sheet.jpg",
+  "scripts": [
+    "make_photos.py",
+    "assets/make_cover.py",
+    "send_office.py"
+  ],
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/daiso-1223/",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/daiso-1223/",
+    "commit": "(push 후 갱신)"
+  },
+  "notes": [
+    "100% 내돈내산 — 스폰서 배너·대가성 문구 없음, #협찬·#체험단 태그 없음",
+    "매장명은 노장원 님이 12-23 직접 확인: 다이소 용인시청점 / 경기 용인시 처인구 중부대로 1143 / https://naver.me/GowfQZGb",
+    "처방약 효능·병명 추정 없음 — '영양제·약 소분' 수준으로만 서술",
+    "영양제병 라벨(활성형 엽산 등)은 개인 건강 추정 소지 있어 블러 처리",
+    "지점명은 사진에 없어(간판은 '다이소'만 표기) 사용자 제공 정보만 사용"
+  ]
+}
