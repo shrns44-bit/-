@@ -84,4 +84,4 @@
 
 ## 7. GitHub 정보
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/daiso-1223/`
-- 커밋 해시: `38d51e3b6e31ddcbe787496ec31c5d0cd256ebca` (short `38d51e3`)
+- 커밋 해시: 최초 `38d51e3b6e31ddcbe787496ec31c5d0cd256ebca` (`38d51e3`) · 후속 `69e560bd847ed57c894c584c2262d6544cf8f3ca` (`69e560b`)

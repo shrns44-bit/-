@@ -66,7 +66,8 @@
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/daiso-1223/`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/main/blog-assets/daiso-1223/`
-- 커밋: `38d51e3b6e31ddcbe787496ec31c5d0cd256ebca` (short `38d51e3`) — raw 34/34 HTTP 200 + sha256 일치 검증 완료
+- 커밋: 최초 `38d51e3b6e31ddcbe787496ec31c5d0cd256ebca` (`38d51e3`) · 후속 `69e560bd847ed57c894c584c2262d6544cf8f3ca` (`69e560b`, README·meta·checklist에 커밋 해시 반영) — raw 34/34 HTTP 200 + sha256 일치 검증 완료
+- 참고: 69e560b는 같은 시각 먼저 올라온 `ankyeongmaeul-1223`(커밋 562d6c6) 위에 얹어 두 패키지 모두 main에 보존됨
 
 ## 오피스 방 @본능 전달
 - 방 `NWyTgcpbO9pi` → (전송 후 갱신)
