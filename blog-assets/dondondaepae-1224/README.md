@@ -66,4 +66,9 @@
 - 협찬: 포포몬 357489 · 5만 원 상당 돼지갈비 2인분+사이드 (주류 주문 가능) · 영수증 금액·서비스 금액 과장 없음
 
 ## GitHub / 오피스
-- (푸시 후 반영 예정)
+- 저장소 `shrns44-bit/-` → `blog-assets/dondondaepae-1224/`
+- 커밋: `2f8d5ad70e3bfdba1692bae7923baab57709cba8` (short `2f8d5ad`) — **raw 30/30 HTTP 200 + sha256 일치 검증 완료**
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/2f8d5ad70e3bfdba1692bae7923baab57709cba8/blog-assets/dondondaepae-1224/`
+- 오피스 방 `NWyTgcpbO9pi` `@본능` 전달: **메시지 ID `1169`~`1180`** (12건, 모두 `ok:true`)
+  - 1169 헤더(제목·카테고리·구성·raw) / 1170 포포몬 공식 미션 가이드·절대 금지 / 1171~1175 원고 전문 5분할 / 1176~1178 사진 16장 URL 3분할 / 1179 동영상 3편 URL / 1180 해시태그 30개·발행 체크리스트
+  - 전송 스크립트 `send_office.py` (`User-Agent: PickleMailboxCheck/1.0`)

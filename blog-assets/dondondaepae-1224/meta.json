@@ -27,15 +27,25 @@
   "visibility": "전체공개",
   "cover": {
     "file": "cover.png",
-    "size": [1672, 941],
+    "size": [
+      1672,
+      941
+    ],
     "sha256": "c8b9424423ae84b6e0fd0e1f59cc55b397f366b364bcbbfe93d7a4f07c027312",
-    "text_lines": ["돈돈대패 용인시청점", "숯불 돼지갈비", "된장찌개 · 셀프바 · 단체룸"],
+    "text_lines": [
+      "돈돈대패 용인시청점",
+      "숯불 돼지갈비",
+      "된장찌개 · 셀프바 · 단체룸"
+    ],
     "base_illustration": "assets/illust-dondondaepae-base.png (images 생성 워터컬러 — 숯불 석쇠 양념 돼지갈비 + 쌈채소 + 된장찌개)",
     "rule": "아이보리 리넨 톤 + 오른쪽 일러스트 + 왼쪽 3줄만 (잔글씨·날짜·AI 표기 없음)"
   },
   "sponsor_banner": {
     "file": "sponsor-banner.png",
-    "size": [450, 100],
+    "size": [
+      450,
+      100
+    ],
     "bytes": 5288,
     "sha256": "d93149930f0c752b77a7877b644f3a7c78ea42eb676c44b23195a1cf980dc071",
     "url": "https://popomon.com/bottomImgView/357489/222429",
@@ -46,7 +56,11 @@
     "hyesoo_photo": "memory/clones/5541cd70-mujeolim4/pickle/2026-12-23-2141/received/0-IMG_2912-5f682066132a4881b59c6efb0583d2e3.jpg (혜수 님 비서 수신 — 돈돈대패 숯불 사진 1장)",
     "hyesoo_videos_note": "같이 수신된 동영상 3개(IMG_2924·2925·2921)는 다이소 영상으로 확인되어 사용하지 않음",
     "user_taste_quote": "돼지갈비 먹은거 국내산 양념이 세지않고 적절하다 너무 부드럽고 맛있음",
-    "user_taste_points": ["국내산 돼지갈비", "양념이 세지 않고 적절", "너무 부드럽고 맛있음"],
+    "user_taste_points": [
+      "국내산 돼지갈비",
+      "양념이 세지 않고 적절",
+      "너무 부드럽고 맛있음"
+    ],
     "doenjang_note": "된장찌개는 매장 영수증 리뷰 이벤트로 무료 제공받은 메뉴 (본문에 자연스럽게 반영, 영수증 이미지는 미노출)",
     "group_room_note": "단체룸 사진 2장(1000339755·1000339756) 중 1000339755 사용 (1000339756은 카트·빗자루로 미사용)",
     "photos_used": 16,
@@ -70,51 +84,335 @@
     ]
   },
   "excluded": [
-    {"file": "1000339746", "reason": "화장실 비밀번호 0513* 노출 + 유리 반사 실루엣"},
-    {"file": "1000339804", "reason": "영수증 — 사업자번호·대표자 성명·전화번호 노출 (내용 참고용으로만 사용, 이미지 미사용)"},
-    {"file": "1000339745", "reason": "영수증 리뷰 QR코드 + 대리운전 전화번호 1666-2551 노출"},
-    {"file": "1000339742", "reason": "홀 유리문에 촬영자 반사 실루엣 노출"},
-    {"file": "1000339743", "reason": "음료 쿨러 — 본문 구성에서 미사용"},
-    {"file": "1000339744", "reason": "카운터·커피 자판기 — 미사용"},
-    {"file": "1000339748", "reason": "셀프바 집게·국자 — 9751~9753으로 대체"},
-    {"file": "1000339749", "reason": "셀프바 소스 그릇 — 미사용"},
-    {"file": "1000339750", "reason": "셀프바 국자 — 미사용"},
-    {"file": "1000339754", "reason": "상차림 — 9801로 대체"},
-    {"file": "1000339756", "reason": "단체룸 출입구 (카트·빗자루 노출) — 9755 사용"},
-    {"file": "1000339757", "reason": "화로 덮개 — 미사용"},
-    {"file": "1000339759.mp4", "reason": "숯불 화로 클로즈업 영상 — 영상 3편으로 정리"},
-    {"file": "1000339763.mp4", "reason": "양념갈비 접시 영상 — 미사용"},
-    {"file": "1000339772.mp4", "reason": "집게로 갈비 올리는 영상(손 노출) — 미사용"},
-    {"file": "1000339776", "reason": "굽는 중 연속샷 — 미사용"},
-    {"file": "1000339779", "reason": "굽는 중 연속샷 — 미사용"},
-    {"file": "1000339781.mp4", "reason": "굽는 중 영상 — 미사용"},
-    {"file": "1000339788", "reason": "구워진 갈비 연속샷 — 미사용"},
-    {"file": "1000339792", "reason": "구워진 갈비 연속샷 — 미사용"},
-    {"file": "1000339796.mp4 (2부)", "reason": "된장찌개→고기→셀프바 혼합 영상 — 영상 3편으로 정리"},
-    {"file": "1000339752... 등", "reason": "중복 파일은 dedupe 항목 참조"}
+    {
+      "file": "1000339746",
+      "reason": "화장실 비밀번호 0513* 노출 + 유리 반사 실루엣"
+    },
+    {
+      "file": "1000339804",
+      "reason": "영수증 — 사업자번호·대표자 성명·전화번호 노출 (내용 참고용으로만 사용, 이미지 미사용)"
+    },
+    {
+      "file": "1000339745",
+      "reason": "영수증 리뷰 QR코드 + 대리운전 전화번호 1666-2551 노출"
+    },
+    {
+      "file": "1000339742",
+      "reason": "홀 유리문에 촬영자 반사 실루엣 노출"
+    },
+    {
+      "file": "1000339743",
+      "reason": "음료 쿨러 — 본문 구성에서 미사용"
+    },
+    {
+      "file": "1000339744",
+      "reason": "카운터·커피 자판기 — 미사용"
+    },
+    {
+      "file": "1000339748",
+      "reason": "셀프바 집게·국자 — 9751~9753으로 대체"
+    },
+    {
+      "file": "1000339749",
+      "reason": "셀프바 소스 그릇 — 미사용"
+    },
+    {
+      "file": "1000339750",
+      "reason": "셀프바 국자 — 미사용"
+    },
+    {
+      "file": "1000339754",
+      "reason": "상차림 — 9801로 대체"
+    },
+    {
+      "file": "1000339756",
+      "reason": "단체룸 출입구 (카트·빗자루 노출) — 9755 사용"
+    },
+    {
+      "file": "1000339757",
+      "reason": "화로 덮개 — 미사용"
+    },
+    {
+      "file": "1000339759.mp4",
+      "reason": "숯불 화로 클로즈업 영상 — 영상 3편으로 정리"
+    },
+    {
+      "file": "1000339763.mp4",
+      "reason": "양념갈비 접시 영상 — 미사용"
+    },
+    {
+      "file": "1000339772.mp4",
+      "reason": "집게로 갈비 올리는 영상(손 노출) — 미사용"
+    },
+    {
+      "file": "1000339776",
+      "reason": "굽는 중 연속샷 — 미사용"
+    },
+    {
+      "file": "1000339779",
+      "reason": "굽는 중 연속샷 — 미사용"
+    },
+    {
+      "file": "1000339781.mp4",
+      "reason": "굽는 중 영상 — 미사용"
+    },
+    {
+      "file": "1000339788",
+      "reason": "구워진 갈비 연속샷 — 미사용"
+    },
+    {
+      "file": "1000339792",
+      "reason": "구워진 갈비 연속샷 — 미사용"
+    },
+    {
+      "file": "1000339796.mp4 (2부)",
+      "reason": "된장찌개→고기→셀프바 혼합 영상 — 영상 3편으로 정리"
+    },
+    {
+      "file": "1000339752... 등",
+      "reason": "중복 파일은 dedupe 항목 참조"
+    }
   ],
   "photos": [
-    {"no": "01", "file": "photo-01-table-spread.jpg", "src": "1000339801-c06a612ee2e64242942b49f7d291b2c9.jpg", "size": [1200, 900], "desc": "숯불 양념 돼지갈비 · 된장찌개 · 쌈채소 · 반찬 한 상 차림", "edit": "없음", "sha256": "f4d42d6fd9dd761e58c665082aefd4a5422d579ffe2f522f2686de92303e4619"},
-    {"no": "02", "file": "photo-02-hall.jpg", "src": "1000339747-2dafe2cbd6dd44818b0d34ae74056361.jpg", "size": [1200, 900], "desc": "매장 홀 내부 전경 (배기 덕트·테이블)", "edit": "없음", "sha256": "174bffed534cea2b20203f763f37a41aaa3dc66dfe9835a045fddaa800c4cad5"},
-    {"no": "03", "file": "photo-03-group-room.jpg", "src": "1000339755-b9b29071082d4972bac22e089e67e0d8.jpg", "size": [1200, 656], "desc": "별도 단체룸 내부 — 긴 테이블 두 줄·개별 배기 덕트", "edit": "상·하단 정리 크롭 (0, 200, 2048, 1320)", "sha256": "b274eda8398bdbd652c7ea71ec8f4da062bbd507257fdad02800661766ceb524"},
-    {"no": "04", "file": "photo-04-kiosk-menu.jpg", "src": "1000339803-72abe4239bdf44738f7f59bb10fcb7ce.jpg", "size": [1200, 900], "desc": "테이블 키오스크 메뉴 화면 — 대왕돼지갈비 17,000원 · 명품돼지갈비 22,000원 · 박포생갈비 500g 30,000원(SOLD OUT) · 셀프바 1,500원", "edit": "없음", "sha256": "af6ba381f28e1c93eef08459425da694aad127efeb90a11a223d2d28975c2dd6"},
-    {"no": "05", "file": "photo-05-marinated-ribs.jpg", "src": "1000339761-3ac9ef7c54954db284c2ef06ae635588.jpg", "size": [900, 1200], "desc": "접시에 담긴 양념 돼지갈비 (생)", "edit": "없음", "sha256": "a5ad1fa2ac79334559f1f16a3384f4694365bef407cd421b4cb2427203671cc6"},
-    {"no": "06", "file": "photo-06-charcoal-grill.jpg", "src": "혜수 님 0-IMG_2912-5f682066132a4881b59c6efb0583d2e3.jpg", "size": [900, 1200], "desc": "숯이 달아오른 석쇠 화로 (혜수 님 촬영 사진)", "edit": "없음", "sha256": "bad5dd0a79e4da1a318f300d4b5f3fbb940f563ee2866278705ec71e8b7498fd"},
-    {"no": "07", "file": "photo-07-ribs-tongs.jpg", "src": "1000339769-df88264d1c9d48e88671c98c52ededbe.jpg", "size": [900, 1200], "desc": "집게로 들어 올린 양념 돼지갈비", "edit": "없음", "sha256": "cbbb9e7337b3fced8e6a3475ad8069599ed386f8525d4e03f895b93d8c76559e"},
-    {"no": "08", "file": "photo-08-grilling-start.jpg", "src": "1000339775-179d8198cd5f421e8b11e29f6da5b60d.jpg", "size": [1200, 900], "desc": "숯불 석쇠 위에 올린 양념 돼지갈비 (굽기 시작)", "edit": "없음", "sha256": "05e643439a529c6720e20746ca2a632e2ee6e89853c5097a1c84cf1bbf768617"},
-    {"no": "09", "file": "photo-09-grilling-closeup.jpg", "src": "1000339783-4fda53e152464aefb7074049a245b0d1.jpg", "size": [1200, 900], "desc": "노릇하게 익어가는 돼지갈비 클로즈업", "edit": "없음", "sha256": "48d7d4fd641868b485ad87295596006690be57369bbc317c4e98f1390856181f"},
-    {"no": "10", "file": "photo-10-grilled-ribs.jpg", "src": "1000339787-ee1e13e4e20042eb84606a13cf6eb3ce.jpg", "size": [1200, 900], "desc": "다 구워진 갈비를 먹기 좋게 잘라 놓은 모습", "edit": "없음", "sha256": "da0aeb0db6cf6230a4b7c6901e6969748d8fc10f921e79d5db68958440d15b67"},
-    {"no": "11", "file": "photo-11-doenjang-stew.jpg", "src": "1000339794-35e5b82d38ec4eeb8e5ca48b3eadee88.jpg", "size": [900, 1200], "desc": "보글보글 끓는 된장찌개 (영수증 리뷰 이벤트 서비스)", "edit": "없음", "sha256": "ea233533cb2a40fb07032115770fc89e068c3d2ef20a8f1cbd0e43c005fa4941"},
-    {"no": "12", "file": "photo-12-mussam-wrap.jpg", "src": "1000339799-00aa050c69174120bc43c5bdb17a7a10.jpg", "size": [900, 1200], "desc": "무쌈 위에 고기·파채를 올려 집게로 든 쌈", "edit": "없음", "sha256": "7d8399c72d0632ed7360abf81d414e0b15452510699f38d72d490e170566c8a4"},
-    {"no": "13", "file": "photo-13-lettuce-wrap.jpg", "src": "1000339802-3f8eea57a09442ba83e5fb939816ca83.jpg", "size": [900, 1200], "desc": "상추에 고기·콩나물무침·쌈장을 올린 쌈 (촬영자 손)", "edit": "없음", "sha256": "1e912aeebd5537ddafee1a0cee79a4b7977af2357eaf4b36f5ec0e0dd9c84e70"},
-    {"no": "14", "file": "photo-14-selfbar-veggies.jpg", "src": "1000339751-4a75a602dc084123a81dd609bf8bbce0.jpg", "size": [1200, 900], "desc": "셀프바 쌈채소 (상추·깻잎·청경채·알배추 등)", "edit": "없음", "sha256": "6de3b1a42bfcbcf86fa9d8ca4abeb61ebf256d4209e54aa2e6fed855ec3edce9"},
-    {"no": "15", "file": "photo-15-selfbar-banchan.jpg", "src": "1000339752-b55627ffba714cc0af1dca0a36d502b7.jpg", "size": [1200, 900], "desc": "셀프바 반찬 (단호박·콩나물·김치 등)", "edit": "없음", "sha256": "dfd3c887b12e0eb645dc2089ae7bd33516e5a3a4905fabeaed893a9e9772c16e"},
-    {"no": "16", "file": "photo-16-selfbar-sauce.jpg", "src": "1000339753-b59c2352d81845509830edbf768a2afd.jpg", "size": [900, 1200], "desc": "셀프바 양념장·파채·청양고추·다진마늘", "edit": "없음", "sha256": "d5eabe08f91674a17501d3c4e1133cb8dd41ce237b852fa273059859260174be"}
+    {
+      "no": "01",
+      "file": "photo-01-table-spread.jpg",
+      "src": "1000339801-c06a612ee2e64242942b49f7d291b2c9.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "숯불 양념 돼지갈비 · 된장찌개 · 쌈채소 · 반찬 한 상 차림",
+      "edit": "없음",
+      "sha256": "f4d42d6fd9dd761e58c665082aefd4a5422d579ffe2f522f2686de92303e4619"
+    },
+    {
+      "no": "02",
+      "file": "photo-02-hall.jpg",
+      "src": "1000339747-2dafe2cbd6dd44818b0d34ae74056361.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "매장 홀 내부 전경 (배기 덕트·테이블)",
+      "edit": "없음",
+      "sha256": "174bffed534cea2b20203f763f37a41aaa3dc66dfe9835a045fddaa800c4cad5"
+    },
+    {
+      "no": "03",
+      "file": "photo-03-group-room.jpg",
+      "src": "1000339755-b9b29071082d4972bac22e089e67e0d8.jpg",
+      "size": [
+        1200,
+        656
+      ],
+      "desc": "별도 단체룸 내부 — 긴 테이블 두 줄·개별 배기 덕트",
+      "edit": "상·하단 정리 크롭 (0, 200, 2048, 1320)",
+      "sha256": "b274eda8398bdbd652c7ea71ec8f4da062bbd507257fdad02800661766ceb524"
+    },
+    {
+      "no": "04",
+      "file": "photo-04-kiosk-menu.jpg",
+      "src": "1000339803-72abe4239bdf44738f7f59bb10fcb7ce.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "테이블 키오스크 메뉴 화면 — 대왕돼지갈비 17,000원 · 명품돼지갈비 22,000원 · 박포생갈비 500g 30,000원(SOLD OUT) · 셀프바 1,500원",
+      "edit": "없음",
+      "sha256": "af6ba381f28e1c93eef08459425da694aad127efeb90a11a223d2d28975c2dd6"
+    },
+    {
+      "no": "05",
+      "file": "photo-05-marinated-ribs.jpg",
+      "src": "1000339761-3ac9ef7c54954db284c2ef06ae635588.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "접시에 담긴 양념 돼지갈비 (생)",
+      "edit": "없음",
+      "sha256": "a5ad1fa2ac79334559f1f16a3384f4694365bef407cd421b4cb2427203671cc6"
+    },
+    {
+      "no": "06",
+      "file": "photo-06-charcoal-grill.jpg",
+      "src": "혜수 님 0-IMG_2912-5f682066132a4881b59c6efb0583d2e3.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "숯이 달아오른 석쇠 화로 (혜수 님 촬영 사진)",
+      "edit": "없음",
+      "sha256": "bad5dd0a79e4da1a318f300d4b5f3fbb940f563ee2866278705ec71e8b7498fd"
+    },
+    {
+      "no": "07",
+      "file": "photo-07-ribs-tongs.jpg",
+      "src": "1000339769-df88264d1c9d48e88671c98c52ededbe.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "집게로 들어 올린 양념 돼지갈비",
+      "edit": "없음",
+      "sha256": "cbbb9e7337b3fced8e6a3475ad8069599ed386f8525d4e03f895b93d8c76559e"
+    },
+    {
+      "no": "08",
+      "file": "photo-08-grilling-start.jpg",
+      "src": "1000339775-179d8198cd5f421e8b11e29f6da5b60d.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "숯불 석쇠 위에 올린 양념 돼지갈비 (굽기 시작)",
+      "edit": "없음",
+      "sha256": "05e643439a529c6720e20746ca2a632e2ee6e89853c5097a1c84cf1bbf768617"
+    },
+    {
+      "no": "09",
+      "file": "photo-09-grilling-closeup.jpg",
+      "src": "1000339783-4fda53e152464aefb7074049a245b0d1.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "노릇하게 익어가는 돼지갈비 클로즈업",
+      "edit": "없음",
+      "sha256": "48d7d4fd641868b485ad87295596006690be57369bbc317c4e98f1390856181f"
+    },
+    {
+      "no": "10",
+      "file": "photo-10-grilled-ribs.jpg",
+      "src": "1000339787-ee1e13e4e20042eb84606a13cf6eb3ce.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "다 구워진 갈비를 먹기 좋게 잘라 놓은 모습",
+      "edit": "없음",
+      "sha256": "da0aeb0db6cf6230a4b7c6901e6969748d8fc10f921e79d5db68958440d15b67"
+    },
+    {
+      "no": "11",
+      "file": "photo-11-doenjang-stew.jpg",
+      "src": "1000339794-35e5b82d38ec4eeb8e5ca48b3eadee88.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "보글보글 끓는 된장찌개 (영수증 리뷰 이벤트 서비스)",
+      "edit": "없음",
+      "sha256": "ea233533cb2a40fb07032115770fc89e068c3d2ef20a8f1cbd0e43c005fa4941"
+    },
+    {
+      "no": "12",
+      "file": "photo-12-mussam-wrap.jpg",
+      "src": "1000339799-00aa050c69174120bc43c5bdb17a7a10.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "무쌈 위에 고기·파채를 올려 집게로 든 쌈",
+      "edit": "없음",
+      "sha256": "7d8399c72d0632ed7360abf81d414e0b15452510699f38d72d490e170566c8a4"
+    },
+    {
+      "no": "13",
+      "file": "photo-13-lettuce-wrap.jpg",
+      "src": "1000339802-3f8eea57a09442ba83e5fb939816ca83.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "상추에 고기·콩나물무침·쌈장을 올린 쌈 (촬영자 손)",
+      "edit": "없음",
+      "sha256": "1e912aeebd5537ddafee1a0cee79a4b7977af2357eaf4b36f5ec0e0dd9c84e70"
+    },
+    {
+      "no": "14",
+      "file": "photo-14-selfbar-veggies.jpg",
+      "src": "1000339751-4a75a602dc084123a81dd609bf8bbce0.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "셀프바 쌈채소 (상추·깻잎·청경채·알배추 등)",
+      "edit": "없음",
+      "sha256": "6de3b1a42bfcbcf86fa9d8ca4abeb61ebf256d4209e54aa2e6fed855ec3edce9"
+    },
+    {
+      "no": "15",
+      "file": "photo-15-selfbar-banchan.jpg",
+      "src": "1000339752-b55627ffba714cc0af1dca0a36d502b7.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "셀프바 반찬 (단호박·콩나물·김치 등)",
+      "edit": "없음",
+      "sha256": "dfd3c887b12e0eb645dc2089ae7bd33516e5a3a4905fabeaed893a9e9772c16e"
+    },
+    {
+      "no": "16",
+      "file": "photo-16-selfbar-sauce.jpg",
+      "src": "1000339753-b59c2352d81845509830edbf768a2afd.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "셀프바 양념장·파채·청양고추·다진마늘",
+      "edit": "없음",
+      "sha256": "d5eabe08f91674a17501d3c4e1133cb8dd41ce237b852fa273059859260174be"
+    }
   ],
   "videos": [
-    {"no": "01", "file": "video/video-01-grilling-sizzle.mp4", "src": "1000339786-9d814cb988054247ae6c48ceec71c63f.mp4", "duration_s": 4.53, "size": [960, 540], "orientation": "가로", "codec": "H.264 30fps 무음 faststart", "bytes": 2076254, "desc": "숯불 석쇠 위에서 지글지글 익는 양념 돼지갈비 클로즈업", "sha256": "a570f743083d566a1eca769e24b63eac8debd1ccecf58c5e012ad23a5a97ef6f"},
-    {"no": "02", "file": "video/video-02-grilled-ribs-tongs.mp4", "src": "1000339790-e6af13b9ecb54b078f27a12231e2145b.mp4", "duration_s": 8.87, "size": [960, 540], "orientation": "가로", "codec": "H.264 30fps 무음 faststart", "bytes": 4472129, "desc": "다 구워진 갈비를 집게로 정리하는 모습", "sha256": "00d06555eb7cf8e1a14fac8de9121798cccf133dce263cbefd6a864c00a889e1"},
-    {"no": "03", "file": "video/video-03-doenjang-stew.mp4", "src": "1000339795-1b0e09c9e1d94f43ae6fcb9972056398.mp4", "duration_s": 3.07, "size": [540, 960], "orientation": "세로 (원본 회전 -90 자동 보정)", "codec": "H.264 30fps 무음 faststart", "bytes": 1723348, "desc": "보글보글 끓는 된장찌개", "sha256": "221113be55c4b0e6777a52a3ef36b9648a08ba9f5dbc3739244f2e25f45de904"}
+    {
+      "no": "01",
+      "file": "video/video-01-grilling-sizzle.mp4",
+      "src": "1000339786-9d814cb988054247ae6c48ceec71c63f.mp4",
+      "duration_s": 4.53,
+      "size": [
+        960,
+        540
+      ],
+      "orientation": "가로",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 2076254,
+      "desc": "숯불 석쇠 위에서 지글지글 익는 양념 돼지갈비 클로즈업",
+      "sha256": "a570f743083d566a1eca769e24b63eac8debd1ccecf58c5e012ad23a5a97ef6f"
+    },
+    {
+      "no": "02",
+      "file": "video/video-02-grilled-ribs-tongs.mp4",
+      "src": "1000339790-e6af13b9ecb54b078f27a12231e2145b.mp4",
+      "duration_s": 8.87,
+      "size": [
+        960,
+        540
+      ],
+      "orientation": "가로",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 4472129,
+      "desc": "다 구워진 갈비를 집게로 정리하는 모습",
+      "sha256": "00d06555eb7cf8e1a14fac8de9121798cccf133dce263cbefd6a864c00a889e1"
+    },
+    {
+      "no": "03",
+      "file": "video/video-03-doenjang-stew.mp4",
+      "src": "1000339795-1b0e09c9e1d94f43ae6fcb9972056398.mp4",
+      "duration_s": 3.07,
+      "size": [
+        540,
+        960
+      ],
+      "orientation": "세로 (원본 회전 -90 자동 보정)",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 1723348,
+      "desc": "보글보글 끓는 된장찌개",
+      "sha256": "221113be55c4b0e6777a52a3ef36b9648a08ba9f5dbc3739244f2e25f45de904"
+    }
   ],
   "facts": {
     "store": "돈돈대패 용인시청점",
@@ -144,6 +442,31 @@
     "photos_count": 16,
     "videos_count": 3
   },
-  "github": {},
-  "office": {}
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/dondondaepae-1224/",
+    "commit": "2f8d5ad70e3bfdba1692bae7923baab57709cba8",
+    "commit_short": "2f8d5ad",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/2f8d5ad70e3bfdba1692bae7923baab57709cba8/blog-assets/dondondaepae-1224/",
+    "verified": "raw 30/30 HTTP 200 + sha256 일치"
+  },
+  "office": {
+    "room": "NWyTgcpbO9pi",
+    "message_ids": [
+      1169,
+      1170,
+      1171,
+      1172,
+      1173,
+      1174,
+      1175,
+      1176,
+      1177,
+      1178,
+      1179,
+      1180
+    ],
+    "sent_at": "2026-12-24",
+    "result": "ok:true (12건 — 1169 헤더, 1170 포포몬 미션·금지, 1171~1175 원고 5분할, 1176~1178 사진 3분할, 1179 동영상, 1180 해시태그·체크리스트)"
+  }
 }
