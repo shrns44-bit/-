@@ -82,10 +82,10 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/baduck-banana-1225/`
-- 커밋: `__COMMIT__` (short `__COMMIT_SHORT__`) — raw 검증: __RAW_VERIFY__
-- raw base: `__RAW_BASE__`
+- 커밋: `a77631d158d1216935671e7c866832608d8dbecb` (short `a77631d`) — raw 검증: raw 39/39 HTTP 200 + sha256 일치 검증 완료
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/a77631d158d1216935671e7c866832608d8dbecb/blog-assets/baduck-banana-1225/`
 - 오피스 방 `NWyTgcpbO9pi` 별도 메시지 **3건**:
-  - 메시지 1 — `@본능` 네이버 블로그 발행 요청 → ID `__ID1__`
-  - 메시지 2 — `@본능` 카카오톡 선물하기 후기 등록 요청 → ID `__ID2__`
-  - 메시지 3 — `@뮤즈` 릴스 재료 전달 → ID `__ID3__`
+  - 메시지 1 — `@본능` 네이버 블로그 발행 요청 → ID `1244`
+  - 메시지 2 — `@본능` 카카오톡 선물하기 후기 등록 요청 → ID `1245`
+  - 메시지 3 — `@뮤즈` 릴스 재료 전달 → ID `1246`
 - 전송 스크립트 `send_office.py` (`User-Agent: PickleMailboxCheck/1.0`, 응답 `ok:true` 확인)

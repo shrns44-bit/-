@@ -379,14 +379,32 @@
   "github": {
     "repo": "shrns44-bit/-",
     "path": "blog-assets/baduck-banana-1225/",
-    "commit": "",
-    "commit_short": "",
-    "raw_base": "",
-    "verified": ""
+    "commit": "a77631d158d1216935671e7c866832608d8dbecb",
+    "commit_short": "a77631d",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/a77631d158d1216935671e7c866832608d8dbecb/blog-assets/baduck-banana-1225/",
+    "verified": "raw 39/39 HTTP 200 + sha256 일치"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
-    "messages": []
+    "messages": [
+      {
+        "id": 1244,
+        "to": "@본능",
+        "topic": "네이버 블로그 발행 요청"
+      },
+      {
+        "id": 1245,
+        "to": "@본능",
+        "topic": "카카오톡 선물하기 선물 체험단 후기 등록 요청"
+      },
+      {
+        "id": 1246,
+        "to": "@뮤즈",
+        "topic": "릴스 재료 전달"
+      }
+    ],
+    "sent_at": "2026-12-25",
+    "result": "ok:true 3건 (별도 메시지 3건 분리)"
   },
   "separate_outputs": {
     "insta_caption": "insta-caption.txt (초안 — 직접 게시 금지)",
