@@ -1,0 +1,396 @@
+{
+  "slug": "baduck-banana-1225",
+  "created_at": "2026-12-25",
+  "owner": "노장원 (@rojangwon44) · 블로그 rgo369 (동백살림러)",
+  "type": "카카오톡 선물하기 선물 체험단 (제품 무료 제공) — 네이버 블로그 + 카카오톡 선물하기 후기 + @뮤즈 릴스 + 인스타 초안",
+  "campaign": {
+    "platform": "카카오톡 선물하기",
+    "product": "김바덕 바나나 페이스쿠션 필로우",
+    "official_name": "김바덕 페이스쿠션_바나나 코스튬",
+    "brand": "BADUCK KIM",
+    "seller": "(주)잇츠유어프라임타임",
+    "importer": "(주)에이치비월드",
+    "review_deadline": "2027-01-06",
+    "review_channel": "카카오톡 → 선물하기 → 마이 / 선물 체험단 → 후기 작성",
+    "note": "카톡 로그인 복구 후 @본능이 등록 · 사진 5장 + kakao-review.txt · 재판매/이미지 도용 금지",
+    "mobile_review_given_by_user": [
+      "표정도 귀여워서 킹받아.",
+      "촉감 보드라워, 애기 볼살 같아.",
+      "크기도 안기에 딱 좋고, 소파에 앉아서 무릎 위에다가 놓으면 너무 편해, TV 볼 때.",
+      "아주 마음에 들어, 잘 때도 애착 인형처럼 달고 다닐 것 같아."
+    ]
+  },
+  "title": "김바덕 바나나 페이스쿠션 필로우 후기 | 애기 볼살 촉감 · 소파 위 무릎 쿠션으로 딱 좋아요",
+  "title_alternatives": [
+    "김바덕 바나나 페이스쿠션 솔직 후기 | 킹받게 귀여운 바나나 오리 쿠션 · 450mm 무릎 쿠션",
+    "카카오톡 선물하기 체험단 김바덕 바나나 페이스쿠션 필로우 | 촉감·크기·세탁법까지 솔직 후기"
+  ],
+  "category": "살림·가전",
+  "category_alternatives": [
+    "패션·쇼핑 후기",
+    "일상·기록"
+  ],
+  "visibility": "전체공개 · 검색허용",
+  "cover": {
+    "file": "00-cover.png",
+    "size": [
+      1672,
+      941
+    ],
+    "sha256": "529a4cef89b08227204a52a38eb9bb1d0f432a7a79c58dcbf6da824b3bd04c84",
+    "text_lines": [
+      "김바덕 바나나 페이스쿠션",
+      "애기 볼살 촉감",
+      "킹받게 귀여운 무릎 쿠션 · 450mm"
+    ],
+    "base_illustration": "assets/illust-baduck-base.png (images 생성 워터컬러 — 소파에 앉은 바나나 오리 페이스쿠션)",
+    "rule": "아이보리 리넨 톤 + 오른쪽 일러스트 + 왼쪽 3줄만 (잔글씨·날짜·AI 표기 없음)"
+  },
+  "source": {
+    "photos": "attachments/2026-12-25/ (1000339983~1000340007 중 18장 + 1000340018 1장)",
+    "videos": [
+      "1000339991-ac07603724184097bdf4aa356846c1e8.mp4",
+      "1000340003-a8c63fb849514a16b2dbcd82900ff3a0.mp4"
+    ],
+    "given_by": "노장원 님 (2026-12-25 07:36)",
+    "raw_photo_size": "1536x2048 (3:4), EXIF 없음"
+  },
+  "dedupe": {
+    "near_duplicate_not_used": [
+      "1000339998 ↔ 1000339997 (옆모습 동일 구도 → 997 사용)",
+      "1000339989 (택이 작게 나온 뒷면 컷 — 1000339983·1000340005 등으로 대체)"
+    ]
+  },
+  "excluded": [
+    {
+      "file": "1000339998",
+      "reason": "옆모습 동일 구도 중복 (97 사용)"
+    },
+    {
+      "file": "1000339989",
+      "reason": "택이 작게 나온 뒷면 컷 (다른 컷으로 대체)"
+    },
+    {
+      "file": "1000340018",
+      "reason": "다른 제품(브라운 아이마스크) + 사람 얼굴 노출 — 사용 금지"
+    }
+  ],
+  "privacy": {
+    "faces": 0,
+    "order_numbers": 0,
+    "qr": 0,
+    "personal_contacts": 0,
+    "masked": [
+      "판매원 전화번호 070-8804-2345 — 사진 09~13 모자이크 (5장)",
+      "회사 주소는 품질표시 공개 정보라 유지"
+    ],
+    "exif": "제거 완료"
+  },
+  "photos": [
+    {
+      "no": "01",
+      "file": "photo-01-face-closeup.jpg",
+      "src": "1000339987-1cee958c3437404c87be2b933876c52f.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "정면 얼굴 클로즈업 (검은 점 눈·노란 부리)",
+      "edit": "없음",
+      "sha256": "125c278455e7e977ff7dfdddda56560e059101783126c258e43a2d03b28feddb"
+    },
+    {
+      "no": "02",
+      "file": "photo-02-face-full.jpg",
+      "src": "1000339994-111d64b8aa044e928865ae377732e28a.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "바나나 코스튬 전신 정면 (손에 든 모습)",
+      "edit": "없음",
+      "sha256": "901ebfccbd3077b04012723aa6874fa0870cd7c22fa949c59251869eeab5961e"
+    },
+    {
+      "no": "03",
+      "file": "photo-03-face-held.jpg",
+      "src": "1000339995-7da8f7b768644223897a1e813ac617f1.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "얼굴 클로즈업 (들어 올린 모습)",
+      "edit": "없음",
+      "sha256": "d851cd25f790089782e6b85ee9fc439ad0224ba9f195842f9ba48e91174a38a8"
+    },
+    {
+      "no": "04",
+      "file": "photo-04-stem-hold.jpg",
+      "src": "1000339996-691288080d6a4824af7ca1ff463646b2.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "바나나 꼭지 잡고 든 모습",
+      "edit": "없음",
+      "sha256": "bed2474121081b513f0a3df9cc6633f928b567c5b124473d1b02096a1b2c75bc"
+    },
+    {
+      "no": "05",
+      "file": "photo-05-side-profile.jpg",
+      "src": "1000339997-dc5e099fb4c145cdb35d803d6ef0fff3.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "옆모습 (바나나 곡선)",
+      "edit": "없음",
+      "sha256": "ff75a3fd06b79af85db214500a2ddf1ecaf15ec805278b1a25baef1cf08f4c50"
+    },
+    {
+      "no": "06",
+      "file": "photo-06-sofa-whole.jpg",
+      "src": "1000339988-3460b70789894fb3853270e6fa784b1c.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "소파 위 바나나 전체 옆모습",
+      "edit": "없음",
+      "sha256": "94ad0e93455f062e9ce80cd21a8b18b4706311f359a902a1ce479ae4965ffbab"
+    },
+    {
+      "no": "07",
+      "file": "photo-07-sofa-tag.jpg",
+      "src": "1000339983-c84539fae59743b184bfea3a6747edce.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "소파 위 택 달린 모습",
+      "edit": "없음",
+      "sha256": "22cfebff4baea58120f6d57397e03a03efdaea61f94772926a8c8d7f01e71463"
+    },
+    {
+      "no": "08",
+      "file": "photo-08-hang-tag.jpg",
+      "src": "1000340005-5548b87fcc114ef08a0f721c36a0282d.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "종이 택 앞면 (캐릭터·BADUCK KIM)",
+      "edit": "없음",
+      "sha256": "5fd8675e5a888233dd32695f673b83a26a1f73c1bed44dad1e153b57951ef4e4"
+    },
+    {
+      "no": "09",
+      "file": "photo-09-woven-label.jpg",
+      "src": "1000340007-86cb3c2c36e641e3b050ecac1f8973d2.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "BADUCK KIM 직조 라벨 클로즈업",
+      "edit": "판매원 전화번호 모자이크 (0.262,0.478)-(0.388,0.558)",
+      "sha256": "9dd6c5bc5e2ec5a4e7d1477ed9eca7399cd96f662945a711ad4bf7acb78827fe"
+    },
+    {
+      "no": "10",
+      "file": "photo-10-woven-label-tag.jpg",
+      "src": "1000339984-464764f005c94708ab38f6f6aa91ed5d.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "BADUCK KIM 라벨 + 품질표시 택",
+      "edit": "판매원 전화번호 모자이크 (0.468,0.595)-(0.512,0.694)",
+      "sha256": "02ed5b7d1a74ebf4d41645f3a353e73e42d27ec9d7fac176d1c7aef2129e6776"
+    },
+    {
+      "no": "11",
+      "file": "photo-11-label-madeinchina.jpg",
+      "src": "1000339985-2f0ee54287fc478494fd70df227767f4.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "Made in China + 품질표시 택",
+      "edit": "판매원 전화번호 모자이크 (0.506,0.703)-(0.636,0.746)",
+      "sha256": "4f70b366ce017d78ba134b12b6dc6c7a6f31750c2c11d4cd0de9f5232e33f823"
+    },
+    {
+      "no": "12",
+      "file": "photo-12-label-closeup.jpg",
+      "src": "1000339986-a5aa81d805ca4f388c73cc613d0596de.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "품질표시 라벨 (소재·규격·취급주의)",
+      "edit": "판매원 전화번호 모자이크 (0.516,0.575)-(0.660,0.627)",
+      "sha256": "0d48abaf3c2e12c114a87469e16ff6671ba7a6d9494a983fc0b8580cdd262fdc"
+    },
+    {
+      "no": "13",
+      "file": "photo-13-label-full.jpg",
+      "src": "1000340006-08e0ca4380024b23a43d53133453ff69.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "품질표시 뒷면 전체 (바코드·홀로그램)",
+      "edit": "판매원 전화번호 모자이크 (0.368,0.424)-(0.502,0.456)",
+      "sha256": "bdd662b12fb259bcd837eba32a164b1221f41e3328c80f1d32fad03daba9f811"
+    },
+    {
+      "no": "14",
+      "file": "photo-14-bag-face.jpg",
+      "src": "1000339999-75c721734df84970930a4755d9b81b6d.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "비닐 포장 속 얼굴",
+      "edit": "없음",
+      "sha256": "30f2e93aaa014998e4adb4daf715c3b468145424dc3262612c4766eab38cd826"
+    },
+    {
+      "no": "15",
+      "file": "photo-15-bag-side.jpg",
+      "src": "1000340000-a364526aa51943b49365086ea39fe072.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "비닐 포장 옆모습",
+      "edit": "없음",
+      "sha256": "ae705db4ceaa9b8e14760130bb87b9883e8de1b38ddb749b1b3858cf18db15fb"
+    },
+    {
+      "no": "16",
+      "file": "photo-16-bag-table.jpg",
+      "src": "1000340001-c453ee5895a34e0d91158c89b57d8933.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "식탁 위 비닐 포장 (램프·포인세티아)",
+      "edit": "없음",
+      "sha256": "17dae6f9fd33d254a120b91541c7209774b216396f9809992167d331601654b3"
+    }
+  ],
+  "videos": [
+    {
+      "no": "01",
+      "file": "video/video-01-full-view.mp4",
+      "src": "1000339991-ac07603724184097bdf4aa356846c1e8.mp4",
+      "duration_s": 10.4,
+      "size": [
+        720,
+        1280
+      ],
+      "orientation": "세로",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 2734225,
+      "desc": "테이블 위 바나나 전체를 들고 돌려 보여주는 컷 — [사진 06] 아래",
+      "sha256": "b23fb56449171d2f5130ccc7721b9564cb06174d537cff415fd4ba1eb0857a5f"
+    },
+    {
+      "no": "02",
+      "file": "video/video-02-unboxing.mp4",
+      "src": "1000340003-a8c63fb849514a16b2dbcd82900ff3a0.mp4",
+      "duration_s": 10.3,
+      "size": [
+        720,
+        1280
+      ],
+      "orientation": "세로",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 3473594,
+      "desc": "비닐 포장에서 꺼내 얼굴·바디 클로즈업 — [사진 16] 아래",
+      "sha256": "d19c334ef45901d2510b86cd94a89b0e8bba2bf2f032515267967b8f384d3a77"
+    }
+  ],
+  "kakao_best5": [
+    {
+      "no": "01",
+      "file": "kakao/kakao-01-face-closeup.jpg",
+      "from": "images/photo-01-face-closeup.jpg",
+      "desc": "정면 얼굴 클로즈업",
+      "bytes": 129199,
+      "sha256": "9b54f98ad649641fe0284bc2b899c032b0a79221ca42d2c2084f173ea057bdb1"
+    },
+    {
+      "no": "02",
+      "file": "kakao/kakao-02-stem-hold.jpg",
+      "from": "images/photo-04-stem-hold.jpg",
+      "desc": "바나나 꼭지 들고 찬 샷",
+      "bytes": 142002,
+      "sha256": "ff026a4bdad028c9c277f86d2476ff509bb96c6560655a674c694544804f2b6d"
+    },
+    {
+      "no": "03",
+      "file": "kakao/kakao-03-sofa-side.jpg",
+      "from": "images/photo-06-sofa-whole.jpg",
+      "desc": "소파 위 옆모습",
+      "bytes": 160349,
+      "sha256": "58213f2a9868879669a11e52edaea054539816d776dc1571822cbb93102306ef"
+    },
+    {
+      "no": "04",
+      "file": "kakao/kakao-04-hang-tag.jpg",
+      "from": "images/photo-08-hang-tag.jpg",
+      "desc": "BADUCK KIM 택 앞면",
+      "bytes": 151605,
+      "sha256": "26f0d134b30872508cc1b0a48d0750e49b58ed95f86e1d80be86ffe81b9234cf"
+    },
+    {
+      "no": "05",
+      "file": "kakao/kakao-05-label-full.jpg",
+      "from": "images/photo-13-label-full.jpg",
+      "desc": "품질표시 뒷면 (소재·규격·세탁법)",
+      "bytes": 188735,
+      "sha256": "602123d5a198f892eaaa665a7cefe9b270e9abd325391c09e42f287f959ed6a7"
+    }
+  ],
+  "facts": {
+    "product_name": "김바덕 페이스쿠션_바나나 코스튬 (BADUCK KIM)",
+    "size": "약 450mm",
+    "age": "만 14세 이상",
+    "made": "2024년 01월 / 중국",
+    "material": "폴리에스터 96%, 폴리우레탄 4% (심지·보강재·상표·무늬·밴드·레이스·자수·장식 제외)",
+    "manufacturer": "YANCHENG VAST ARTS&CRAFTS CO., LTD.",
+    "importer": "(주)에이치비월드",
+    "seller": "(주)잇츠유어프라임타임",
+    "care": "표면 오염은 마른 헌겊으로 닦기 · 중성세제 손세탁 후 통풍 잘 되는 그늘 자연건조 · 세탁 시 원단 손상/모양 변형 주의 · 화기 주의",
+    "barcode": "8 809908 086039",
+    "price": "미확인 — 본문 미기재"
+  },
+  "stats": {
+    "body_chars_with_space": 1924,
+    "body_chars_no_space": 1423,
+    "bold_count": 29,
+    "emoji_count": 23,
+    "tags_count": 30,
+    "photos_count": 16,
+    "videos_count": 2
+  },
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/baduck-banana-1225/",
+    "commit": "",
+    "commit_short": "",
+    "raw_base": "",
+    "verified": ""
+  },
+  "office": {
+    "room": "NWyTgcpbO9pi",
+    "messages": []
+  },
+  "separate_outputs": {
+    "insta_caption": "insta-caption.txt (초안 — 직접 게시 금지)",
+    "muse_reels": "muse-reels.md",
+    "kakao_review": "kakao-review.txt + kakao/ 5장"
+  }
+}
