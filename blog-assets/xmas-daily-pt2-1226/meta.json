@@ -450,11 +450,46 @@
   "github": {
     "repo": "shrns44-bit/-",
     "path": "blog-assets/xmas-daily-pt2-1226/",
-    "commit": null
+    "commit": "0c014ff8b22169976764acd24adca87844fefff2",
+    "commit_short": "0c014ff",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/0c014ff8b22169976764acd24adca87844fefff2/blog-assets/xmas-daily-pt2-1226/",
+    "verified": "raw 35/35 HTTP 200 + sha256 일치 (_raw_verify.txt)"
   },
   "office": {
     "room": "NWyTgcpbO9pi",
-    "messages": [],
-    "result": null
+    "messages": [
+      {
+        "id": 1271,
+        "to": "@본능",
+        "topic": "블로그 발행 요청 (1탄 도리깨침 다음 순서·기본정보·동영상·주의)"
+      },
+      {
+        "id": 1272,
+        "to": "@본능",
+        "topic": "사진 22장 삽입 순서·파일명"
+      },
+      {
+        "id": 1275,
+        "to": "@본능",
+        "topic": "원고 1/4 (post.md 그대로)"
+      },
+      {
+        "id": 1277,
+        "to": "@본능",
+        "topic": "원고 2/4"
+      },
+      {
+        "id": 1279,
+        "to": "@본능",
+        "topic": "원고 3/4"
+      },
+      {
+        "id": 1281,
+        "to": "@본능",
+        "topic": "원고 4/4 ([tags] 30개)"
+      }
+    ],
+    "sent_at": "2026-12-26",
+    "result": "ok:true 6건 (원고 1/2 시도 413 → 4분할 재전송)"
   }
 }
