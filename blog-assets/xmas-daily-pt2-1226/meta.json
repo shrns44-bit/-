@@ -1,0 +1,460 @@
+{
+  "slug": "xmas-daily-pt2-1226",
+  "created_at": "2026-12-26",
+  "owner": "노장원 (@rojangwon44) · 블로그 rgo369 (동백살림러)",
+  "type": "내돈내산 일상·기록 (협찬 없음) — 네이버 블로그",
+  "series": {
+    "part": 2,
+    "prev": "1탄 — 도리깨침 크리스마스 에디션 홈파티 (2026-12-24 크리스마스 이브) · 별도 패키지 blog-assets/dorikkaechim-xmas-1226/",
+    "this": "2탄 — 집밥 삼겹살·김치찜 → CGV 용인 6관 《듄-파트 3》 → 용인중앙시장 이모네 떡볶이 (2026-12-25 크리스마스 당일)",
+    "order": "1탄 발행 다음에 2탄 발행"
+  },
+  "title": "신혼집 크리스마스 일상 2탄 — 집밥 삼겹살·김치찜, CGV 용인 6관 듄-파트 3, 용인중앙시장 이모네 떡볶이 (내돈내산)",
+  "category": "일상·기록",
+  "visibility": "전체공개 · 검색허용",
+  "cover": {
+    "file": "00-cover.png",
+    "size": [
+      1672,
+      941
+    ],
+    "sha256": "ccbd0bff02485847371a7d255f601572115cac663e323c473fe21ce7a0aa196f",
+    "text_lines": [
+      "신혼집 크리스마스 일상 2탄",
+      "집밥 삼겹살·김치찜",
+      "CGV 용인 듄-파트 3 · 이모네 떡볶이"
+    ],
+    "base_illustration": "assets/illust-cover-base.png (images 생성 워터컬러 — 집밥 한상·프리미엄 리클라이너·떡볶이)",
+    "rule": "아이보리 리넨 톤 + 오른쪽 일러스트 + 왼쪽 3줄만 (잔글씨·날짜·AI 표기 없음)"
+  },
+  "source": {
+    "attachments": "attachments/2026-12-26/ (1000340036~1000340116 중 사용)",
+    "haesu_extra": [
+      "memory/clones/5541cd70-mujeolim4/pickle/2026-12-26-0654/received/0-IMG_3022-c3a181c2f68a459a855091385125c128.jpg → photo-01",
+      "memory/clones/5541cd70-mujeolim4/pickle/2026-12-26-0654/received/1-IMG_3029-ae4b1c5c835249c1805f9804222f969e.jpg → photo-05"
+    ],
+    "given_by": "노장원 님 (2026-12-26 06:51) + 추가 배치(스티어) + 혜수 님 비서 사진 2장"
+  },
+  "excluded": [
+    {
+      "file": "1000340075",
+      "reason": "부부 투샷 셀카 — 얼굴 노출, 사용 금지"
+    },
+    {
+      "file": "1000340076",
+      "reason": "부부 투샷 셀카 2 — 얼굴 노출, 사용 금지"
+    },
+    {
+      "file": "1000340077",
+      "reason": "6관 거울 전신 셀카(본인 얼굴) — 사용 금지"
+    },
+    {
+      "file": "1000340079",
+      "reason": "6관 거울 전신 셀카(본인 얼굴) — 사용 금지"
+    },
+    {
+      "file": "1000340069",
+      "reason": "오락실 — 행인 얼굴 다수"
+    },
+    {
+      "file": "1000340070",
+      "reason": "매표소·매점 — 행인 얼굴 다수"
+    },
+    {
+      "file": "1000340086",
+      "reason": "상영 중 영화 화면 — 촬영금지·저작권"
+    },
+    {
+      "file": "1000340091",
+      "reason": "상영 중 영화 크레딧 화면 — 촬영금지·저작권"
+    },
+    {
+      "file": "1000340088.mp4",
+      "reason": "본편 상영 화면 영상 — 촬영금지·저작권"
+    },
+    {
+      "file": "1000340093.mp4",
+      "reason": "본편 상영 화면 영상 — 촬영금지·저작권"
+    },
+    {
+      "file": "1000340080.mp4",
+      "reason": "상영관 내부 영상 — 상영 전 스크린 포함, 저작권·분량상 제외"
+    },
+    {
+      "file": "1000340099",
+      "reason": "농협 계좌번호(352-2382-…)·QR·예금주 노출 — 제외"
+    },
+    {
+      "file": "1000340072",
+      "reason": "계단 배너 흔들림·본문 불필요"
+    },
+    {
+      "file": "1000340078",
+      "reason": "6관 입구 문 흔들림"
+    },
+    {
+      "file": "1000340085",
+      "reason": "좌석 각도 중복(09·10으로 대체)"
+    },
+    {
+      "file": "1000340096",
+      "reason": "로비 글래스 — 분량 조절용 제외"
+    },
+    {
+      "file": "1000340103",
+      "reason": "어묵 솥 — 14와 중복"
+    },
+    {
+      "file": "1000340107",
+      "reason": "떡볶이 클로즈업 — 16과 중복"
+    },
+    {
+      "file": "1000340116",
+      "reason": "순대 한 점 — 18과 중복"
+    },
+    {
+      "file": "1000340036~1000340040",
+      "reason": "집밥 컷 — 혜수 님 항공샷(photo-01) + 0041~0043 사용, 나머지 중복 제외"
+    }
+  ],
+  "privacy": {
+    "faces": 0,
+    "bank_account": 0,
+    "qr": 0,
+    "order_numbers": 0,
+    "personal_contacts": 0,
+    "crop": [
+      "photo-13-imoenne-menu.jpg ← 1000340098 좌측 사람 어깨 240px 크롭"
+    ],
+    "exif": "제거 완료"
+  },
+  "photos": [
+    {
+      "no": "01",
+      "file": "photo-01-xmas-table-overhead.jpg",
+      "src": "0-IMG_3022-c3a181c2f68a459a855091385125c128.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "크리스마스 집밥 한상 항공샷 (삼겹살·김치찜·쌈채소·파김치·무절임·쌈장)",
+      "edit": "없음",
+      "sha256": "5249c906dcf2665f32f358b996c31f5f43af841e9f695f94ce4f38acdeba22b1"
+    },
+    {
+      "no": "02",
+      "file": "photo-02-bbq-closeup.jpg",
+      "src": "1000340042-25d2322ae4444c11a5371289bf05dbc4.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "노릇노릇 구운 삼겹살 클로즈업",
+      "edit": "없음",
+      "sha256": "09275871221128f8a3470073c966f7772e69a01dc2d9cd079aac83dfb88f46ea"
+    },
+    {
+      "no": "03",
+      "file": "photo-03-ssam-cabbage.jpg",
+      "src": "1000340041-a9eaad0d7d93403f9c72e6f0f8056659.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "알배추에 밥·삼겹살·쌈장 올린 쌈 (손에 들고)",
+      "edit": "없음",
+      "sha256": "5564e31a39aed094ef979cc3bcbf6d973c271f9dd7f5a7f0c1bc90600fa6f20b"
+    },
+    {
+      "no": "04",
+      "file": "photo-04-ssam-kimchijjim.jpg",
+      "src": "1000340043-bca3ff1071ff4931ac8ba9b32752dc33.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "김치찜과 함께 싼 쌈",
+      "edit": "없음",
+      "sha256": "958633a12890866b75b32774d053d652619a794d3463004c52e9f37715bbd79d"
+    },
+    {
+      "no": "05",
+      "file": "photo-05-cgv-tree.jpg",
+      "src": "1-IMG_3029-ae4b1c5c835249c1805f9804222f969e.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "CGV 용인 크리스마스 트리 포토존 (WELCOME TO CGV)",
+      "edit": "없음",
+      "sha256": "1874f9ae5cc1beb3499eef7343e43785c436095ca1d67d0dfe4c8896819cd0ff"
+    },
+    {
+      "no": "06",
+      "file": "photo-06-cgv-banner-premium.jpg",
+      "src": "1000340073-a68e4edd9f7347198b818ccb4e66c15c.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "상영관 안내 4~8관 PREMIUM 배너",
+      "edit": "없음",
+      "sha256": "185911d72a9f2e60823f82bc9ddb47ef4fe66d59d6662c23b69b70e2ca772fc6"
+    },
+    {
+      "no": "07",
+      "file": "photo-07-dune-poster.jpg",
+      "src": "1000340097-3a75191e1c7e40bba7ed6112f69534ab.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "《듄-파트 3》 포스터 키오스크 (2관 앞)",
+      "edit": "없음",
+      "sha256": "7d50715e14bf8ef61dc4dfed1c1cd8c694b4fd74328f3d5d1bae1f0ea88db0b8"
+    },
+    {
+      "no": "08",
+      "file": "photo-08-cgv-vip-banner.jpg",
+      "src": "1000340095-b8194d7dcb914e838cd1c853fcf5cbb7.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "PREMIUM VIP CLASS CGV용인 배너 (20,000원 → 일반 상영관 요금)",
+      "edit": "없음",
+      "sha256": "6839812ab7bb0c37f482c0d7cb38d98ae347449736050d92188720b6895616d2"
+    },
+    {
+      "no": "09",
+      "file": "photo-09-recliner-c3.jpg",
+      "src": "1000340083-bb9860243bbb4e3aabe9b3e968693e5a.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "6관 프리미엄 리클라이너 C3·C4 좌석",
+      "edit": "없음",
+      "sha256": "983b741394a79b0101421b61b435d1b9b3bcec12acdc25958ab43833abdf255f"
+    },
+    {
+      "no": "10",
+      "file": "photo-10-recliner-angle.jpg",
+      "src": "1000340084-9b1590675544490f99096ffe112a63fa.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "6관 프리미엄 리클라이너 좌석 (다른 각도)",
+      "edit": "없음",
+      "sha256": "fc2d39303a1bc536d22c5b663921748978a0bab9e7234a27a405ac7bc89b28a4"
+    },
+    {
+      "no": "11",
+      "file": "photo-11-entrance-notice.jpg",
+      "src": "1000340071-195cb4d4bb914cf5af9568c057c0bb99.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "상영관 입장 안내 (티켓 시간 5분 전 입장 · 5분 후 본 영화 시작)",
+      "edit": "없음",
+      "sha256": "f9e36b88fe14f84cae8d63d69df24f75501549d51fc1fd76f16f1bdab2a21c02"
+    },
+    {
+      "no": "12",
+      "file": "photo-12-imoenne-sign.jpg",
+      "src": "1000340105-1fcb4731f83e4fecb5c13fa7a53a1bba.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "이모네 떡볶이 나무 간판 (김 모락모락)",
+      "edit": "없음",
+      "sha256": "b1821e8d682e064e6eaadbe12f707f430b28270af1033c7a2a63693e9b964b06"
+    },
+    {
+      "no": "13",
+      "file": "photo-13-imoenne-menu.jpg",
+      "src": "1000340098-1a0578b3ce7640aaa884bf67e79aef5d.jpg",
+      "size": [
+        1200,
+        1019
+      ],
+      "desc": "이모네 떡볶이 메뉴 (찹쌀순대 5,000 · 쌀떡볶이 5,000 · 떡튀순 13,000)",
+      "edit": "좌측 어깨 크롭 240px",
+      "sha256": "d92ff1c4e051c038880082d3062956659dbb6def47eae6a3ee87ed6e9e7fe78d"
+    },
+    {
+      "no": "14",
+      "file": "photo-14-imoenne-odeng-pot.jpg",
+      "src": "1000340104-2fe6303d920d483293632df39248812b.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "김 모락모락 어묵 솥",
+      "edit": "없음",
+      "sha256": "c9cdf31f15fec503c030615d2bc42fbdff9420390247f73be116f58554f8646a"
+    },
+    {
+      "no": "15",
+      "file": "photo-15-imoenne-three-plates.jpg",
+      "src": "1000340111-6d1c7d5cd66f41d1b053161a2027f0d3.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "떡볶이·찹쌀순대·모듬튀김 3접시 풀샷",
+      "edit": "없음",
+      "sha256": "70ba8549fce53dd77dfc3511293ef9992933ffe950f6b7cbbe5f0ca9aebaf9e0"
+    },
+    {
+      "no": "16",
+      "file": "photo-16-imoenne-tteokbokki.jpg",
+      "src": "1000340106-6c1265b0cf044cc6b2f21930661e10e8.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "꾸덕한 쌀떡볶이 클로즈업",
+      "edit": "없음",
+      "sha256": "5e7b00aa9f4e9b5d52b1f83becfc1229887f6b0722a5de4363ddbf326d6541fd"
+    },
+    {
+      "no": "17",
+      "file": "photo-17-imoenne-odeng-pick.jpg",
+      "src": "1000340115-243bf6f6df054b0cbf1827e3e0379869.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "떡볶이 국물에 적신 오뎅 (이쑤시개)",
+      "edit": "없음",
+      "sha256": "5269ad433616a547b62b2d0b3d6435fd865cbeec5b7cf9ef28727545d0fff9fb"
+    },
+    {
+      "no": "18",
+      "file": "photo-18-imoenne-sundae.jpg",
+      "src": "1000340108-335cc33da7174011b3a3e56f130b851f.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "찹쌀순대·간 클로즈업",
+      "edit": "없음",
+      "sha256": "dbcc9aa742ceff8b5af5a671701e682e685dce26bf2ad83a6df12f2f1e8e7494"
+    },
+    {
+      "no": "19",
+      "file": "photo-19-imoenne-fried.jpg",
+      "src": "1000340109-97b2fd08a71748a1968664425f0e8ef4.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "모듬튀김 클로즈업 (김말이·만두·호박 등)",
+      "edit": "없음",
+      "sha256": "ccd4630771ee76cb54ca50cac0831d6f3c5597832d43d58a996c5a359b6ffafc"
+    },
+    {
+      "no": "20",
+      "file": "photo-20-frame-mbc-2014.jpg",
+      "src": "1000340101-41876e7af5c845339e9b06bb099ec1b2.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "MBC 《파워매거진》 2014년 8월 1일 방영 액자",
+      "edit": "없음",
+      "sha256": "654a3d38495f5652300e39b7fed02016f0d79599a00df99a5b50a07b46f5765f"
+    },
+    {
+      "no": "21",
+      "file": "photo-21-frame-sbs-2020.jpg",
+      "src": "1000340100-e6f7ab530a8c4a66b7ffe89cee21cf12.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "SBS 《생방송 투데이》 2020년 12월 21일 방영 액자",
+      "edit": "없음",
+      "sha256": "4394736d8027dc71df8b66ce9b915e576ffcf325021849e3c2377c11f7cee970"
+    },
+    {
+      "no": "22",
+      "file": "photo-22-frame-kbs-2010.jpg",
+      "src": "1000340102-db249a2221b344db84e85f604d96eb63.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "KBS 《6시 내고향》 2010년 9월 2일 방영 액자",
+      "edit": "없음",
+      "sha256": "5530ae967abe64b374b137478b12ad6a9f1e2a5472603e763928a136fcb3b399"
+    }
+  ],
+  "videos": [
+    {
+      "no": "01",
+      "file": "video/video-01-imoenne-plates.mp4",
+      "src": "1000340113-8b039e3f09e946a1b19a5302a92bc7f4.mp4",
+      "duration_s": 9.2,
+      "size": [
+        720,
+        1280
+      ],
+      "orientation": "세로",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 3076105,
+      "desc": "떡볶이→순대·간→모듬튀김→떡볶이로 팬 잇는 컷 — [사진 15] 아래",
+      "sha256": "3043cd1010a549417eb86c174df98be745e2d356bf06f5a7c033ad1f9052dfd5"
+    }
+  ],
+  "facts": {
+    "date": "2026-12-25 크리스마스 당일 (1탄은 2026-12-24 이브)",
+    "meal": "삼겹살 · 묵은지 김치찜 · 양념 고기 · 알배추/상추 쌈채소 · 파김치 · 무절임 · 쌈장 · 밥",
+    "cgv": "CGV 용인 7층 6관 프리미엄 리클라이너 · 좌석 C3·C4 · 《듄-파트 3》 15:35 회차(18:10경 종료)",
+    "cgv_banner": "PREMIUM VIP CLASS CGV용인 — 오직, CGV용인에서만 일반 요금으로 프리미엄을 즐겨라! (20,000원 → 일반 상영관 요금) · 자동 컨트롤 시스템 · 국내 최대 좌석당 여유로운 공간 · 프리미엄 이탈리아 소가죽 · 좌석 발판",
+    "entrance_notice": "상영관 입장 안내 — 티켓 시간 5분 전부터 입장 · 티켓 시간 5분 후 본 영화 시작 · 촬영금지",
+    "imoenne": {
+      "name": "이모네 떡볶이 (SINCE 1981)",
+      "place": "용인중앙시장",
+      "menu": {
+        "찹쌀순대": 5000,
+        "쌀떡볶이": 5000,
+        "떡튀순": 13000,
+        "모듬튀김(5개)": 4000,
+        "꼬치오뎅(1개)": 1000,
+        "콜라/사이다": 2000
+      },
+      "ordered": "떡튀순 13,000원",
+      "broadcast_frames": [
+        "KBS 《6시 내고향》 2010-09-02",
+        "MBC 《파워매거진》 2014-08-01",
+        "SBS 《생방송 투데이》 2020-12-21 — 39년째 그 맛 그대로! 떡볶이 & 순대튀김"
+      ]
+    },
+    "spoiler": "없음 — 《듄-파트 3》 내용·결말 미언급"
+  },
+  "stats": {
+    "body_chars_with_space": 2321,
+    "body_chars_no_space": 1831,
+    "body_plus_quote_with_space": 2429,
+    "bold_count": 27,
+    "emoji_count": 21,
+    "tags_count": 30,
+    "photos_count": 22,
+    "videos_count": 1
+  },
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/xmas-daily-pt2-1226/",
+    "commit": null
+  },
+  "office": {
+    "room": "NWyTgcpbO9pi",
+    "messages": [],
+    "result": null
+  }
+}
