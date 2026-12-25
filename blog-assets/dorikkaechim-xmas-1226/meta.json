@@ -1,0 +1,411 @@
+{
+  "slug": "dorikkaechim-xmas-1226",
+  "created_at": "2026-12-26",
+  "owner": "노장원 (@rojangwon44) · 블로그 rgo369 (동백살림러)",
+  "type": "내돈내산 — 도리깨침 크리스마스 에디션 홈파티 (2026-12-24 크리스마스 이브 저녁) · 네이버 블로그 패키지 + 인스타 피드 초안",
+  "event": {
+    "date": "2026-12-24 (목) 크리스마스 이브 저녁",
+    "note": "노장원 님 지시: 일상 1탄=이브, 2탄=크리스마스 당일"
+  },
+  "title": "[내돈내산] 신혼집 크리스마스 이브 홈파티 — 도리깨침 크리스마스 에디션 + 칠레 와인·후식까지",
+  "title_alternatives": [
+    "신혼집 크리스마스 이브 홈파티 — 도리깨침 크리스마스 에디션 + 칠레 와인·후식까지 (내돈내산)"
+  ],
+  "category": "살림·가전",
+  "category_alternatives": [
+    "일상·기록"
+  ],
+  "visibility": "전체공개 · 검색허용",
+  "disclosure": "내돈내산 — 협찬 아님. 스폰서 배너·공정위 문구·지도 없음.",
+  "cover": {
+    "file": "00-cover.png",
+    "size": [
+      1672,
+      941
+    ],
+    "sha256": "199f1dff0fdfb5ddf389943e8cea31b9d6070d9713160ebf9ee046eea1d32a1f",
+    "text_lines": [
+      "도리깨침 크리스마스 에디션",
+      "이브 홈파티",
+      "신혼집 · 칠레 와인 · 후식까지"
+    ],
+    "badge": "내돈내산",
+    "base_illustration": "assets/illust-base-a.png (images --edit 워터컬러 — 12-24 상차림 사진 1000339939 기반)",
+    "rule": "아이보리 리넨 톤 + 오른쪽 일러스트 + 왼쪽 3줄만 (잔글씨·날짜 없음)"
+  },
+  "source": {
+    "photos": "attachments/2026-12-26/ (1000339915~1000339977 중 20장 사용)",
+    "videos": [
+      "1000339943-3345dc184ac24c2693c3dfc1db3f1fdd.mp4",
+      "1000339979-ce7f901e0e074eb9acceaa37a853dc02.mp4"
+    ],
+    "given_by": "노장원 님 (2026-12-26 06:51)",
+    "raw_photo_size": "1536x2048 · 2048x1536, EXIF 없음"
+  },
+  "dedupe": {
+    "near_duplicate_not_used": [
+      "1000339918 ↔ 1000339917 (샐러드 용기 동일 구도 → 917 사용)",
+      "1000339937/1000339947/1000339941/1000339936/100033951 ↔ 1000339938·1000339946 (상차림 구도 중복)",
+      "1000339915 ↔ 1000339920 (라인업 → 920 사용)",
+      "1000339960 ↔ 1000339961 (스튜 → 961 사용)",
+      "1000339970 ↔ 1000339972 (홍시 → 972 사용)",
+      "1000339975 ↔ 1000339977 (군고구마 → 977 사용)"
+    ]
+  },
+  "excluded": [
+    {
+      "file": "1000339934",
+      "reason": "하단에 발(흰 양말·검은 슬리퍼) 노출"
+    },
+    {
+      "file": "1000339948",
+      "reason": "배경 현관에 사람 다리·발 노출"
+    },
+    {
+      "file": "1000339954",
+      "reason": "식탁 위 스마트폰 + 소파에 사람(무릎 추정) 노출"
+    },
+    {
+      "file": "1000339957",
+      "reason": "우상단 배경 사람 손·옷 + 스마트폰 노출"
+    },
+    {
+      "file": "1000339959",
+      "reason": "우상단 스마트폰 화면 + 손 노출"
+    },
+    {
+      "file": "1000339953",
+      "reason": "우상단 스마트폰 노출"
+    },
+    {
+      "file": "1000339962",
+      "reason": "식탁 위 스마트폰 노출"
+    },
+    {
+      "file": "1000339956",
+      "reason": "좌상단 사람 팔(피부) 노출 + 초점 흐림"
+    },
+    {
+      "file": "1000339927(원본)",
+      "reason": "좌상단 손가락 — 사용본은 상단 12% 크롭"
+    },
+    {
+      "file": "video 1000339968",
+      "reason": "잔에 노란색 음료(레드 와인과 불일치) → 와인 섹션 미사용"
+    },
+    {
+      "file": "videos 1000339924·1000339931·1000339942",
+      "reason": "영상은 핵심 2편만 사용"
+    }
+  ],
+  "privacy": {
+    "faces": 0,
+    "order_numbers": 0,
+    "qr": 0,
+    "personal_contacts": 0,
+    "phone_screen": 0,
+    "masked": [],
+    "crop": [
+      "photo-15 상단 12% 크롭 (좌상단 손가락 제거)"
+    ],
+    "exif": "제거 완료"
+  },
+  "photos": [
+    {
+      "no": "01",
+      "file": "photo-01-hero-table.jpg",
+      "src": "1000339939-2d0b26fc036f4ffaa36f637878452926.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "크리스마스 이브 상차림 전체 (무드등·포인세티아·스타우브 꼬꼬떼·산타 돼지)",
+      "edit": "없음",
+      "sha256": "c34e2a4c5c1365c6768fbb74832cb3203acfc5cd6dbcba7dcc23d72c7bd9e368"
+    },
+    {
+      "no": "02",
+      "file": "photo-02-kit-five.jpg",
+      "src": "1000339920-10479b541ea044f58621f9b55153c12b.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "도리깨침 크리스마스 에디션 5종 구성 (용기 라벨)",
+      "edit": "없음",
+      "sha256": "6f2404165abc60bd5ca420942de8e7aa18cf05bbf48e0fa884c7a1845314fdc4"
+    },
+    {
+      "no": "03",
+      "file": "photo-03-salad-pack.jpg",
+      "src": "1000339917-df346e38b73040ec99236f42c956606e.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "크리스마스 샐러드 용기",
+      "edit": "없음",
+      "sha256": "15d0587da8c1ee1110fe89e89b2c692c5b8da199a49139807a32b035ae1cc504"
+    },
+    {
+      "no": "04",
+      "file": "photo-04-pasta-pack.jpg",
+      "src": "1000339916-e2b7a65fe57e48d68ee6047cac948d71.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "스파이시 크림 파스타 소스 파우치 + 리가토니",
+      "edit": "없음",
+      "sha256": "197dccc6fcb91ee1e40f36665004941acbad4370730d06f5c2643b2e456b8040"
+    },
+    {
+      "no": "05",
+      "file": "photo-05-cutlet-pack.jpg",
+      "src": "1000339919-91a41356d2e7412396857ebff468763b.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "폭찹 키트(고기·채소)와 파스타·샐러드·피클",
+      "edit": "없음",
+      "sha256": "6b458072445966061813925ebab705a9c15751acce8ef5bd48caaa36e4344394"
+    },
+    {
+      "no": "06",
+      "file": "photo-06-pork-meat.jpg",
+      "src": "1000339921-b96c39518f704c57acf5dacbff29c85c.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "폭찹용 고기 (후추 밑간)",
+      "edit": "없음",
+      "sha256": "d5c5fa6c33fe2c68a394e40fe1e562b3994a594d09ef85c34d06db3f8b18741f"
+    },
+    {
+      "no": "07",
+      "file": "photo-07-flour-coat.jpg",
+      "src": "1000339922-4a7f047d25754b22a7eea7e1f06ce3e1.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "고기에 밀가루 옷 입히기 (장갑 낀 손)",
+      "edit": "없음",
+      "sha256": "d42f5273dd1b9301b698284edbbd000eadee57d85864e53589acbe1283d92893"
+    },
+    {
+      "no": "08",
+      "file": "photo-08-pan-sear.jpg",
+      "src": "1000339933-cd9169fb24b94f0e9b3b823e1473b610.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "팬에 노릇하게 굽는 중",
+      "edit": "없음",
+      "sha256": "81e09e1ef0ae6816fc1391677e6c44f4062fa6ce17305bd89f21c80fc235d8c6"
+    },
+    {
+      "no": "09",
+      "file": "photo-09-tomato-stew.jpg",
+      "src": "1000339961-885023dd3ac845e7b2b9bfafa14ea0ac.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "소고기 토마토 스튜 완성 (스타우브 꼬꼬떼)",
+      "edit": "없음",
+      "sha256": "af44527e70acf8525cca5a7bcf30ebc29f351b1a1c78b43c1ad749df17c633de"
+    },
+    {
+      "no": "10",
+      "file": "photo-10-pork-cutlet.jpg",
+      "src": "1000339950-4030f3318b164a1181c9384762fc6d58.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "돼지고기 폭찹 완성",
+      "edit": "없음",
+      "sha256": "aefe19fbfce4786c024ab5257e364b38a7b48ec9950807595c47f26ac4497bb0"
+    },
+    {
+      "no": "11",
+      "file": "photo-11-rigatoni.jpg",
+      "src": "1000339955-a79f42713cc14cb4b4348bcae7896b79.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "스파이시 크림 리가토니 클로즈업",
+      "edit": "없음",
+      "sha256": "352fd63bd8aae6bcd268eb71b34cf7aafaedf1c62e1051d0416e61a0b97277ac"
+    },
+    {
+      "no": "12",
+      "file": "photo-12-pasta-plate.jpg",
+      "src": "1000339952-62659a83e8494aca93445c250a80107e.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "파스타 한 접시 (꼬꼬떼·샐러드 배경)",
+      "edit": "없음",
+      "sha256": "d3b4d0491cf76899b11b27df1988db6643f23b1152a515fd6cb12088e064947e"
+    },
+    {
+      "no": "13",
+      "file": "photo-13-table-top.jpg",
+      "src": "1000339938-9642665e71c24e64b0aad3aec6adf1eb.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "상차림 탑다운 (접시·포인세티아·무드등)",
+      "edit": "없음",
+      "sha256": "b0d3c6e7ff7085b4ab703ea325dd59c76bb18c281d8fa31d2da1a93f6d1245a1"
+    },
+    {
+      "no": "14",
+      "file": "photo-14-table-angle.jpg",
+      "src": "1000339946-dbdd204a32044fcb8c1986f2b8aaf8fd.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "상차림 앵글 (무드등·포인세티아)",
+      "edit": "없음",
+      "sha256": "188a13876495b6c7b053b1fa2091028531438241f5513f5137999e0588b7a853"
+    },
+    {
+      "no": "15",
+      "file": "photo-15-salad-bowl.jpg",
+      "src": "1000339927-bef0c80e66844022830e25429aeece7f.jpg",
+      "size": [
+        1022,
+        1200
+      ],
+      "desc": "크리스마스 샐러드 완성",
+      "edit": "좌상단 손가락 제거 — 상단 12% 크롭",
+      "sha256": "c5e742a8d51ba76760b0a6139d380472c1eccb4879d3550cebcd864a2748c356"
+    },
+    {
+      "no": "16",
+      "file": "photo-16-wine.jpg",
+      "src": "1000339965-2e690a2fad364a4b83d626aa554a4ce1.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "LUIS FELIPE EDWARDS Reserva Cabernet Sauvignon 2023",
+      "edit": "없음",
+      "sha256": "32607cbe22dd0591e4cbe498e2bf2c5c178cfd8b3917e5763dadfa2a566b85db"
+    },
+    {
+      "no": "17",
+      "file": "photo-17-dessert-table.jpg",
+      "src": "1000339971-ac395b9f429447bda0cc6ce2276193f3.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "후식 세팅 (홍시·머그 2개·포인세티아)",
+      "edit": "없음",
+      "sha256": "45f5a1314b2d9b6869d5fb10d01a9c8d97baf21ff2db6b3f0e8fc966191be36b"
+    },
+    {
+      "no": "18",
+      "file": "photo-18-persimmon.jpg",
+      "src": "1000339972-a58a7929b4fc48d6bf882286289765df.jpg",
+      "size": [
+        1200,
+        900
+      ],
+      "desc": "홍시",
+      "edit": "없음",
+      "sha256": "d0f85bec4cc6a12e9eaeff8c65ba51b140aae90e491d03132d9657301bb5ec92"
+    },
+    {
+      "no": "19",
+      "file": "photo-19-sweet-potato.jpg",
+      "src": "1000339976-3b5789cd8f174eeab4d80973ad57f510.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "군고구마 (반으로 갈라 든 모습 — 손)",
+      "edit": "없음",
+      "sha256": "8cff9fcf4e48877b05ce9ae4b3b1f347c3c6684aca0c8ed5a0255d0798c1121b"
+    },
+    {
+      "no": "20",
+      "file": "photo-20-sweet-potato-close.jpg",
+      "src": "1000339977-66cc05647ba3462eae4f561d169b0f37.jpg",
+      "size": [
+        900,
+        1200
+      ],
+      "desc": "군고구마 단면 클로즈업",
+      "edit": "없음",
+      "sha256": "4ef4ae4d25b8d66a2f487631b95b5b701aa42b3c22f609f2c7711d39b3fa5776"
+    }
+  ],
+  "videos": [
+    {
+      "no": "01",
+      "file": "video/video-01-table-pot.mp4",
+      "src": "1000339943-3345dc184ac24c2693c3dfc1db3f1fdd.mp4",
+      "duration_s": 10.3,
+      "size": [
+        720,
+        1280
+      ],
+      "orientation": "세로 (원본 회전 -90 자동 보정)",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 2770926,
+      "desc": "상차림 팬 → 스타우브 꼬꼬떼 뚜껑 열기 — [사진 14] 아래",
+      "sha256": "6b0a44dd3cf92a75ca9911c10ad20506e910ea6a8daa3559906dd9a8a511dfca"
+    },
+    {
+      "no": "02",
+      "file": "video/video-02-honey-potato.mp4",
+      "src": "1000339979-ce7f901e0e074eb9acceaa37a853dc02.mp4",
+      "duration_s": 5.5,
+      "size": [
+        720,
+        1280
+      ],
+      "orientation": "세로 (원본 회전 -90 자동 보정)",
+      "codec": "H.264 30fps 무음 faststart",
+      "bytes": 993888,
+      "desc": "군고구마에 꿀 내리기 — [사진 19] 아래 ([사진 20] 위)",
+      "sha256": "9c0a9818cbc6307b110d4dd74b11d19fa21616eb65f8e791054b6f973511f13f"
+    }
+  ],
+  "facts": {
+    "kit": "도리깨침 크리스마스 에디션 5종 (라벨 확인): 소고기 토마토 스튜 · 스파이시 크림 파스타 · 폭찹 · 크리스마스 샐러드 · 모듬피클",
+    "wine": "LUIS FELIPE EDWARDS Reserva Cabernet Sauvignon 2023 · D.O. Valle de Colchagua (칠레) · Alistair Cooper MW 90점 스티커",
+    "dessert": "홍시 · 군고구마(꿀) · 머그잔 2개",
+    "setting": "포인세티아 · 산타 모자 돼지 인형 · 무드등 · 스타우브 꼬꼬떼",
+    "price": "미확인 — 본문 미기재",
+    "links": [
+      "https://blog.naver.com/rgo369/224511081870",
+      "https://blog.naver.com/rgo369/224482979798"
+    ]
+  },
+  "stats": {
+    "body_chars_with_space": 2347,
+    "body_chars_no_space": 1791,
+    "bold_count": 12,
+    "tags_count": 30,
+    "photos_count": 20,
+    "videos_count": 2
+  },
+  "separate_outputs": {
+    "insta_caption": "insta-caption.txt (초안 — 직접 게시 금지)"
+  },
+  "github": {},
+  "office": {}
+}
