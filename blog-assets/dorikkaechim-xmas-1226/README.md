@@ -67,4 +67,14 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/dorikkaechim-xmas-1226/`
-- 커밋·raw 검증·오피스 메시지 ID: `meta.json`의 `github`·`office` 항목 (아래에 갱신)
+- 커밋: `06a0026749edf3d297afa480bc27071c13c6e87b` (short `06a0026`) — 1차 `8fe301e` 뒤 마커에 파일명을 추가한 커밋
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/06a0026749edf3d297afa480bc27071c13c6e87b/blog-assets/dorikkaechim-xmas-1226/`
+- raw 검증: **36/36 HTTP 200 + sha256 일치** (`_raw_verify.txt`)
+- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) **`@본능`에게 한 지시문 11건 연속 전송** (2026-12-26):
+  - `#1274` 1/11 메인 발행 요청
+  - `#1276` `#1278` `#1280` `#1282` `#1283` 2/11~6/11 원고 전문 5건
+  - `#1284` `#1285` `#1286` 7/11~9/11 사진 20장 URL 3건
+  - `#1287` 10/11 동영상 2편 URL
+  - `#1288` 11/11 해시태그 30개 + 체크리스트
+- 메인에서 `#1290`으로 @본능에게 순서 정리(1탄=도리깨침 → 2탄=크리스마스 당일) 전달됨
+- 전송 스크립트 `send_office.py` (`User-Agent: PickleMailboxCheck/1.0`, 응답 `ok:true` 확인)

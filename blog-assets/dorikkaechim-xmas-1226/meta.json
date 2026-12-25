@@ -406,6 +406,70 @@
   "separate_outputs": {
     "insta_caption": "insta-caption.txt (초안 — 직접 게시 금지)"
   },
-  "github": {},
-  "office": {}
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/dorikkaechim-xmas-1226/",
+    "commit": "06a0026749edf3d297afa480bc27071c13c6e87b",
+    "commit_short": "06a0026",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/06a0026749edf3d297afa480bc27071c13c6e87b/blog-assets/dorikkaechim-xmas-1226/",
+    "verified": "raw 36/36 HTTP 200 + sha256 일치 (commit 06a0026)",
+    "commits": [
+      "8fe301e13b3bf9942946d269c530347873b88f31 (1차 — post.md 마커에 파일명 없음)",
+      "06a0026749edf3d297afa480bc27071c13c6e87b (2차 — [사진 NN] 마커에 파일명 추가, 오피스 메시지가 가리키는 커밋)"
+    ]
+  },
+  "office": {
+    "room": "NWyTgcpbO9pi",
+    "room_name": "내 비서들",
+    "to": "@본능",
+    "sent_at": "2026-12-26",
+    "result": "ok:true 11건 (한 지시문 1/11~11/11 연속 · M4에서 429 1회 후 재시도 성공)",
+    "messages": [
+      {
+        "id": 1274,
+        "part": "1/11 메인 발행 요청"
+      },
+      {
+        "id": 1276,
+        "part": "2/11 원고 전문 1/5"
+      },
+      {
+        "id": 1278,
+        "part": "3/11 원고 전문 2/5"
+      },
+      {
+        "id": 1280,
+        "part": "4/11 원고 전문 3/5"
+      },
+      {
+        "id": 1282,
+        "part": "5/11 원고 전문 4/5"
+      },
+      {
+        "id": 1283,
+        "part": "6/11 원고 전문 5/5"
+      },
+      {
+        "id": 1284,
+        "part": "7/11 사진 01~07"
+      },
+      {
+        "id": 1285,
+        "part": "8/11 사진 08~14"
+      },
+      {
+        "id": 1286,
+        "part": "9/11 사진 15~20"
+      },
+      {
+        "id": 1287,
+        "part": "10/11 동영상 2편"
+      },
+      {
+        "id": 1288,
+        "part": "11/11 해시태그 30개 + 체크리스트"
+      }
+    ],
+    "note": "메인에서 @본능에게 #1290으로 순서 정리 전달(1탄=도리깨침 먼저 → 2탄 다음). #1274~#1288이 이 패키지."
+  }
 }
