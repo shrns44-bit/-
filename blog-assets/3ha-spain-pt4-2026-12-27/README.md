@@ -46,4 +46,5 @@
 - 저장소 `shrns44-bit/-` → `blog-assets/3ha-spain-pt4-2026-12-27/`
 - 커밋: `f98e5bf79c68fef076631e070f2e1f3edfd0f046`
 - raw base: `https://raw.githubusercontent.com/shrns44-bit/-/f98e5bf79c68fef076631e070f2e1f3edfd0f046/blog-assets/3ha-spain-pt4-2026-12-27/`
-- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **PENDING** (헤더에 `1탄 → 2탄 → 3탄 발행 확인 후 4탄 발행` 명시)
+- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **#1376~#1382 (7건)** — 헤더 #1376에 `1탄 → 2탄 → 3탄 발행 확인 후 4탄 발행` 명시
+  - #1376 헤더 · #1377~#1380 원고 전문 4건 · #1381 이미지 4장 URL · #1382 해시태그 30개 + 체크리스트

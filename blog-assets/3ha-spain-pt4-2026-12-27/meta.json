@@ -51,12 +51,12 @@
   "created_at": "2026-12-27T06:30:00+09:00",
   "github_commit": "f98e5bf79c68fef076631e070f2e1f3edfd0f046",
   "github_raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/f98e5bf79c68fef076631e070f2e1f3edfd0f046/blog-assets/3ha-spain-pt4-2026-12-27/",
-  "office_message_ids": [],
+  "office_message_ids": [1376, 1377, 1378, 1379, 1380, 1381, 1382],
   "office_message_parts": {
-    "header": "발행 요청 헤더 (1탄→2탄→3탄 확인 후 4탄 발행 명시)",
-    "chunks": "원고 전문 4건",
-    "images": "이미지 4장 URL",
-    "tags": "해시태그 30개 + 체크리스트"
+    "1376": "발행 요청 헤더 (1탄→2탄→3탄 확인 후 4탄 발행 명시)",
+    "1377-1380": "원고 전문 4건",
+    "1381": "이미지 4장 URL",
+    "1382": "해시태그 30개 + 체크리스트"
   },
   "sources": {
     "weather": "AEMET standard climate values 1981-2010 (Madrid Retiro 3195, Sevilla Aeropuerto 5783, Granada Base Aérea 5514, Málaga aeropuerto, Barcelona aeropuerto 0076)",
