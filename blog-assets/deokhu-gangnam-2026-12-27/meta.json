@@ -423,8 +423,8 @@
     "place": "덕후선생 강남 (서울 강남구 테헤란로 134, 포스코타워 역삼 지하 1층)"
   },
   "stats": {
-    "body_chars_with_space": 3237,
-    "body_chars_no_space": 2514,
+    "body_chars_with_space": 3255,
+    "body_chars_no_space": 2526,
     "bold_count": 34,
     "tags_count": 30,
     "photos_count": 22
@@ -478,6 +478,12 @@
     "#강남중국집",
     "#서울맛집"
   ],
-  "github": {},
+  "github": {
+    "repo": "shrns44-bit/-",
+    "path": "blog-assets/deokhu-gangnam-2026-12-27/",
+    "commit_1": "265a465e1c0b8c2c8c1dfd475a4815950c5094f2",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/deokhu-gangnam-2026-12-27/",
+    "verified": "raw 36/36 HTTP 200 + sha256 일치"
+  },
   "office": {}
 }
