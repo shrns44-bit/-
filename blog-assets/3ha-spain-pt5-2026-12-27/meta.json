@@ -1,0 +1,54 @@
+{
+  "slug": "3ha-spain-pt5-2026-12-27",
+  "title": "[스페인 여행 준비 5탄] 스페인 5개 도시 맛집·타파스·카페 총정리 — 브레이크타임 & 주문 팁 (내돈내산)",
+  "series": "스페인 여행 준비 5탄 (시리즈 마지막 · 1→2→3→4→5 순서 발행)",
+  "purpose": "세시간전 [12월 프로모션] 산타이즈커밍 (464) 제출용 · 2026-12-27 23:59 마감",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·기록 (없으면 살림·가전)",
+  "visibility": "전체공개 · 검색허용",
+  "type": "내돈내산 여행 준비 정보 · 상단 세시간전 파트너스 대가성 문구 필수",
+  "cover": "thumbnail.png (1672x941)",
+  "body_images": [
+    {
+      "marker": "[이미지 01]",
+      "file": "images/info-01-city-dishes.png",
+      "desc": "5개 도시 대표 메뉴 한눈에 보기 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 02]",
+      "file": "images/info-02-tapas-meal-times.png",
+      "desc": "스페인 식사 시간대·브레이크타임 & 세비야 vs 그라나다 타파스 문화 비교 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 03]",
+      "file": "images/info-03-ordering-tips.png",
+      "desc": "식당 주문·결제·예약 실전 팁 — 바 vs 테이블·영수증 확인·스페인어 주문 표현 (1080x1350)"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "url": "https://3ha.in/r/954585",
+      "anchor": "▶ 마이리얼트립에서 스페인 미식 투어·타파스 투어 둘러보기",
+      "program": "마이리얼트립"
+    },
+    {
+      "url": "https://3ha.in/r/954574",
+      "anchor": "▶ 아고다에서 스페인 5개 도시 숙소 가격 비교해 보기",
+      "program": "아고다"
+    }
+  ],
+  "excluded_links": [
+    "https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"
+  ],
+  "disclosure": "이 포스팅은 세시간전 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "tags_count": 30,
+  "bold_count": 33,
+  "body_chars_with_space": 3973,
+  "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
+  "publish_order_note": "1~4탄 발행 확인 후 마지막 5탄 발행 (1탄 → 2탄 → 3탄 → 4탄 → 5탄)",
+  "github_dest": "blog-assets/3ha-spain-pt5-2026-12-27",
+  "created_at": "2026-12-27T06:20:00+09:00",
+  "github_commit": "",
+  "github_raw_base": "",
+  "office_message_ids": []
+}
