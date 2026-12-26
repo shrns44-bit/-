@@ -1,0 +1,57 @@
+{
+  "slug": "3ha-spain-pt2-2026-12-27",
+  "title": "[스페인 여행 준비 2탄] 렌페 열차·ALSA 버스·부엘링 국내선 수하물·체크인 총정리 (내돈내산)",
+  "series": "스페인 여행 준비 2탄",
+  "series_order": "1탄 → 2탄 → 3탄 → 4탄 → 5탄 (1탄 발행 확인 후 2탄 발행, 3탄은 2탄 다음)",
+  "purpose": "세시간전 [12월 프로모션] 산타이즈커밍 (464) 제출용 · 2026-12-27 23:59 마감",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·기록 (없으면 살림·가전)",
+  "visibility": "전체공개 · 검색허용",
+  "type": "내돈내산 여행 준비 정보 · 상단 세시간전 파트너스 대가성 문구 필수",
+  "cover": "thumbnail.png (1672x941)",
+  "body_images": [
+    {
+      "marker": "[이미지 01]",
+      "file": "images/info-01-intercity-routes.png",
+      "desc": "4구간 이동 요약표 — 교통수단·소요시간·예약 시기·체크포인트 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 02]",
+      "file": "images/info-02-baggage-rules.png",
+      "desc": "렌페·ALSA·부엘링 국내선 수하물·사이즈 비교표 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 03]",
+      "file": "images/info-03-boarding-checklist.png",
+      "desc": "탑승 전 필수 체크 — 여권 실물·X-ray·탑승구 마감·온라인 체크인 오픈 시각 (1080x1350)"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "url": "https://3ha.in/r/954585",
+      "anchor": "▶ 마이리얼트립에서 스페인 국내선 항공·공항 이동 둘러보기",
+      "program": "마이리얼트립",
+      "role": "본문 메인"
+    },
+    {
+      "url": "https://3ha.in/r/954574",
+      "anchor": "▶ 아고다에서 세비야·말라가 숙소 가격 비교해 보기",
+      "program": "아고다",
+      "role": "보조"
+    }
+  ],
+  "excluded_links": [
+    "https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"
+  ],
+  "disclosure": "이 포스팅은 세시간전 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "tags_count": 30,
+  "bold_count": 45,
+  "body_chars_with_space": 3442,
+  "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
+  "github_dest": "blog-assets/3ha-spain-pt2-2026-12-27",
+  "created_at": "2026-12-27T06:30:00+09:00",
+  "github_commit": "",
+  "github_raw_base": "",
+  "office_message_ids": [],
+  "office_message_parts": {}
+}
