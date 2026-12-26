@@ -69,6 +69,12 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/deokhu-gangnam-2026-12-27/`
-- 패키지 1차 커밋: `265a465e1c0b8c2c8c1dfd475a4815950c5094f2` (short `265a465`) — 36개 파일 · raw 36/36 HTTP 200 + sha256 일치 (`_raw_verify.txt`)
-- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/265a465e1c0b8c2c8c1dfd475a4815950c5094f2/blog-assets/deokhu-gangnam-2026-12-27/`
-- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능`에게 발행 요청 전송: (전송 후 기록)
+- 패키지 커밋: `43edb8874a19bccc03c001ed74565ff1f129bb64` (short `43edb88`) — 36개 파일 · raw 36/36 HTTP 200 + sha256 일치 (`_raw_verify.txt`)
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/43edb8874a19bccc03c001ed74565ff1f129bb64/blog-assets/deokhu-gangnam-2026-12-27/`
+- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) **`@본능`에게 한 지시문 13건 연속 전송** (2026-12-27):
+  - `#1355` 1/13 메인 발행 요청
+  - `#1356`~`#1362` 2/13~8/13 원고 전문 7건
+  - `#1363`~`#1366` 9/13~12/13 사진 22장 URL 4건 (`01~06` · `07~12` · `13~17` · `18~22`)
+  - `#1367` 13/13 해시태그 30개 + 발행 체크리스트
+- 전송 스크립트 `send_office.py` (`User-Agent: curl/8.5.0`, `#1361`에서 429 1회 후 재시도 성공)
+- **발행 후 공개 글 URL 회신 요청** — 회신 오면 메인이 라이브 검수 → `@db_salim99un` 인스타 인증 이벤트 응모(`#덕후선생강남 @generous_duckoo`)로 이어 진행

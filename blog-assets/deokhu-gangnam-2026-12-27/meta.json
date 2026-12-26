@@ -481,9 +481,74 @@
   "github": {
     "repo": "shrns44-bit/-",
     "path": "blog-assets/deokhu-gangnam-2026-12-27/",
-    "commit_1": "265a465e1c0b8c2c8c1dfd475a4815950c5094f2",
-    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/deokhu-gangnam-2026-12-27/",
-    "verified": "raw 36/36 HTTP 200 + sha256 일치"
+    "commit": "43edb8874a19bccc03c001ed74565ff1f129bb64",
+    "commit_short": "43edb88",
+    "raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/43edb8874a19bccc03c001ed74565ff1f129bb64/blog-assets/deokhu-gangnam-2026-12-27/",
+    "verified": "raw 36/36 HTTP 200 + sha256 일치 (commit 43edb88)",
+    "commits": [
+      "265a465e1c0b8c2c8c1dfd475a4815950c5094f2 (1차 패키지)",
+      "43edb8874a19bccc03c001ed74565ff1f129bb64 (2차 — post 문구 수정·README·meta 갱신; 오피스 지시문 raw base)"
+    ]
   },
-  "office": {}
+  "office": {
+    "room": "NWyTgcpbO9pi",
+    "room_name": "내 비서들",
+    "to": "@본능",
+    "sent_at": "2026-12-27",
+    "result": "ok:true 13건 (#1361 429 1회 후 재시도 성공)",
+    "messages": [
+      {
+        "id": 1355,
+        "part": "1/13 메인 발행 요청"
+      },
+      {
+        "id": 1356,
+        "part": "2/13 원고 전문 1/7"
+      },
+      {
+        "id": 1357,
+        "part": "3/13 원고 전문 2/7"
+      },
+      {
+        "id": 1358,
+        "part": "4/13 원고 전문 3/7"
+      },
+      {
+        "id": 1359,
+        "part": "5/13 원고 전문 4/7"
+      },
+      {
+        "id": 1360,
+        "part": "6/13 원고 전문 5/7"
+      },
+      {
+        "id": 1361,
+        "part": "7/13 원고 전문 6/7"
+      },
+      {
+        "id": 1362,
+        "part": "8/13 원고 전문 7/7"
+      },
+      {
+        "id": 1363,
+        "part": "9/13 사진 01~06"
+      },
+      {
+        "id": 1364,
+        "part": "10/13 사진 07~12"
+      },
+      {
+        "id": 1365,
+        "part": "11/13 사진 13~17"
+      },
+      {
+        "id": 1366,
+        "part": "12/13 사진 18~22"
+      },
+      {
+        "id": 1367,
+        "part": "13/13 해시태그 30개 + 체크리스트"
+      }
+    ]
+  }
 }
