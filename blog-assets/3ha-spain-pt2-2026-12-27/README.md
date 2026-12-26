@@ -57,6 +57,6 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/3ha-spain-pt2-2026-12-27/`
-- 커밋: `(PUSH 후 채움)`
-- raw base: `(PUSH 후 채움)`
-- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **#(SEND 후 채움)**
+- 커밋: `2114a80d94af3366af2fac618ec2c55de2838759`
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/2114a80d94af3366af2fac618ec2c55de2838759/blog-assets/3ha-spain-pt2-2026-12-27/`
+- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **#1369~#1375** (7건): #1369 헤더(발행 순서 고정 포함) · #1370~#1373 원고 전문 4건 · #1374 이미지 4장 URL · #1375 해시태그 30개 + 체크리스트

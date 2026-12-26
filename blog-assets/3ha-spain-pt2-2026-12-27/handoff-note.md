@@ -19,6 +19,6 @@
 - **1탄 발행 확인 후 2탄 발행, 3탄은 2탄 다음** (스페인 시리즈 1 → 2 → 3 → 4 → 5 순서 고정)
 
 ## 발행 요청
-- 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 **#(SEND 후 채움)**
-- GitHub 커밋 `(PUSH 후 채움)`
-- GitHub raw base: `(PUSH 후 채움)`
+- 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 **#1369~#1375 (7건)** — #1369 헤더에 「1탄 발행 확인 후 2탄 발행, 3탄은 2탄 다음」 명시
+- GitHub 커밋 `2114a80d94af3366af2fac618ec2c55de2838759`
+- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/2114a80d94af3366af2fac618ec2c55de2838759/blog-assets/3ha-spain-pt2-2026-12-27/`

@@ -50,8 +50,21 @@
   "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
   "github_dest": "blog-assets/3ha-spain-pt2-2026-12-27",
   "created_at": "2026-12-27T06:30:00+09:00",
-  "github_commit": "",
-  "github_raw_base": "",
-  "office_message_ids": [],
-  "office_message_parts": {}
+  "github_commit": "2114a80d94af3366af2fac618ec2c55de2838759",
+  "github_raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/2114a80d94af3366af2fac618ec2c55de2838759/blog-assets/3ha-spain-pt2-2026-12-27/",
+  "office_message_ids": [
+    1369,
+    1370,
+    1371,
+    1372,
+    1373,
+    1374,
+    1375
+  ],
+  "office_message_parts": {
+    "1369": "발행 요청 헤더 (발행 순서 고정: 1탄 발행 확인 후 2탄 발행, 3탄은 2탄 다음 포함)",
+    "1370-1373": "원고 전문 4건",
+    "1374": "이미지 4장 URL",
+    "1375": "해시태그 30개 + 체크리스트"
+  }
 }
