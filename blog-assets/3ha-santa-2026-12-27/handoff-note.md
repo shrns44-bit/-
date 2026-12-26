@@ -16,5 +16,7 @@
 - 유심사 `939835` 미사용
 
 ## 발행 요청
-- 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 — 메시지 ID: (송신 후 기록)
-- GitHub raw: (푸시 후 기록)
+- 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 **#1341~#1347** (7건, 2026-12-27 05:5x KST)
+  - #1341 발행 요청 헤더 · #1342~#1345 원고 전문 4건 · #1346 이미지 5장 URL · #1347 해시태그 30개 + 체크리스트
+- GitHub 커밋 `40ec94382f50ab740ca4fffe0b15cbc797652338`
+- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/40ec94382f50ab740ca4fffe0b15cbc797652338/blog-assets/3ha-santa-2026-12-27/`

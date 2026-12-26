@@ -9,21 +9,64 @@
   "type": "내돈내산 여행 준비 정보 · 상단 세시간전 파트너스 대가성 문구 필수",
   "cover": "thumbnail.png (1672x941)",
   "body_images": [
-    {"marker": "[이미지 01]", "file": "images/info-01-ticket-price.png", "desc": "세비야 입장권 정가 비교 (1080x1350)"},
-    {"marker": "[이미지 02]", "file": "images/info-02-sevilla-night-timeline.png", "desc": "1/23 세비야 밤 야경 타임라인 (1080x1350)"},
-    {"marker": "[이미지 03]", "file": "images/info-03-passport-check.png", "desc": "여권 실물 필수/권장 체크 (1080x1350)"},
-    {"marker": "[이미지 04]", "file": "images/info-04-dress-rules.png", "desc": "복장·반입·시간 체크 (1080x1350)"}
+    {
+      "marker": "[이미지 01]",
+      "file": "images/info-01-ticket-price.png",
+      "desc": "세비야 입장권 정가 비교 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 02]",
+      "file": "images/info-02-sevilla-night-timeline.png",
+      "desc": "1/23 세비야 밤 야경 타임라인 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 03]",
+      "file": "images/info-03-passport-check.png",
+      "desc": "여권 실물 필수/권장 체크 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 04]",
+      "file": "images/info-04-dress-rules.png",
+      "desc": "복장·반입·시간 체크 (1080x1350)"
+    }
   ],
   "affiliate_links": [
-    {"url": "https://3ha.in/r/954585", "anchor": "▶ 마이리얼트립에서 스페인 투어·입장권 둘러보기", "program": "마이리얼트립"},
-    {"url": "https://3ha.in/r/954574", "anchor": "▶ 9박 숙소는 아고다에서 도시별로 비교해 보기", "program": "아고다"}
+    {
+      "url": "https://3ha.in/r/954585",
+      "anchor": "▶ 마이리얼트립에서 스페인 투어·입장권 둘러보기",
+      "program": "마이리얼트립"
+    },
+    {
+      "url": "https://3ha.in/r/954574",
+      "anchor": "▶ 9박 숙소는 아고다에서 도시별로 비교해 보기",
+      "program": "아고다"
+    }
   ],
-  "excluded_links": ["https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"],
+  "excluded_links": [
+    "https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"
+  ],
   "disclosure": "이 포스팅은 세시간전 파트너스 활동의 일환으로, 링크를 통해 예약·구매 시 일정액의 수수료를 제공받을 수 있습니다.",
   "tags_count": 30,
   "bold_count": 17,
   "body_chars_with_space": 3210,
   "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
   "github_dest": "blog-assets/3ha-santa-2026-12-27",
-  "created_at": "2026-12-27T05:45:00+09:00"
+  "created_at": "2026-12-27T05:45:00+09:00",
+  "github_commit": "40ec94382f50ab740ca4fffe0b15cbc797652338",
+  "github_raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/40ec94382f50ab740ca4fffe0b15cbc797652338/blog-assets/3ha-santa-2026-12-27/",
+  "office_message_ids": [
+    1341,
+    1342,
+    1343,
+    1344,
+    1345,
+    1346,
+    1347
+  ],
+  "office_message_parts": {
+    "1341": "발행 요청 헤더",
+    "1342-1345": "원고 전문 4건",
+    "1346": "이미지 5장 URL",
+    "1347": "해시태그 30개 + 체크리스트"
+  }
 }
