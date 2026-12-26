@@ -1,0 +1,29 @@
+{
+  "slug": "3ha-santa-2026-12-27",
+  "title": "[스페인 여행 준비 3탄] 스페인 9박 10일 자유여행 체크리스트 — 세비야 야경·입장권·여권·복장 꼭 챙길 것 (내돈내산)",
+  "series": "스페인 여행 준비 3탄",
+  "purpose": "세시간전 [12월 프로모션] 산타이즈커밍 (464) 제출용 · 2026-12-27 23:59 마감",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·기록 (없으면 살림·가전)",
+  "visibility": "전체공개 · 검색허용",
+  "type": "내돈내산 여행 준비 정보 · 상단 세시간전 파트너스 대가성 문구 필수",
+  "cover": "thumbnail.png (1672x941)",
+  "body_images": [
+    {"marker": "[이미지 01]", "file": "images/info-01-ticket-price.png", "desc": "세비야 입장권 정가 비교 (1080x1350)"},
+    {"marker": "[이미지 02]", "file": "images/info-02-sevilla-night-timeline.png", "desc": "1/23 세비야 밤 야경 타임라인 (1080x1350)"},
+    {"marker": "[이미지 03]", "file": "images/info-03-passport-check.png", "desc": "여권 실물 필수/권장 체크 (1080x1350)"},
+    {"marker": "[이미지 04]", "file": "images/info-04-dress-rules.png", "desc": "복장·반입·시간 체크 (1080x1350)"}
+  ],
+  "affiliate_links": [
+    {"url": "https://3ha.in/r/954585", "anchor": "▶ 마이리얼트립에서 스페인 투어·입장권 둘러보기", "program": "마이리얼트립"},
+    {"url": "https://3ha.in/r/954574", "anchor": "▶ 9박 숙소는 아고다에서 도시별로 비교해 보기", "program": "아고다"}
+  ],
+  "excluded_links": ["https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"],
+  "disclosure": "이 포스팅은 세시간전 파트너스 활동의 일환으로, 링크를 통해 예약·구매 시 일정액의 수수료를 제공받을 수 있습니다.",
+  "tags_count": 30,
+  "bold_count": 17,
+  "body_chars_with_space": 3210,
+  "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
+  "github_dest": "blog-assets/3ha-santa-2026-12-27",
+  "created_at": "2026-12-27T05:45:00+09:00"
+}
