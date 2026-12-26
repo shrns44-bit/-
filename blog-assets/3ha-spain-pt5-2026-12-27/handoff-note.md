@@ -18,8 +18,8 @@
 ## 발행 요청
 - 발행 순서 필독: **1탄 → 2탄 → 3탄 → 4탄 → 5탄**, **1~4탄 발행 확인 후 마지막 5탄 발행** (헤더·체크리스트에 명시)
 - 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 — 메시지 ID는 `meta.json`
-- GitHub 커밋 `{COMMIT}`
-- GitHub raw base: `{RAW}`
+- GitHub 커밋: 1차 `41dcf53ba9ac373e749146ad53075112cf6b3c44` (오피스 메시지 raw base) → 서식·문서 갱신 `15170d0c066e26cba180b53dc5789da8ada7e035`
+- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/41dcf53ba9ac373e749146ad53075112cf6b3c44/blog-assets/3ha-spain-pt5-2026-12-27/`
 
 ## 발행 서식 규칙 (2026-12-27 06:20 지시 → 06:21 정정 — 5탄에도 적용)
 1. **짧은 줄바꿈** (모바일 가독성 · **정렬은 왼쪽 기본 그대로 — 가운데 정렬은 안 함**)
