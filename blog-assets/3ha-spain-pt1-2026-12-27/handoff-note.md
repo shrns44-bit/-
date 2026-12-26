@@ -16,6 +16,6 @@
 - 유심사 `939835` 미사용
 
 ## 발행 요청
-- 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 **__MSG_IDS__**
-- GitHub 커밋 `__COMMIT__`
-- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3ha-spain-pt1-2026-12-27/`
+- 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 **#1348~#1354 (7건)**
+- GitHub 커밋 `38c12591725e6527260e5f7ad9f89179288bd200`
+- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/38c12591725e6527260e5f7ad9f89179288bd200/blog-assets/3ha-spain-pt1-2026-12-27/`

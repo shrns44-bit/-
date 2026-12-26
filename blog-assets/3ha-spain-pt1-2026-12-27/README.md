@@ -41,6 +41,6 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/3ha-spain-pt1-2026-12-27/`
-- 커밋: `__COMMIT__`
-- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3ha-spain-pt1-2026-12-27/`
-- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **__MSG_IDS__**
+- 커밋: `38c12591725e6527260e5f7ad9f89179288bd200`
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/38c12591725e6527260e5f7ad9f89179288bd200/blog-assets/3ha-spain-pt1-2026-12-27/`
+- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **#1348~#1354 (7건)**
