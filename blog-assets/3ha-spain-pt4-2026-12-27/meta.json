@@ -1,0 +1,82 @@
+{
+  "slug": "3ha-spain-pt4-2026-12-27",
+  "title": "[스페인 여행 준비 4탄] 1월 겨울 스페인 준비물 총정리 — 옷차림·도난방지·보조배터리·패킹 체크 (내돈내산)",
+  "series": "스페인 여행 준비 4탄",
+  "purpose": "세시간전 [12월 프로모션] 산타이즈커밍 (464) 제출용 · 2026-12-27 23:59 마감",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·기록 (없으면 살림·가전)",
+  "visibility": "전체공개 · 검색허용",
+  "type": "내돈내산 여행 준비 정보 · 상단 세시간전 파트너스 대가성 문구 필수",
+  "publish_order_rule": "스페인 여행 준비 시리즈는 1탄 → 2탄 → 3탄 → 4탄 → 5탄 순서대로 발행 · 1탄 → 2탄 → 3탄 발행 확인 후 4탄 발행",
+  "cover": "thumbnail.png (1672x941)",
+  "body_images": [
+    {
+      "marker": "[이미지 01]",
+      "file": "images/info-01-winter-packing.png",
+      "desc": "도시별 1월 날씨 & 옷차림 가이드 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 02]",
+      "file": "images/info-02-anti-theft-power.png",
+      "desc": "도난방지 5원칙 + 보조배터리 기내 반입 규정 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 03]",
+      "file": "images/info-03-bag-checklist.png",
+      "desc": "가방별(기내/서브백/위탁) 출국 전 체크리스트 (1080x1350)"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "url": "https://3ha.in/r/954574",
+      "anchor": "▶ 아고다에서 스페인 5개 도시 숙소 가격 비교해 보기",
+      "program": "아고다"
+    },
+    {
+      "url": "https://3ha.in/r/954585",
+      "anchor": "▶ 마이리얼트립에서 스페인 투어·입장권 미리 보기",
+      "program": "마이리얼트립"
+    }
+  ],
+  "excluded_links": [
+    "https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"
+  ],
+  "disclosure": "이 포스팅은 세시간전 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "tags_count": 30,
+  "bold_count": 58,
+  "body_chars_with_space": 3701,
+  "article_chars_with_space": 3910,
+  "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
+  "github_dest": "blog-assets/3ha-spain-pt4-2026-12-27",
+  "created_at": "2026-12-27T06:30:00+09:00",
+  "github_commit": null,
+  "github_raw_base": null,
+  "office_message_ids": [],
+  "office_message_parts": {
+    "header": "발행 요청 헤더 (1탄→2탄→3탄 확인 후 4탄 발행 명시)",
+    "chunks": "원고 전문 4건",
+    "images": "이미지 4장 URL",
+    "tags": "해시태그 30개 + 체크리스트"
+  },
+  "sources": {
+    "weather": "AEMET standard climate values 1981-2010 (Madrid Retiro 3195, Sevilla Aeropuerto 5783, Granada Base Aérea 5514, Málaga aeropuerto, Barcelona aeropuerto 0076)",
+    "power_bank": [
+      "국토교통부 보도자료 2026-04-08 (2026-04-20 시행: 1인 2개·160Wh 이하·기내 사용/충전 금지)",
+      "ICAO Doc 9284 Addendum No.1 2026-03-27 (power banks max 2 per person, not recharged onboard, carry-on only)",
+      "대한항공 뉴스룸 2026-01-23 (한진그룹 5개사 2026-01-26부터 기내 보조배터리 사용 전면 금지)",
+      "항공보안365 리튬배터리 반입기준 (시행일 2026-04-20)"
+    ],
+    "plug": "IEC World Plugs / electricalsafetyfirst.org.uk Spain (Type C/F, 230V 50Hz)",
+    "cabin_bag": "대한항공 국제선 일반석 기내 수하물 기준 (55×40×20cm, 개인 소지품 40×30×15cm, 합계 10kg)",
+    "theft": [
+      "외교부 해외안전여행 스페인 안내 (주바르셀로나 총영사관 유의 지역)",
+      "주바르셀로나 총영사관 바르셀로나 지하철 이용 시 주의사항 (2025-07-08)",
+      "GOV.UK Spain safety and security (2026-12-18 갱신)"
+    ],
+    "photography": [
+      "Sagrada Família Rules and Regulations (tripod prohibited; photo/video equipment not allowed inside)",
+      "Patronato de la Alhambra y Generalife — Time of the visit (no flash/tripod/monopod; selfie sticks in Nasrid Palaces; bag 40×40cm)",
+      "Catedral de Sevilla — Standards (photography allowed without flash and without tripod)"
+    ]
+  }
+}
