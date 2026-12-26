@@ -44,6 +44,6 @@
 
 ## GitHub / 오피스
 - 저장소 `shrns44-bit/-` → `blog-assets/3ha-spain-pt4-2026-12-27/`
-- 커밋: `PENDING`
-- raw base: `PENDING`
-- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **PENDING**
+- 커밋: `f98e5bf79c68fef076631e070f2e1f3edfd0f046`
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/f98e5bf79c68fef076631e070f2e1f3edfd0f046/blog-assets/3ha-spain-pt4-2026-12-27/`
+- 오피스 방 `NWyTgcpbO9pi`(`'내 비서들'`) `@본능` 발행 요청 **PENDING** (헤더에 `1탄 → 2탄 → 3탄 발행 확인 후 4탄 발행` 명시)

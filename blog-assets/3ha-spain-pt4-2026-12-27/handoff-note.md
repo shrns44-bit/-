@@ -18,8 +18,8 @@
 ## 발행 요청
 - **발행 순서(노장원 님 지시)**: 스페인 시리즈 `1탄 → 2탄 → 3탄 → 4탄 → 5탄` 순서 — 헤더에 `1탄 → 2탄 → 3탄 발행 확인 후 4탄 발행` 명시
 - 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 **PENDING**
-- GitHub 커밋 `PENDING`
-- GitHub raw base: `PENDING`
+- GitHub 커밋 `f98e5bf79c68fef076631e070f2e1f3edfd0f046`
+- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/f98e5bf79c68fef076631e070f2e1f3edfd0f046/blog-assets/3ha-spain-pt4-2026-12-27/`
 
 ## 참고 규정 출처 (2026-12-27 확인)
 - 날씨: AEMET 표준 평년값(1981~2010) 마드리드 Retiro 3195, 세비야 공항 5783, 그라나다 Base Aérea 5514, 말라가 공항, 바르셀로나 공항 0076
