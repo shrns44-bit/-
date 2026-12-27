@@ -1,0 +1,42 @@
+{
+  "slug": "kmong-revive-2026-12-27",
+  "title": "임원면접 1분 자기소개 3막 구조 | 60초에 끝내는 법과 단골 질문 15선",
+  "series": "크몽 1탄 유입 시리즈 (임원면접 · 1분 자기소개 편)",
+  "purpose": "크몽 전자책 1탄(#883405) 유입용 정보성 네이버 블로그 포스팅 (rgo369)",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "취업·직무",
+  "visibility": "전체공개 · 검색허용",
+  "type": "정보성 취업 가이드 · 대가성 없음(본인 제작 전자책 소개)",
+  "cover": "thumbnail.png (1672x941)",
+  "cover_copy": ["임원면접 1분 자기소개", "3막 구조로 60초", "단골 질문 15선까지"],
+  "body_images": [
+    {"marker": "[이미지 01]", "file": "images/info-01-three-act.png", "desc": "1분 자기소개 3막 구조 — 15초·30초·15초 타임라인 + 3막 카드 (1080x1350)"},
+    {"marker": "[이미지 02]", "file": "images/info-02-questions-15.png", "desc": "임원면접 단골 질문 15선 — 5갈래 × 3개 (1080x1350)"},
+    {"marker": "[이미지 03]", "file": "images/info-03-tough-questions.png", "desc": "무너지기 쉬운 세 질문 답변 공식 — 실패 경험·회사 단점·압박 질문 (1080x1350)"}
+  ],
+  "links": [
+    {"url": "https://kmong.com/gig/883405", "anchor": "▶ 대기업 RnD 취업 자소서+기술면접 올인원 가이드 (크몽)", "role": "1탄 · 주 CTA · 클릭 가능한 하이퍼링크(<a>) 필수"},
+    {"url": "https://kmong.com/gig/893588", "anchor": "▶ 노션+클로드 AI 직장인 업무자동화 프롬프트 15선 (크몽)", "role": "2탄 · 보조 · 1회"}
+  ],
+  "disclosure": null,
+  "tags_count": 25,
+  "bold_count": 34,
+  "blue_count": 7,
+  "quote_count": 8,
+  "body_chars_with_space": 3730,
+  "price_line": "A4 30쪽 PDF · 2027년 1월 31일까지 신년 특가 10,000원 (정가 19,000원)",
+  "price_note": "크몽 상세 특가 연장(2027-01-31) 수정은 병행 스레드에서 2026-12-27 오전 진행 중",
+  "github_dest": "blog-assets/kmong-revive-2026-12-27",
+  "created_at": "2026-12-27T09:25:00+09:00",
+  "github_commit": "",
+  "github_raw_base": "",
+  "office_message_ids": [],
+  "formatting_rules": [
+    "왼쪽 정렬(기본) 유지 — 가운데 정렬 안 함",
+    "핵심 볼드 (**...** 34곳 + 소제목·결론)",
+    "수치/정보 파란색 포인트 ([파랑] 7곳 + 핵심 숫자·정보)",
+    "네이버 스티커(이모티콘) 2~3개",
+    "짧은 줄바꿈"
+  ],
+  "publish_status": "발행 요청 전달 예정 · @본능 회신 대기"
+}
