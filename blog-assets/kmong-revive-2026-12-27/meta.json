@@ -77,5 +77,10 @@
     "1416-1420": "원고 전문 5건 (post.md 그대로)",
     "1421": "이미지 4장 URL (thumbnail + info-01~03)",
     "1422": "해시태그 25개 + 발행 체크리스트 + 회신 요청"
-  }
+  },
+  "github_commit_head": "df852193fc4c5effe261b63093af138b7c9e2dac",
+  "github_commits": [
+    "390879108cd50d57d1a5b1889e36250192a37b3e",
+    "df852193fc4c5effe261b63093af138b7c9e2dac"
+  ]
 }
