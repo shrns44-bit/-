@@ -1,0 +1,127 @@
+{
+ "package": "pickle-blog-1229",
+ "title": "피클 AI 비서 후기 | 직장인 부부 AI 비서 추천 · 생활 잡무 맡겨 본 실사용 기록 (피클 초대링크)",
+ "created": "2026-12-29",
+ "platform": "네이버 블로그 (rgo369 · 동백살림러)",
+ "purpose": "검색 유입용 영구 후기 글 — 피클 AI 비서 실사용 후기 + 초대링크",
+ "target_keywords": [
+  "피클 AI 비서 후기",
+  "피클 초대링크",
+  "AI 비서 추천",
+  "직장인 부부 AI 비서"
+ ],
+ "category": "일상·기록 (없으면 살림·가전)",
+ "visibility": "전체공개 · 검색허용 · 6개월 유지",
+ "invite_link": "https://pickle.com/i/42FGQ2ZYHSN8",
+ "invite_link_placements": 2,
+ "cover": {
+  "file": "cover.png",
+  "size": [
+   1672,
+   941
+  ],
+  "sha256": "93191a1eb7b94bea6c84e919a1022be449f8128ef8a182a45c9b7559c6c6f556",
+  "layout": "아이보리 리넨 · 오른쪽 수채화 일러스트 · 왼쪽 3줄 (피클 AI 비서 / 실사용 후기 / 초대링크 · 활용법 정리)"
+ },
+ "cover_base": "assets/illust-base-raw.png (images 생성 — 수채화 피클 캐릭터·책상·스마트폰·여행 카드·차트 · 본문 사용 금지)",
+ "stats": {
+  "body_chars_with_space": 2311,
+  "body_chars_no_space": 1674,
+  "bold": 36,
+  "blue": 4,
+  "quote": 3,
+  "links": 2,
+  "photos": 4,
+  "tags": 25,
+  "title_len": 59
+ },
+ "tags": [
+  "#피클",
+  "#피클AI비서",
+  "#피클AI",
+  "#AI비서",
+  "#AI비서추천",
+  "#AI비서후기",
+  "#피클후기",
+  "#피클초대링크",
+  "#피클초대",
+  "#직장인부부",
+  "#맞벌이부부",
+  "#신혼부부일상",
+  "#직장인꿀팁",
+  "#직장인부부AI비서",
+  "#생활잡무",
+  "#여행준비",
+  "#스페인여행",
+  "#가계부",
+  "#부부가계부",
+  "#부수입",
+  "#체험단",
+  "#블로그관리",
+  "#생산성",
+  "#자동화",
+  "#동백살림러"
+ ],
+ "images": [
+  {
+   "slot": 1,
+   "file": "images/cut1_hook.png",
+   "desc": "후킹 컷 — AI 비서한테 생활 잡무 다 맡기면 벌어지는 일 + 채팅 목업",
+   "size": [
+    1080,
+    1920
+   ],
+   "sha256": "ade8fe5f743e335e93c923759bc01643e062d3baee49fb4ae9bf74decc09156b",
+   "source": "blog-assets/pickle-reels-1229/cut1_hook.png"
+  },
+  {
+   "slot": 2,
+   "file": "images/cut2_spain.png",
+   "desc": "실제 사용 화면 ① — 스페인 9박 10일 여행 미니앱 숙소 탭 (회사 복리후생·급여 정산 항목 제거본)",
+   "size": [
+    1080,
+    1920
+   ],
+   "sha256": "7c4f3a3517549f67d8f8acd4e099594fb1697f9a4bd4a719a08af78239ddd38b",
+   "source": "blog-assets/pickle-reels-1229/cut2_spain.png"
+  },
+  {
+   "slot": 3,
+   "file": "images/cut3_dashboard.png",
+   "desc": "실제 사용 화면 ② — 부수입 현황판 미니앱",
+   "size": [
+    1080,
+    1920
+   ],
+   "sha256": "09e8115b9d01c0584c9b91f9a47a78f7c0edc8f102aaf5f7a6a2e24b08350d24",
+   "source": "blog-assets/pickle-reels-1229/cut3_dashboard.png"
+  },
+  {
+   "slot": 4,
+   "file": "images/cut4_cta.png",
+   "desc": "CTA — 피클 초대 링크는 프로필/댓글에! + 피클 캐릭터",
+   "size": [
+    1080,
+    1920
+   ],
+   "sha256": "1a8eef896ac6594348f9ec4763dd9fc97e529c098ec6b6b2b50242cc742a7348",
+   "source": "blog-assets/pickle-reels-1229/cut4_cta.png"
+  }
+ ],
+ "source_commit": "d96777e2970aba520cb1a49ba1ed1c5173fd1783",
+ "files": {
+  "cover.png": "93191a1eb7b94bea6c84e919a1022be449f8128ef8a182a45c9b7559c6c6f556",
+  "post.md": "ef597fff01db111d31507343833bd33ceb7032fc79500411e81f09aa27c76401",
+  "article.txt": "ef597fff01db111d31507343833bd33ceb7032fc79500411e81f09aa27c76401",
+  "preview-sheet.jpg": "ddcde6961311dededddf54fbd4a78674c488d1c5307c587e6448c0422529ab92",
+  "tags.txt": "10f33c515a0c85c3c403aba28b97a1067668717dab01dd5081256519f2488971",
+  "checklist.md": "548f81c9d54f3f3de66b9e6ff4d345092b2a28aafad4a2afbbfec07684ad039a",
+  "README.md": "b12913ce2ef2f7c3f30ffd4f1d802695cd6aad164dc3111064694aa1baf8e651"
+ },
+ "privacy_processing": "4장 모두 릴스 제작 단계에서 실명·이메일·예약번호·회사명·급여/복리후생 문구 마스킹(제거/치환) 완료본. 개인정보 재스캔 clean.",
+ "excluded": "원본 미니앱 화면·무마스킹 컷·개인정보 포함 스크린샷 사용 금지",
+ "github_path": "blog-assets/pickle-blog-1229/",
+ "github_commit": null,
+ "office_messages": [],
+ "notes": "본문 2,311자(공백 포함, [greeting]~[tags] 앞, [사진 NN] 줄 제외 기준). 하노이별 김량장점(포포몬 359646, 오피스 #1509~#1521) 오늘 12/29 마감 → 우선 발행 리마인드 포함."
+}
