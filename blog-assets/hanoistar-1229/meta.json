@@ -1,0 +1,203 @@
+{
+ "package": "hanoistar-1229",
+ "title": "용인맛집 하노이별 김량장점 | 처인구 쌀국수 · 해산물팟타이 후기",
+ "created": "2026-12-29",
+ "platform": "포포몬 (POPOMON)",
+ "campaign": "359646 · [경기/용인시] 하노이별김량장점 · 2인분 / 3만 원 상당 · 블로그",
+ "campaign_url": "https://popomon.com/campaign/359646",
+ "deadline": "2026-12-29",
+ "visit": "2026-12-28(월) 19:00 (예약 완료 · 네이버 예약)",
+ "category": "맛집·카페",
+ "visibility": "전체공개 · 검색허용 · 6개월 유지",
+ "cover": "cover.png",
+ "cover_size": [
+  1672,
+  941
+ ],
+ "sponsor_banner": {
+  "file": "sponsor-banner.png",
+  "size": [
+   450,
+   100
+  ],
+  "url": "https://popomon.com/bottomImgView/359646/222429",
+  "position": "본문 하단 [disclosure] 바로 아래"
+ },
+ "stats": {
+  "body_chars_with_space": 2442,
+  "body_chars_no_space": 1932,
+  "bold": 44,
+  "blue": 5,
+  "quote": 3,
+  "tags": 29,
+  "photos": 20,
+  "videos": 3,
+  "total_media": 24
+ },
+ "required_hashtags": [
+  "#용인맛집",
+  "#처인구맛집",
+  "#용인쌀국수",
+  "#처인구쌀국수",
+  "#용인중앙시장",
+  "#용인카페",
+  "#용인베트남카페",
+  "#용인카페추천",
+  "#베트남커피"
+ ],
+ "tags": [
+  "#용인맛집",
+  "#처인구맛집",
+  "#용인쌀국수",
+  "#처인구쌀국수",
+  "#용인중앙시장",
+  "#용인카페",
+  "#용인베트남카페",
+  "#용인카페추천",
+  "#베트남커피",
+  "#하노이별",
+  "#하노이별김량장점",
+  "#김량장역맛집",
+  "#용인처인구맛집",
+  "#용인베트남음식",
+  "#용인쌀국수맛집",
+  "#한약재쌀국수",
+  "#양지차돌박이쌀국수",
+  "#해산물팟타이",
+  "#자색고구마짜조",
+  "#쌀국수맛집",
+  "#용인데이트",
+  "#용인가성비맛집",
+  "#처인구청맛집",
+  "#용인중앙시장맛집",
+  "#용인혼밥",
+  "#용인베트남식당",
+  "#하노이별카페",
+  "#포포몬체험단",
+  "#협찬"
+ ],
+ "place": {
+  "name": "하노이별 김량장점",
+  "address": "경기 용인시 처인구 금령로12번길 27 1층 (김량장동 334-19)",
+  "naver_map": "https://map.naver.com/p/entry/place/1310631160"
+ },
+ "images": [
+  {
+   "file": "images/photo-01-exterior-lantern.jpg",
+   "sha256": "63ffe7379dccf4e1df9ebcb914d4b6edc3dc3f998bc5177b590397881f6c04d6"
+  },
+  {
+   "file": "images/photo-02-exterior-sign.jpg",
+   "sha256": "9ad45df46ae027618d1e62b0593600b6a43ff184953a6e6f7244f9764fc6ac1a"
+  },
+  {
+   "file": "images/photo-03-entrance-hours.jpg",
+   "sha256": "f3c453696221cc414c57f414e8d2fc28d4eb39552f77aeb93eed2e445ce4c9b9"
+  },
+  {
+   "file": "images/photo-04-interior.jpg",
+   "sha256": "39e8d096acc60451789dd86aeb9e06c4c67457dbdd36f8dab423bc495d89d43a"
+  },
+  {
+   "file": "images/photo-05-window-seats.jpg",
+   "sha256": "39a8be44c59b957dbe7760cb91755f992733ec2a39448cbb13b7f0ddd1c75cf3"
+  },
+  {
+   "file": "images/photo-06-wall-anatomy.jpg",
+   "sha256": "e785916be81feabd57c3b3213f76a60fb5ff4bea36d192b7e7a585683a3ba6d7"
+  },
+  {
+   "file": "images/photo-07-patent.jpg",
+   "sha256": "570e8c2b5a64cadaf538e92cf8312e23ed7b4dd6d14b8f1c76fdcce172dd251d"
+  },
+  {
+   "file": "images/photo-08-cafe-menu.jpg",
+   "sha256": "08ac3ce61206cdc90fad224493480a7b4245be73d08b79ec977051effeee386c"
+  },
+  {
+   "file": "images/photo-09-eating-guide.jpg",
+   "sha256": "e324256b33fa68e9da665367d9c7c826533e5e8c56247a4169152854f15e183a"
+  },
+  {
+   "file": "images/photo-10-table-sauces.jpg",
+   "sha256": "b6b6f6be05c5b44e52dc94a0f320493b432e4f0cc3826122b20098ed9820943b"
+  },
+  {
+   "file": "images/photo-11-tablet-padthai.jpg",
+   "sha256": "c8bc78b65cce9ed68cd46c6aa98dd44764d8039825191e817957bc53593cd267"
+  },
+  {
+   "file": "images/photo-12-tablet-pho.jpg",
+   "sha256": "c731b0a604ea1edfd67ff49111f160db61a5662bd9e69ee3be6fb74326dc9520"
+  },
+  {
+   "file": "images/photo-13-table-setting.jpg",
+   "sha256": "40d76fe5f3fd8fc25bcd3ae6f651f99a8741947535e936f393424a32b7836e14"
+  },
+  {
+   "file": "images/photo-14-pho-bowl.jpg",
+   "sha256": "4fa40b76a56be17c0a8c9a5555184e67cb6e389ecf60743d15f6a571e9b136df"
+  },
+  {
+   "file": "images/photo-15-noodle-lift.jpg",
+   "sha256": "7054787f5b41608668ae05cdab2d715ff30fe9adf7cd363a1b98388e28b4cdcf"
+  },
+  {
+   "file": "images/photo-16-padthai-close.jpg",
+   "sha256": "7aeca217f23a6797452e82f1c95f1bda3e0565e91c2ea455e674e4878ddedcbc"
+  },
+  {
+   "file": "images/photo-17-padthai-shrimp.jpg",
+   "sha256": "08a7fceb23db7ab8ff5b8c797a0090dd7c6e16b8cd121404faf9c36f535768b4"
+  },
+  {
+   "file": "images/photo-18-purple-jjao.jpg",
+   "sha256": "4645c1346a7186f428fc7c2bd2decd3fca37c37c9fb41fe99ddef673b3652314"
+  },
+  {
+   "file": "images/photo-19-jjao-bite.jpg",
+   "sha256": "6a1e52f8edcf802c918225589444cb9525286563ae453ad0239d7df5ee64b77c"
+  },
+  {
+   "file": "images/photo-20-table-spread.jpg",
+   "sha256": "d463eebe70825805c3308b2eeb4fbabfc9e0bd71c1ede72231edb843072ec93d"
+  }
+ ],
+ "videos": [
+  {
+   "file": "assets/v01-lemon-squeeze.mp4",
+   "sha256": "d8173a55fe37846976606e58d278434da4056734657245107bd526fe7f93a6c5",
+   "spec": "720x1280 세로 · 무음 H.264"
+  },
+  {
+   "file": "assets/v02-noodle-lift.mp4",
+   "sha256": "a1cecf3ee1c91a83677318557858d5bd12b3f01c431b3f0c4f1ddc2a73dee261",
+   "spec": "720x1280 세로 · 무음 H.264"
+  },
+  {
+   "file": "assets/v03-padthai-lift.mp4",
+   "sha256": "6a44a19f992a1b819ba0115e9eae23ceefdece97ffc6aa622cabd4734ae0543d",
+   "spec": "720x1280 세로 · 무음 H.264"
+  }
+ ],
+ "files": {
+  "cover.png": "56da7b46ab036a59536a686292bdc1af6ffb69214c1095110b7f5201abc38c65",
+  "sponsor-banner.png": "72f52eca8e4e5cb8ab4007497fda458dd033461bd91a57a3a2a52564ce8b1482",
+  "post.md": "682c98df2bbd80176bf0c32ba9b42dca2f6b7007d9b77ba43070b4619fc8376e",
+  "article.txt": "682c98df2bbd80176bf0c32ba9b42dca2f6b7007d9b77ba43070b4619fc8376e",
+  "preview-sheet.jpg": "46d13d5d05b2d6f864de0d41cb44124d75373f6e608148912e4777b218fdc3e6"
+ },
+ "privacy_processing": {
+  "photo-07-patent.jpg": "1000340349 원본 — 발급번호·상단 바코드·특허권자/발명자 성명·생년월일·주소·QR 모자이크(18px 블록)",
+  "photo-16-padthai-close.jpg": "1000340370 원본 — 우측 상단 영수증 모서리 모자이크",
+  "photo-09-eating-guide.jpg": "1000340351 원본 — 시계 방향 90° 회전",
+  "photo-10-table-sauces.jpg": "1000340339 — 상단 동행인 상반신(얼굴 없음, 지시상 허용)"
+ },
+ "excluded": {
+  "개인정보": "1000340344(창문 유리 반사·사람 반사) · 1000340345(흑백 인물 액자·특허증 QR 일부) · 1000340346(와이파이 비번+사업자등록증) · 1000340355(와이파이 비번) · 1000340352(메뉴판 표지·QR 일부) · 1000340369·1000340375(영수증 판독 가능)",
+  "중복": "1000340359(360 중복) · 1000340337-2a4a2b(337 중복) · 1000340335(336 중복) · 1000340358(357 중복) · 1000340368(367 중복)",
+  "미선택": "1000340334·1000340336·1000340348·1000340350·1000340354·1000340356·1000340361·1000340377·1000340379 (내용은 본문에 반영)"
+ },
+ "cover_base": "assets/illust-base.png (images --edit — 1000340357 + 1000340376 기반 수채화 · 본문 사용 금지)",
+ "github_path": "blog-assets/hanoistar-1229/"
+}
