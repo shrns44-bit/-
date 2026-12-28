@@ -84,5 +84,5 @@
 
 ## GitHub
 - 저장소 `shrns44-bit/-` · 경로 `blog-assets/gruissan-salt-1228/`
-- 커밋: `e53cc4ae5b97385daca85497984a7ad58dcb066c` — **raw 34/34 HTTP 200 + sha256 일치 검증 완료**
-- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/e53cc4ae5b97385daca85497984a7ad58dcb066c/blog-assets/gruissan-salt-1228/`
+- 커밋: `63da88c2a49f0576fb194fbbcf577a451a1d763d` (2차 · 문장 3곳 다듬음) — **raw 34/34 HTTP 200 + sha256 일치 검증 완료**
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/63da88c2a49f0576fb194fbbcf577a451a1d763d/blog-assets/gruissan-salt-1228/`
