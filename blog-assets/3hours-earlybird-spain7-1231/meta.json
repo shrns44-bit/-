@@ -1,0 +1,78 @@
+{
+  "slug": "3hours-earlybird-spain7-1231",
+  "title": "[스페인 여행 준비 7탄] 스페인 도시별 노을·야경 전망대 총정리 — 세비야·말라가·그라나다·바르셀로나 (내돈내산)",
+  "series": "스페인 여행 준비 7탄 (1~5탄 발행 완료 · 6탄은 12/29 제작 · 7탄은 노을·야경 전망대)",
+  "purpose": "세시간전 2027 포스팅 얼리버드 프로모션 (466) 2편 — 목·금·토·일 특별보상 중복 응모용 · 2026-12-28~2027-01-03 23:59",
+  "note": "장원 님 지시('본능이 많이 밀려있어 / 차근차근 보내')로 오피스 @본능 전송 안 함. 로컬+GitHub까지만 완결. 2026-12-31(목) 아침 메인 전송용 office-message-draft.md · send_office.py(미실행) 준비.",
+  "blog": "https://blog.naver.com/rgo369",
+  "category": "일상·기록 (없으면 살림·가전)",
+  "visibility": "전체공개 · 검색허용",
+  "type": "내돈내산 여행 준비 정보 · 상단 세시간전 파트너스 대가성 문구 필수",
+  "cover": "thumbnail.png (1672x941)",
+  "body_images": [
+    {
+      "marker": "[이미지 01]",
+      "file": "images/info-01-sunset-timetable.png",
+      "desc": "4개 도시 1월 일몰 시각 & 실전 촬영 시간표 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 02]",
+      "file": "images/info-02-viewpoints.png",
+      "desc": "도시별 무료 vs 유료 전망대 한눈에 (1080x1350)"
+    },
+    {
+      "marker": "[이미지 03]",
+      "file": "images/info-03-night-route.png",
+      "desc": "하맘 스파·타파스 야경 동선 팁 (1080x1350)"
+    }
+  ],
+  "affiliate_links": [
+    {
+      "url": "https://3ha.in/r/954585",
+      "anchor": "▶ 마이리얼트립에서 스페인 입장권·투어 둘러보기",
+      "program": "마이리얼트립"
+    },
+    {
+      "url": "https://3ha.in/r/954574",
+      "anchor": "▶ 아고다에서 스페인 도시별 숙소 가격 비교해 보기",
+      "program": "아고다"
+    }
+  ],
+  "excluded_links": [
+    "https://3ha.in/r/939835 (유심사 — 체험단 가이드라인 충돌 방지로 제외)"
+  ],
+  "disclosure": "이 포스팅은 세시간전 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "tags_count": 30,
+  "bold_count": 84,
+  "body_chars_with_space": 4899,
+  "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
+  "github_dest": "blog-assets/3hours-earlybird-spain7-1231",
+  "created_at": "2026-12-29T07:43:00+09:00",
+  "planned_send": "2026-12-31(목) 아침 — 메인이 오피스 '내 비서들' 방(@본능)으로 전송 (미전송)",
+  "github_commit": "__PENDING__",
+  "github_raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/__PENDING__/blog-assets/3hours-earlybird-spain7-1231/",
+  "office_message_ids": [],
+  "formatting_rules": [
+    "짧은 줄바꿈 (정렬은 왼쪽 기본 유지 — 가운데 정렬 안 함)",
+    "핵심 문장·강조 구간 볼드체 (84곳)",
+    "핵심 정보(일몰 시각·골든아워·요금·운영시간·마감·버스 번호) 파란색 포인트 글씨",
+    "문단 전환·마무리에 네이버 블로그 스티커(이모티콘) 2~3개"
+  ],
+  "promotion_466": {
+    "name": "2027 포스팅 얼리버드 프로모션",
+    "period": "2026-12-28 ~ 2027-01-03 23:59",
+    "payout": "2027-01-05",
+    "bonus": "산타의 보너스 행운권 — 제출 포스팅 수 2배 인정 (1편 → 2편)",
+    "submission_format": "https://blog.naver.com/rgo369/{글번호} (1링크씩, 최대 5편)",
+    "form_confirm_text": "네, 모두 확인했으며 문제 없습니다.",
+    "this_post": "2편 — 목·금·토·일 특별보상 중복 응모용 (12/31 목요일 업로드 목표)"
+  },
+  "sources": [
+    "IGN 2027 일몰표 (Sevilla/Malaga/Granada/Barcelona)",
+    "setasdesevilla.com (Metropol Parasol/Aurora)",
+    "alcazabaygibralfaro.malaga.eu (Gibralfaro)",
+    "granadasmile.com · turismo.granada.org (Mirador de San Nicolás)",
+    "barcelona.cat (Bunkers del Carmel · Font Màgica · Castell de Montjuïc)",
+    "hammamalandalus.com · Aladinia (Hammam Al Ándalus Málaga/Granada)"
+  ]
+}
