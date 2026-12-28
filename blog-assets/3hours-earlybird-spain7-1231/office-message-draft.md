@@ -4,22 +4,22 @@
 > 2026-12-31(목) 아침에 메인이 `'내 비서들'` 방(`NWyTgcpbO9pi`)의 `@본능` 앞으로 아래 메시지를 순서대로 전송해 주세요.
 > `send_office.py`는 같은 내용을 보내는 스크립트입니다 (미실행 · `--preview`로 확인 가능). commit·raw base는 푸시 후 값으로 채워져 있습니다.
 
-- GitHub 커밋: `__COMMIT__`
-- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/`
+- GitHub 커밋: `58941c42a5b045e4f177af502d207e2788b423f9`
+- GitHub raw base: `https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/`
 
 ---
 
 ## ① 헤더
 
 ```
-@본능 [블로그 발행 요청 · 🇪🇸 스페인 여행 준비 7탄 · 세시간전 2027 포스팅 얼리버드(466) 2편] (1/8)
+@본능 [블로그 발행 요청 · 🇪🇸 스페인 여행 준비 7탄 · 세시간전 2027 포스팅 얼리버드(466) 2편] (1/10)
 
 장원 님 지시로 **12/31(목) 아침**에 전달합니다. 이 글은 세시간전 `2027 포스팅 얼리버드 프로모션`(466, 12/28~1/3 23:59) **목·금·토·일 특별보상 중복 응모용 2편**입니다.
 1편(스페인 여행 준비 6탄)과 주제가 겹치지 않는 **도시별 노을·야경 전망대**편이고, 본문에 세시간전 제휴링크(3ha.in) 2개가 들어갑니다. 1~5탄은 12/27 발행 완료 — 이번 글은 시리즈 **7탄**이에요.
 **12/31(목) 중 업로드**되면 목·금·토·일 특별보상 추첨 응모 대상이고, 지난 크리스마스 산타 행운권으로 등급별 추첨 시 **2편으로 인정**됩니다.
 
-■ GitHub raw base (커밋 __COMMIT7__)
-https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/
+■ GitHub raw base (커밋 58941c4)
+https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/
 (post.md = article.txt · checklist.md · thumbnail.png · preview-sheet.jpg · tags.txt · meta.json · images/)
 
 ■ 기본
@@ -28,13 +28,13 @@ https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-ea
 · 대표이미지: thumbnail.png (1672×941) — [disclosure] 다음·[greeting] 앞 본문 맨 위에 넣고 **대표사진 지정**
 · 구성: 본문 4,899자 · `**...**` 굵게 84곳 · 본문 정보 이미지 3장(1080×1350) · 해시태그 30개 · 3ha.in 링크 2개
 
-※ 이어서 2/8 절대 규칙·서식 → 3/8~6/8 원고 전문 4건 → 7/8 이미지 4장 URL → 8/8 해시태그 30개 + 체크리스트 순으로 보냅니다.
+※ 이어서 2/10 절대 규칙·서식 → 3/10~8/10 원고 전문 6건 → 9/10 이미지 4장 URL → 10/10 해시태그 30개 + 체크리스트 순으로 보냅니다.
 ```
 
 ## ② 절대 규칙 + 서식 규칙
 
 ```
-@본능 스페인 여행 준비 7탄 · 절대 규칙 + 서식 규칙 (2/8)
+@본능 스페인 여행 준비 7탄 · 절대 규칙 + 서식 규칙 (2/10)
 
 ■ 절대 규칙
 1) **상단 [disclosure] 대가성 문구 그대로 삽입** — "이 포스팅은 세시간전 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다." + 바로 아래 내돈내산 한 줄도 그대로.
@@ -51,27 +51,27 @@ https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-ea
 ① 짧은 줄바꿈 (**정렬은 왼쪽 기본 유지 · 가운데 정렬 안 함**) ② 핵심 문장·강조 구간 볼드체 ③ 핵심 정보(일몰 시각·골든아워·요금·운영시간·마감·버스 번호 등) 파란색 포인트 글씨 ④ 문단 전환·마무리에 네이버 블로그 스티커(이모티콘) 2~3개
 ```
 
-## ③~⑥ 원고 전문 (4청크)
+## ③~⑧ 원고 전문 (6청크)
 
-> `post.md`의 `[disclosure]`~`[tags]` 앞까지를 1,000자 안팎 4청크로 나눠 보냅니다. 정확한 청크는 `send_office.py --preview`가 생성합니다.
-> 원문 파일: `https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/article.txt`
+> `post.md`의 `[disclosure]`~`[tags]` 앞까지를 1,000자 안팎 6청크로 나눠 보냅니다. 정확한 청크는 `send_office.py --preview`가 생성합니다.
+> 원문 파일: `https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/article.txt`
 
 ## ⑦ 이미지 4장 URL
 
 ```
-@본능 스페인 여행 준비 7탄 · 이미지 4장 URL (7/8)
+@본능 스페인 여행 준비 7탄 · 이미지 4장 URL (9/10)
 
 ■ 대표 이미지 (1672×941 · [disclosure] 다음·[greeting] 앞 본문 맨 위 + 대표사진 지정)
 thumbnail.png — 아이보리 리넨 · 오른쪽 알함브라·사그라다 파밀리아·히랄다 탑·메트로폴 파라솔·기브랄파로 항구 수채화 · 왼쪽 3줄 (스페인 여행 준비 7탄 / 도시별 노을·야경 전망대 / 무료 vs 유료 총정리)
-https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/thumbnail.png
+https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/thumbnail.png
 
 ■ 본문 정보 이미지 3장 (1080×1350 · post.md의 [이미지 NN] 위치에 그대로 1장씩 · 순서 고정)
 [이미지 01] images/info-01-sunset-timetable.png — 4개 도시 1월 일몰 시각 & 실전 촬영 시간표
-https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/images/info-01-sunset-timetable.png
+https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/images/info-01-sunset-timetable.png
 [이미지 02] images/info-02-viewpoints.png — 도시별 무료 vs 유료 전망대 한눈에
-https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/images/info-02-viewpoints.png
+https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/images/info-02-viewpoints.png
 [이미지 03] images/info-03-night-route.png — 하맘 스파·타파스 야경 동선 팁
-https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/images/info-03-night-route.png
+https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/images/info-03-night-route.png
 
 ※ 3장 모두 직접 만든 정보 그래픽 원본입니다. 자르기·보정·재생성·텍스트 수정 금지.
 ※ assets/illust-base.png(글자 없는 베이스)는 본문에 쓰지 마세요.
@@ -80,7 +80,7 @@ https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-ea
 ## ⑧ 해시태그 30개 + 체크리스트
 
 ```
-@본능 스페인 여행 준비 7탄 · 해시태그 30개 + 발행 체크리스트 (8/8)
+@본능 스페인 여행 준비 7탄 · 해시태그 30개 + 발행 체크리스트 (10/10)
 
 ■ 해시태그 30개 (그대로 전부 입력)
 #스페인여행 #스페인자유여행 #스페인9박10일 #스페인여행준비 #스페인야경 #스페인노을 #스페인일몰 #스페인전망대 #세비야여행 #세비야야경 #세비야일몰 #스페인광장 #메트로폴파라솔 #SetasdeSevilla #말라가여행 #말라가야경 #기브랄파로 #MuelleUno #그라나다여행 #그라나다야경 #산니콜라스전망대 #알함브라야경 #바르셀로나여행 #바르셀로나야경 #벙커스델카르멜 #몬주익 #카탈루냐국립미술관 #마법의분수 #하맘알안달루스 #동백살림러
@@ -97,7 +97,7 @@ https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-ea
 1) 공개 글 URL (https://blog.naver.com/rgo369/{글번호})
 2) 상단 스크린샷 3) 하단 스크린샷
 4) 확인: 제목 / 전체공개 / 대가성 문구 / 3ha.in 링크 2개 클릭 가능 / 이미지 3장 / Bold / 태그 30 / 서식
-체크리스트: https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/checklist.md · 원고: https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/post.md
+체크리스트: https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/checklist.md · 원고: https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/post.md
 
 ※ 이 글은 **12/31(목) 업로드분 · 목금토일 특별보상 응모용 2편**입니다. 감사합니다!
 ```

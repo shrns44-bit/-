@@ -37,7 +37,7 @@
 
 ## GitHub / 전송 상태
 - GitHub `shrns44-bit/-` → `blog-assets/3hours-earlybird-spain7-1231/`
-- **커밋**: `__COMMIT__`
-- **raw base**: `https://raw.githubusercontent.com/shrns44-bit/-/__COMMIT__/blog-assets/3hours-earlybird-spain7-1231/`
+- **커밋**: `58941c42a5b045e4f177af502d207e2788b423f9`
+- **raw base**: `https://raw.githubusercontent.com/shrns44-bit/-/58941c42a5b045e4f177af502d207e2788b423f9/blog-assets/3hours-earlybird-spain7-1231/`
 - **오피스 `@본능` 전송: 안 함 (지시)** — 12/31(목) 아침 메인 전송용 초안: `office-message-draft.md` / `send_office.py` (`python3 work/blog-3ha-earlybird-spain7-2026-12-31/send_office.py --preview`로 확인 후 실행)
 - 발행·세시간전 466 제출은 아직 전 — @본능이 공개 URL 회신하면 라이브 검수 후 `https://3hoursahead.com/ko/studio/promotions/466`에 제출 (마감 2027-01-03 23:59).
