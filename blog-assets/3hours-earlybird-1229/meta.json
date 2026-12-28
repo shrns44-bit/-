@@ -48,9 +48,18 @@
   "prev_post_link": "https://blog.naver.com/rgo369/224486130341",
   "github_dest": "blog-assets/3hours-earlybird-1229",
   "created_at": "2026-12-29T07:20:00+09:00",
-  "github_commit": "",
-  "github_raw_base": "",
-  "office_message_ids": [],
+  "github_commit": "9c186dd26065a2c26723e6c023558fec18abad57",
+  "github_raw_base": "https://raw.githubusercontent.com/shrns44-bit/-/9c186dd26065a2c26723e6c023558fec18abad57/blog-assets/3hours-earlybird-1229/",
+  "office_message_ids": [
+    1535,
+    1536,
+    1537,
+    1538,
+    1539,
+    1540,
+    1541,
+    1542
+  ],
   "formatting_rules": [
     "짧은 줄바꿈 (정렬은 왼쪽 기본 유지 — 가운데 정렬 안 함)",
     "핵심 문장·강조 구간 볼드체 (51곳)",
@@ -64,5 +73,12 @@
     "bonus": "산타의 보너스 행운권 — 제출 포스팅 수 2배 인정 (1편 → 2편)",
     "submission_format": "https://blog.naver.com/rgo369/{글번호} (1링크씩, 최대 5편)",
     "form_confirm_text": "네, 모두 확인했으며 문제 없습니다."
+  },
+  "office_message_parts": {
+    "1535": "헤더(1/8) — 우선순위 3순위·기본·raw",
+    "1536": "절대 규칙+서식 규칙 (2/8)",
+    "1537-1540": "원고 전문 4청크 (3/8~6/8)",
+    "1541": "이미지 4장 URL (7/8)",
+    "1542": "해시태그 30개 + 체크리스트 + 회신 요청 (8/8)"
   }
 }

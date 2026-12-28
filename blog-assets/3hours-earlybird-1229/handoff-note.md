@@ -29,3 +29,10 @@
 - **3순위** — 1순위 하노이별 김량장점(#1509~#1521, 12/29 마감) → 2순위 피클 실사용 후기(#1524~#1531) → 이 글(1/3 마감 · 천천히)
 - 오피스 `'내 비서들'` 방(`NWyTgcpbO9pi`) `@본능` 앞 — 메시지 ID는 `meta.json`
 - GitHub `blog-assets/3hours-earlybird-1229/` — 커밋·raw base는 `meta.json`
+
+## GitHub / 오피스 전달 결과 (2026-12-29)
+- GitHub 커밋 `9c186dd26065a2c26723e6c023558fec18abad57` → `blog-assets/3hours-earlybird-1229/`
+- raw base: `https://raw.githubusercontent.com/shrns44-bit/-/9c186dd26065a2c26723e6c023558fec18abad57/blog-assets/3hours-earlybird-1229/`
+- 오피스 `'내 비서들'` 방 (`NWyTgcpbO9pi`) `@본능` 발행 요청 **#1535~#1542 (8건)** — 3순위·천천히 명시
+  - #1535 헤더(우선순위 순서·기본·raw) → #1536 절대 규칙·서식 → #1537~#1540 원고 전문 4청크 → #1541 이미지 4장 URL → #1542 해시태그 30개·체크리스트
+- 세시간전 466 제출은 발행·공개 URL 회신 후 진행 (1/3 23:59 전)
