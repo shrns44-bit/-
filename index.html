@@ -544,7 +544,7 @@
     <a href="#income" data-go="money">
       <span class="kl">12월 확정 부수입</span>
       <span class="kv num">725,400<span class="u">원</span></span>
-      <span class="ks accent">241.8% 달성 · 13건 · 반영 대기 7.55만</span>
+      <span class="ks accent">241.8% · 13건 · 대기 7.55만</span>
     </a>
     <a href="#action" data-go="money">
       <span class="kl">리뷰·마감 미완료</span>
@@ -559,7 +559,7 @@
     <a href="#today" data-go="sched">
       <span class="kl">오늘 일정 · 12/30 (수)</span>
       <span class="kv num">2<span class="u">건</span></span>
-      <span class="ks">19:00 부잣집설렁탕(혜수) · 수영 접수 마감</span>
+      <span class="ks">19:00 부잣집설렁탕 · 수영 접수 마감</span>
     </a>
   </section>
 
@@ -2653,7 +2653,7 @@
     else if (diff === 1){ el.textContent = '내일'; el.classList.add('today'); }
     else { el.textContent = 'D-' + diff; }
   }
-  $$('#sched .item').forEach(function(li){
+  $$('#today .item').forEach(function(li){
     var raw = li.getAttribute('data-date');
     var dd = li.querySelector('.dday');
     if (!raw){ if (dd) dd.textContent = '미정'; return; }
@@ -2673,8 +2673,8 @@
 
   /* ===== 일정 필터 ===== */
   (function(){
-    var items = $$('#sched .item');
-    var blocks = $$('#sched .sblk');
+    var items = $$('#today .item');
+    var blocks = $$('#today .sblk');
     var btns = $$('#schedFilters .fbtn');
     function apply(f){
       btns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-f') === f ? 'true' : 'false'); });
