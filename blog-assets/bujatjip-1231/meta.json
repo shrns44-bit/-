@@ -1,0 +1,136 @@
+{
+ "task": "부잣집설렁탕 본점 강남맛집 체험단 2379304 블로그 완결 패키지 (2026-12-31)",
+ "title": "용인맛집 부잣집설렁탕 본점 | 레이크사이드cc 맛집 · 천주교묘지 맛집 · 설렁탕맛집 · 도가니탕맛집",
+ "category": "맛집·카페",
+ "visibility": "전체공개 · 검색허용 · 6개월 유지",
+ "platform": "강남맛집",
+ "campaign_id": "2379304",
+ "campaign_url": "https://xn--939au0g4vj8sq.net/cp/?id=2379304",
+ "benefit": "3만원 체험권 (2인 기준) · 초과분 본인부담",
+ "visit": "2026-12-30(수) 19:00 · 부부 동행 · 차돌양지 설렁탕 14,000 + 얼큰내장탕 16,000 = 30,000원",
+ "review_period": "2026-12-12 ~ 2027-01-01(금)",
+ "result_date": "2027-01-02",
+ "address": "경기 용인시 처인구 모현읍 충렬로8번길 14 (능원리 170)",
+ "phone": "031-322-8804 / 0507-1396-8804",
+ "hours": "06:00~21:00 (라스트오더 20:30) · 금요일 휴무",
+ "map_url": "https://map.naver.com/p/entry/place/33645184",
+ "cover": "cover.png",
+ "cover_size": [
+  1672,
+  941
+ ],
+ "sponsor_banner": {
+  "url": "https://xn--939au0g4vj8sq.net/_sp/wgs.php?ctf=NTA4NzA0fDIzNzkzMDR8YWRtXzI3ODczNHwxMDE2OTd8MjAyNzAxMDE=",
+  "size": [
+   86,
+   35
+  ],
+  "payload": "508704|2379304|adm_278734|101697|20270101",
+  "position": "본문 최상단 (대표 이미지보다 위)",
+  "source": "2026-12-31 06:52 로그인 세션 캠페인 페이지 스폰서배너 > 복사 원문"
+ },
+ "stats": {
+  "body_chars_with_space": 3071,
+  "body_chars_no_space": 2347,
+  "bold": 66,
+  "blue": 6,
+  "quote_lines": 3,
+  "stickers": 6,
+  "tags": 31,
+  "photos": 20,
+  "videos": 2,
+  "total_media": 22
+ },
+ "keywords": {
+  "용인맛집": {
+   "title": 1,
+   "body": 3
+  },
+  "레이크사이드cc 맛집": {
+   "title": 1,
+   "body": 3
+  },
+  "천주교묘지 맛집": {
+   "title": 1,
+   "body": 3
+  },
+  "설렁탕맛집": {
+   "title": 1,
+   "body": 3
+  },
+  "도가니탕맛집": {
+   "title": 1,
+   "body": 3
+  },
+  "모현 맛집": {
+   "title": 0,
+   "body": 3
+  }
+ },
+ "images": [
+  "photo-01-exterior-night.jpg",
+  "photo-02-exterior-banner.jpg",
+  "photo-03-entrance-note.jpg",
+  "photo-04-wall-quote.jpg",
+  "photo-05-awards-kcia.jpg",
+  "photo-06-menu-board.jpg",
+  "photo-07-packaging-fridge.jpg",
+  "photo-08-naver-pick.jpg",
+  "photo-09-menu-gallery.jpg",
+  "photo-10-table-spread.jpg",
+  "photo-11-seolleongtang-close.jpg",
+  "photo-12-meat-lift.jpg",
+  "photo-13-beef-plate.jpg",
+  "photo-14-seolleongtang-set.jpg",
+  "photo-15-naejangtang-close.jpg",
+  "photo-16-naejangtang-bubbling.jpg",
+  "photo-17-naejangtang-set.jpg",
+  "photo-18-kimchi.jpg",
+  "photo-19-kkakdugi.jpg",
+  "photo-20-selfbar.jpg"
+ ],
+ "videos": [
+  "assets/v01-meat-noodle-lift.mp4",
+  "assets/v02-naejangtang-sizzle.mp4"
+ ],
+ "crops": {
+  "photo-09-menu-gallery.jpg": "하단 34% 크롭 (포스터 속 인물 사진 제거)",
+  "photo-15-naejangtang-close.jpg": "상단 17% 크롭"
+ },
+ "excluded": [
+  "1000340672",
+  "1000340673",
+  "1000340675",
+  "2-IMG_3214",
+  "1-IMG_3196",
+  "3-IMG_3198",
+  "3-IMG_3215",
+  "4-IMG_3216",
+  "5-IMG_3217",
+  "6-IMG_3202"
+ ],
+ "sha256": {
+  "photo-01-exterior-night.jpg": "71745197fa73104d994255c9073fe625c040bd9ca6a0298562d39ebf584e20af",
+  "photo-02-exterior-banner.jpg": "7553a9e4f189efa0a15c5480769ef35f40fe02bbb63a44712d6159a2fe068a22",
+  "photo-03-entrance-note.jpg": "c56db9677fd61063ca2f96997a0ff4cff519739c8556c3cb587300e6f678c0fb",
+  "photo-04-wall-quote.jpg": "3c7f24540b3db9f1aae25c8f42e392c9c41c4879cc430f31c656b995c90b54eb",
+  "photo-05-awards-kcia.jpg": "8b5c5a5d69dcfcecfb540cdeb6ce8b51b463712e1a793e1b5bf5f5dadc63203b",
+  "photo-06-menu-board.jpg": "10123bb87a6184675c10571616a24a56eafe4e0968ca90c7bfeebbd6faf2d4be",
+  "photo-07-packaging-fridge.jpg": "1609b6469a370b9aadfc17817a79ba44b1f7f956b20e47e18359d699885e8f2c",
+  "photo-08-naver-pick.jpg": "c207fa8c2ff30d436e4e28ef154190d0fd63c83a4891ac2751817fcc9adc34e4",
+  "photo-09-menu-gallery.jpg": "a1a2bc376ff04bb2f84cdd9eb0c116597b2d7429da5802d1770ca3fae9ca3938",
+  "photo-10-table-spread.jpg": "2b138d6983628746b63dd47d1047a1df5d8a267d71fca3eddcf5fb9177e9a35d",
+  "photo-11-seolleongtang-close.jpg": "f338d761a7d12910efaf95c6f51bcd5b7447e7b6ed2c8a8bd1e915bc5bb9eb28",
+  "photo-12-meat-lift.jpg": "9ffd7eccc625cd6116251594aa51d690395864da668d0f8a43c2bc59bf1706c0",
+  "photo-13-beef-plate.jpg": "f78ca276981ff1e0d9d7b38fb0e2796d8e4b7cbca5c5c4404edf63edad963fc7",
+  "photo-14-seolleongtang-set.jpg": "872c7a312d8a7d35e255e2574a3da6571db3bf3c7090cf6192da91ebb094a18f",
+  "photo-15-naejangtang-close.jpg": "0bee6fe04250624db282746627bef1c557d3ca0862c5807e5c74236f7b849176",
+  "photo-16-naejangtang-bubbling.jpg": "371ec5e0886cc540b9eddb1be6e805c6af758e135197e317a51c68e43baa24e1",
+  "photo-17-naejangtang-set.jpg": "4bc74767362500c58f7e8faf2a1cc76a4760d812d246128aa18bbf6e554ffd38",
+  "photo-18-kimchi.jpg": "2d1fdf0bdc2fe062d845d7910207071f1abbf2514f243b23e67976c8baaecd07",
+  "photo-19-kkakdugi.jpg": "40eb542f2c28d0ec4b45df5161d3ea1c4a4f94dbbc812bd927fbd66b10760434",
+  "photo-20-selfbar.jpg": "f195fb3ba173f70fbcb1ac0b530ba143711324a1eb00014f52debf33b909f8c2"
+ },
+ "github_commit": null,
+ "office_messages": null
+}
