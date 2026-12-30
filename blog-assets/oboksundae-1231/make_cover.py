@@ -16,9 +16,9 @@ F_DODUM = FONTS + "GowunDodum-Regular.ttf"
 
 W, H = 1672, 941
 
-L1 = "용인중앙시장 전통 순대마을"
+L1 = "용인중앙시장 순대마을"
 L2 = "용인오복순대 2호점"
-L3 = "순대곱창전골 · 들깨 국물"
+L3 = "순대곱창전골"
 
 INK = (46, 34, 26)
 BROWN = (120, 92, 70)
@@ -56,12 +56,12 @@ def main():
     cover = load_base(SRC)
     d = ImageDraw.Draw(cover)
 
-    x0 = 66
-    max_w = 470  # 왼쪽 여백 (일러스트는 오른쪽 절반부터 시작 — 접시 시작 x≈580)
+    x0 = 44
+    max_w = 520  # 왼쪽 여백 (일러스트는 오른쪽 절반부터 시작 — 접시 시작 x≈580)
 
-    s1 = fit_font(d, L1, 52, F_BOLD, max_w, tracking=1)
+    s1 = fit_font(d, L1, 58, F_BOLD, max_w, tracking=1)
     s2 = fit_font(d, L2, 100, F_BOLD, max_w, tracking=2)
-    s3 = fit_font(d, L3, 48, F_DODUM, max_w, tracking=1)
+    s3 = fit_font(d, L3, 58, F_DODUM, max_w, tracking=1)
 
     f1 = ImageFont.truetype(F_BOLD, s1)
     f2 = ImageFont.truetype(F_BOLD, s2)

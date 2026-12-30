@@ -200,14 +200,15 @@
   }
  ],
  "files": {
-  "cover.png": "18edcb1cba3d4009c28f012913ed14bdbbeb34280c5bf5f05185877713e6052a",
+  "cover.png": "1ddf51598d016b7be71b4433c8bfcebe25c1305a52481f36f2035312fa22ed16",
   "sponsor-banner.png": "baadc408caef6fe5031786fe12c4358510cb509bf46a3682608f70461509711a",
   "post.md": "eed0d472fcccaeb0d57a696c88c7220f2363563528c6c6754bad8bc19e939fa7",
   "article.txt": "eed0d472fcccaeb0d57a696c88c7220f2363563528c6c6754bad8bc19e939fa7",
-  "preview-sheet.jpg": "33034f385d548fadf7019ffe603984c6301e53967ab1d12f712904a00e6447e7",
-  "checklist.md": "1dfd39a3ba0ed1985369d3902041608f4f91d94aa7c5fc759af8a6d195f50dd8",
+  "preview-sheet.jpg": "1ce9da7b6c8d700f819fef295fc6d1fbe4d910d2bf0924a680d64b804ecdd8a3",
+  "checklist.md": "d77432644d9b5ca53cedcbd7ef151908b04acab317f13d62f968ff3da8ee9896",
   "tags.txt": "2ec4dc7f68dee8f3d7b5c432e0699e1289a8d3fa0dbca6a3f4b40485a96fbd1b",
-  "sponsor-banner.html": "43b60117c803673c9e1dfc401a999c694c4aeed66f1fd91328252f2715119413"
+  "sponsor-banner.html": "43b60117c803673c9e1dfc401a999c694c4aeed66f1fd91328252f2715119413",
+  "make_cover.py": "19e58aabe7501230956737b32bd26144c30eed61756a2b4ad403ee7401b74b49"
  },
  "privacy_processing": {
   "photo-01-gate1-night.jpg": "1000340508 — 행인(좌측 일행 3명·전경 통화 행인·뒤돌아간 행인) 블러",
