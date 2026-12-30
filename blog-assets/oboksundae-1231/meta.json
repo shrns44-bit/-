@@ -1,0 +1,230 @@
+{
+ "package": "oboksundae-1231",
+ "title": "김량장동맛집 용인오복순대 2호점 | 처인구국밥·용인밥집·용인국밥·용인족발 후기 (놀라운 토요일 무침족발)",
+ "created": "2026-12-31",
+ "platform": "강남맛집 (xn--939au0g4vj8sq.net)",
+ "campaign_id": "2380533",
+ "campaign_url": "https://xn--939au0g4vj8sq.net/cp/?id=2380533",
+ "campaign_name": "[경기 용인] 용인오복순대2호점",
+ "offer": "무침족발 소 사이즈 체험권 (2인 기준 · 정가 35,000원)",
+ "deadline": "2027-01-04",
+ "result_date": "2027-01-05",
+ "visit": "2026-12-29(화) 19:00 (예약 확정 · 방문 완료)",
+ "category": "맛집·카페",
+ "visibility": "전체공개 · 검색허용 · 6개월 유지",
+ "cover": "cover.png",
+ "cover_size": [
+  1672,
+  941
+ ],
+ "sponsor_banner": {
+  "file": "sponsor-banner.png",
+  "html": "sponsor-banner.html",
+  "size_px": [
+   86,
+   35
+  ],
+  "url": "https://xn--939au0g4vj8sq.net/_sp/wgs.php?ctf=NTA4NzA0fDIzODA1MzN8YWRtXzI2OTEyN3w5MTk5MnwyMDI3MDEwNA==",
+  "ctf_decoded": "508704|2380533|adm_269127|91992|20270104",
+  "position": "본문 최상단(첫 줄) — 대표 이미지 cover.png 위",
+  "source": "캠페인 페이지 '스폰서배너 → 복사' (bann_imgt)"
+ },
+ "stats": {
+  "body_chars_with_space": 2143,
+  "body_chars_no_space": 1722,
+  "bold": 58,
+  "blue": 4,
+  "quote": 3,
+  "naver_stickers": 6,
+  "tags": 28,
+  "photos": 20,
+  "videos": 1,
+  "total_media": 21
+ },
+ "keywords": {
+  "required": [
+   "김량장동맛집",
+   "처인구국밥",
+   "용인밥집",
+   "용인국밥",
+   "용인족발"
+  ],
+  "required_title_count": {
+   "김량장동맛집": 1,
+   "처인구국밥": 1,
+   "용인밥집": 1,
+   "용인국밥": 1,
+   "용인족발": 1
+  },
+  "required_body_count": {
+   "김량장동맛집": 3,
+   "처인구국밥": 3,
+   "용인밥집": 3,
+   "용인국밥": 3,
+   "용인족발": 4
+  },
+  "autonomous": "용인중앙시장맛집",
+  "autonomous_body_count": 4
+ },
+ "tags": [
+  "#김량장동맛집",
+  "#처인구국밥",
+  "#용인밥집",
+  "#용인국밥",
+  "#용인족발",
+  "#용인중앙시장맛집",
+  "#용인오복순대2호점",
+  "#용인오복순대",
+  "#용인중앙시장",
+  "#용인중앙시장순대",
+  "#용인중앙시장족발",
+  "#용인순대곱창전골",
+  "#순대곱창전골",
+  "#용인전골",
+  "#처인구맛집",
+  "#김량장동",
+  "#용인시장",
+  "#용인중앙시장역",
+  "#용인순대",
+  "#용인족발맛집",
+  "#놀라운토요일",
+  "#무침족발",
+  "#생생정보",
+  "#용인데이트",
+  "#용인가성비맛집",
+  "#용인혼밥",
+  "#강남맛집체험단",
+  "#체험단"
+ ],
+ "place": {
+  "name": "용인오복순대2호점",
+  "address": "경기 용인시 처인구 용문로 190 1층 (김량장동 133-188)",
+  "phone": "031-321-6337",
+  "naver_map_short": "https://naver.me/Fyeudoqv",
+  "naver_place_id": "1201049787",
+  "hours": "AM 09:00 ~ PM 21:40 (매장 화이트보드 기준)"
+ },
+ "order": {
+  "순대곱창전골(소)": 30000,
+  "공기밥 2개": 2000,
+  "제로콜라 1개": 2000,
+  "total": 34000
+ },
+ "images": [
+  {
+   "file": "images/photo-01-gate1-night.jpg",
+   "sha256": "c5cbac7195bea2d7b8627c40313d045b9665e378917a4691be661e9f2f02956b"
+  },
+  {
+   "file": "images/photo-02-storefront-sign.jpg",
+   "sha256": "aa059d0712472067d6be846ba550f72a5ebfcefbe535a5b6f81585b9414beb38"
+  },
+  {
+   "file": "images/photo-03-storefront-wide.jpg",
+   "sha256": "b8def94becda79f4a836e6bab4880c92146a4af57da8352f189a97877eac096f"
+  },
+  {
+   "file": "images/photo-04-obok1-exterior.jpg",
+   "sha256": "d4ea6886426ada4b77e1d2d6f57f2170404110b24a5c46014debd44da1f68897"
+  },
+  {
+   "file": "images/photo-05-tvn-sign.jpg",
+   "sha256": "d5a41532f6e2e6ed5e9c9e20ae059c49b0a70eba4be5a0540ae771dd71e5c9c8"
+  },
+  {
+   "file": "images/photo-06-tour-frame-sign.jpg",
+   "sha256": "a21247e349b9e35ca9a7a9359445e2d17ae200f528df871feec0e80b562c45b0"
+  },
+  {
+   "file": "images/photo-07-broadcast-frames.jpg",
+   "sha256": "a9cd1193296c386c507f2fdb1dc03473b0c3e56894e2e3fdaeae032469b30c9a"
+  },
+  {
+   "file": "images/photo-08-menu-board.jpg",
+   "sha256": "4d783f798fe36b63cf767bbd7f322493abfda0b8f08c904a10e9d3533652d9ea"
+  },
+  {
+   "file": "images/photo-09-hours-board.jpg",
+   "sha256": "9b7a4c9f0f23c8896877bc2661e71dcac09c15e3fb0c2c09d38bdef359ae18e6"
+  },
+  {
+   "file": "images/photo-10-interior.jpg",
+   "sha256": "dfd78c0cc0a7ed6ee356ed3967a9c436708d932e9ac4d8ce9231132885629659"
+  },
+  {
+   "file": "images/photo-11-table-grinders.jpg",
+   "sha256": "38af0d79282510b6ae16a6bcc3c564c9996139c75ca75a0c5d82f3570fe6fa0a"
+  },
+  {
+   "file": "images/photo-12-table-seasonings.jpg",
+   "sha256": "4802a6ead21bd4e1bf85b9cfa43bb610532521a4843b93217615008760bd2631"
+  },
+  {
+   "file": "images/photo-13-kiosk-order.jpg",
+   "sha256": "98708dc94d2981428e9b791ee142ee1f1f31d08308ec54b8cc0bc8483834e75d"
+  },
+  {
+   "file": "images/photo-14-pot-ladle.jpg",
+   "sha256": "b171ccfe245407c32d82bb3ad20d7288363c807f0ec8446de52691ecda1e7f9b"
+  },
+  {
+   "file": "images/photo-15-pot-close.jpg",
+   "sha256": "b32fcd5108ef84663e5378859509c3bb623d46588cc030e59a552d5bdee734fd"
+  },
+  {
+   "file": "images/photo-16-table-spread.jpg",
+   "sha256": "51a619b448010b490441385616ecb96d251def9efb0cc12a6e630e16ed13de11"
+  },
+  {
+   "file": "images/photo-17-banchan.jpg",
+   "sha256": "4546bb66d7ec599d6a5628b331e7f8a53dd587df2989a85cd198de9d24948883"
+  },
+  {
+   "file": "images/photo-18-gopchang-chopsticks.jpg",
+   "sha256": "b258bebc9e22e60515630ef03aeb19752a3e1649f97c4d1091068f0c8ad52ba2"
+  },
+  {
+   "file": "images/photo-19-sundae-closeup.jpg",
+   "sha256": "47da647c8707de77279fcd6b508dbbd14f7da85e01a9caec9baeed465e5115fb"
+  },
+  {
+   "file": "images/photo-20-empty-pot.jpg",
+   "sha256": "9fcb8ae26eb3c12098ca465b155328aede02f93705a398baa3e628b9ac5f44b2"
+  }
+ ],
+ "videos": [
+  {
+   "file": "assets/v01-sundae-gopchang-jeongol.mp4",
+   "sha256": "f9a3e3f48028e7f1066fb2789ae0c7d34e7dcba0de09f797b8cf690b30b86714",
+   "spec": "720x1280 세로 · 무음 H.264 · 6.0초"
+  }
+ ],
+ "files": {
+  "cover.png": "18edcb1cba3d4009c28f012913ed14bdbbeb34280c5bf5f05185877713e6052a",
+  "sponsor-banner.png": "baadc408caef6fe5031786fe12c4358510cb509bf46a3682608f70461509711a",
+  "post.md": "eed0d472fcccaeb0d57a696c88c7220f2363563528c6c6754bad8bc19e939fa7",
+  "article.txt": "eed0d472fcccaeb0d57a696c88c7220f2363563528c6c6754bad8bc19e939fa7",
+  "preview-sheet.jpg": "33034f385d548fadf7019ffe603984c6301e53967ab1d12f712904a00e6447e7",
+  "checklist.md": "1dfd39a3ba0ed1985369d3902041608f4f91d94aa7c5fc759af8a6d195f50dd8",
+  "tags.txt": "2ec4dc7f68dee8f3d7b5c432e0699e1289a8d3fa0dbca6a3f4b40485a96fbd1b",
+  "sponsor-banner.html": "43b60117c803673c9e1dfc401a999c694c4aeed66f1fd91328252f2715119413"
+ },
+ "privacy_processing": {
+  "photo-01-gate1-night.jpg": "1000340508 — 행인(좌측 일행 3명·전경 통화 행인·뒤돌아간 행인) 블러",
+  "photo-02-storefront-sign.jpg": "1000340509 — 조리 중이신 분 얼굴 블러 · 간판 H.P 010 휴대폰 번호 블러(2곳)",
+  "photo-03-storefront-wide.jpg": "1000340510 — 조리 중이신 분 얼굴·좌측 배경 행인 블러 · 휴대폰 번호 4곳 블러",
+  "photo-04-obok1-exterior.jpg": "1000340511 — 우측 이웃 가게 휴대폰 번호 크롭",
+  "photo-08-menu-board.jpg": "1000340512 — 상단 영업신고증(QR·대표자 성명·주소) 모자이크",
+  "photo-09-hours-board.jpg": "1000340534 — 제로페이·카카오페이 QR 스티커 모자이크",
+  "photo-13-kiosk-order.jpg": "1000340540 — 화면 반사 제외 흰 주문내역 영역만 크롭"
+ },
+ "excluded": {
+  "1000340545": "인쇄 영수증 — 카드번호·승인번호·가맹번호·대표자명 → 완전 제외",
+  "1000340540_original": "키오스크 원본(화면 반사) → 크롭 처리본만 사용",
+  "1000340507": "GATE 1 세로샷(0508과 중복)",
+  "1000340544": "외관 — QR·전화번호 다수",
+  "1000340546": "순대마을 간판 — 행인",
+  "1000340543": "매장 선반 (미사용)",
+  "1000340523/524/525/527/528/533": "음식 중복 컷 미선택"
+ }
+}
