@@ -120,7 +120,7 @@
   "images/card4_invite_guide.png": "7242ee7c49e91a6752ac673f43439ab9fa79afe2dce5ff6c2f69ed20b534af4a"
  },
  "github_path": "blog-assets/pickle-newyear-1231/",
- "github_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6",
+ "github_commit": "af5bea95c4837eddb833357ad57eefd7660224b4",
  "office_messages": [
   1673,
   1674,
@@ -140,5 +140,6 @@
  ],
  "office_message_count": 9,
  "office_ua": "office-mailbox-sync/1.0",
- "office_followup": "1681: 원고 최종본 갱신 공지(커밋 af5bea9 기준, 5문장 추가 안내)"
+ "office_followup": "1681: 원고 최종본 갱신 공지(커밋 af5bea9 기준, 5문장 추가 안내)",
+ "github_commit_note": "af5bea9 = 원고 최종본(본문 2,178자) 커밋 · 오피스 최종본 공지(1681)와 raw 링크 기준. 이후 메타(오피스 ID·통계)만 갱신 커밋 추가."
 }
