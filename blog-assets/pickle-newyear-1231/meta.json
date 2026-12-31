@@ -120,7 +120,8 @@
   "images/card4_invite_guide.png": "7242ee7c49e91a6752ac673f43439ab9fa79afe2dce5ff6c2f69ed20b534af4a"
  },
  "github_path": "blog-assets/pickle-newyear-1231/",
- "github_commit": "",
+ "github_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6",
  "office_messages": [],
- "notes": "본문 2,237자(공백 포함). 스티커 5곳 서로 다른 표정. 하단 고정 박스는 12-30 확립 문구 그대로."
+ "notes": "본문 2,237자(공백 포함). 스티커 5곳 서로 다른 표정. 하단 고정 박스는 12-30 확립 문구 그대로.",
+ "github_first_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6"
 }
