@@ -27,8 +27,8 @@
  },
  "cover_base": "assets/illust-base-raw.png (12-29 피클 후기 표지와 동일 베이스 · 글자 없음 · 본문 사용 금지)",
  "stats": {
-  "body_chars_with_space": 2237,
-  "body_chars_no_space": 1672,
+  "body_chars_with_space": 2178,
+  "body_chars_no_space": 1629,
   "bold": 32,
   "blue": 4,
   "quote": 3,
@@ -109,8 +109,8 @@
  "privacy_processing": "카드 4장 모두 Pillow로 새로 그린 예시 카드 — 실명·예약번호·바우처 코드·카드번호·집주소·회사명·이메일·전화번호·업체명 0건. 수치·문구는 실제 경험(QR 24장·바우처 25건·총 49개·할 일 16/16, 월 신청 1,300건·확정 72만 원대)만 반영.",
  "files": {
   "cover.png": "42cbbcc6c5695aba07d54b151754b863fdab4bed68a972bc7aa8c3282bd262ce",
-  "post.md": "6e16f7247167025b718dc4fc882a502b6cf95891e8360af49011ac05df544ad4",
-  "article.txt": "6e16f7247167025b718dc4fc882a502b6cf95891e8360af49011ac05df544ad4",
+  "post.md": "73af11c20bfe43d04b90439fdc26e1167a46a9cd1308015ed2faa57c5080a894",
+  "article.txt": "73af11c20bfe43d04b90439fdc26e1167a46a9cd1308015ed2faa57c5080a894",
   "preview-sheet.jpg": "d2ecbf4d8c09514453b75f57a6b97db5b7e225d60188beb876972d043eb4fa06",
   "tags.txt": "4c0f80e8c54b394bacf0916a19bb1f52aca8d43cfeac755b236ada5f0b9654ab",
   "checklist.md": "f2cbd3a14e5adf2f019303c51935bd2f7620128e961c2a1ad043afe74f5569b0",
@@ -131,7 +131,7 @@
   1679,
   1680
  ],
- "notes": "본문 2,237자(공백 포함). 스티커 5곳 서로 다른 표정. 하단 고정 박스는 12-30 확립 문구 그대로.",
+ "notes": "본문 2,178자(공백 포함, 독자 노출 본문 기준 · 스티커/고정박스 안내 줄 제외 · 원문 파일 전체 기준 약 2,470자). 스티커 5곳 서로 다른 표정. 하단 고정 박스는 12-30 확립 문구 그대로.",
  "github_first_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6",
  "office_messages_range": [
   1673,
