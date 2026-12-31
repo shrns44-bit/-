@@ -121,7 +121,22 @@
  },
  "github_path": "blog-assets/pickle-newyear-1231/",
  "github_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6",
- "office_messages": [],
+ "office_messages": [
+  1673,
+  1674,
+  1675,
+  1676,
+  1677,
+  1678,
+  1679,
+  1680
+ ],
  "notes": "본문 2,237자(공백 포함). 스티커 5곳 서로 다른 표정. 하단 고정 박스는 12-30 확립 문구 그대로.",
- "github_first_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6"
+ "github_first_commit": "fe4f7b5c57e8f872c229cc8b749565ce231eb7d6",
+ "office_messages_range": [
+  1673,
+  1680
+ ],
+ "office_message_count": 8,
+ "office_ua": "office-mailbox-sync/1.0"
 }
