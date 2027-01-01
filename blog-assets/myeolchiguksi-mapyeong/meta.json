@@ -1,0 +1,162 @@
+{
+  "campaign": {
+    "platform": "디너의여왕",
+    "id": "1714379",
+    "name": "[경기 용인] 멸치국시와돈까스 마평점 16차",
+    "benefit": "2만 원 식사권(2인 기준 1팀, 추가금 본인 부담)",
+    "review_period": "2026-12-31 ~ 2027-01-14",
+    "visit": "2026-12-31 18:03",
+    "store": "오남매 멸치국시와돈까스 마평점",
+    "address": "경기 용인시 처인구 중부대로 1600 1층 (마평동 492-6)",
+    "phone": "0507-1331-5562",
+    "map": "https://naver.me/Fjm5ST3i",
+    "place_id": "2089464074"
+  },
+  "order": {
+    "items": [
+      "코다리비빔국시곱빼기 10,000원",
+      "돈까스 12,000원"
+    ],
+    "total": 22000,
+    "self_paid": 2000
+  },
+  "title": "용인 국수 맛집 멸치국시와돈까스 마평점 | 코다리비빔국시·수제 돈까스 후기 (임산부 멸치국수 무료)",
+  "stats": {
+    "body_chars_with_space": 3358,
+    "body_chars_no_space": 2566,
+    "bold": 59,
+    "quote_lines": 3,
+    "stickers": 3,
+    "photos": 22,
+    "videos": 3,
+    "tags": 30,
+    "emojis_distinct": 35
+  },
+  "banner": {
+    "url": "https://dinnerqueen.net/reviews/image/1714379_footer.jpg",
+    "size": "300x94",
+    "position": "본문 최상단(이미지 URL 삽입 · 다운로드 업로드 금지)"
+  },
+  "sources": {
+    "received_14": "memory/clones/5541cd70-mujeolim4/pickle/2026-12-31-1844/received/",
+    "attachments_23": "attachments/2027-01-01/1000340747~1000340775",
+    "total_photos": 37,
+    "total_videos": 3
+  },
+  "privacy": {
+    "excluded": [
+      "1000340759 주문표 주문번호 크롭 제거"
+    ],
+    "faces": 0,
+    "phone_numbers_in_body": [
+      "0507-1331-5562 (매장 대표)"
+    ],
+    "qr": 0
+  },
+  "files": {
+    "cover.png": {
+      "sha256": "619c5cb66999819c77ed19fa652b6fafbd3fef106512a2407454665a46c5d239",
+      "bytes": 2349031
+    },
+    "images/photo-01-exterior-front.jpg": {
+      "sha256": "335b1c19d5040bae010f8a7fa465967b79d1df1791470448e01372ac3755e583",
+      "bytes": 220432
+    },
+    "images/photo-02-exterior-angle.jpg": {
+      "sha256": "3e2f7a06667fb84749421ef1f9cf2f4d582d64fc1fdf797093b89fa632e9e83c",
+      "bytes": 196404
+    },
+    "images/photo-03-entrance-break.jpg": {
+      "sha256": "ee57c09cb24b01ee48e3ec8e324d69a6e6808ab18958b61b99fb859ce2151d4e",
+      "bytes": 252252
+    },
+    "images/photo-04-arch-interior.jpg": {
+      "sha256": "d737b353dd319417f607c06fc77dce085f1173353f50160fb2438d2db91ebae7",
+      "bytes": 215996
+    },
+    "images/photo-05-hall-wide.jpg": {
+      "sha256": "670cbc32e9dfbe755a3e61878f549b6dd4cdf9ebef544ca9c6286cf1ea25e519",
+      "bytes": 234683
+    },
+    "images/photo-06-sanrio-shelf.jpg": {
+      "sha256": "19204352f046715ac4017ee3a7c8dd3c57ecb6f9333f52281fd190174bc5612d",
+      "bytes": 225392
+    },
+    "images/photo-07-kiosk-menu.jpg": {
+      "sha256": "26988b1bc0ab1cc62818cb0e93b3d200485ea21359f1b6478bc6390f40af7d79",
+      "bytes": 190532
+    },
+    "images/photo-08-pregnant-free.jpg": {
+      "sha256": "d0e1c3379ecb2d4de3a9ce488a9511e6b67ab56254aeb801be974957b8ef10e4",
+      "bytes": 312366
+    },
+    "images/photo-09-season-review-event.jpg": {
+      "sha256": "bd226c202fa3f1c29ea3be0b65f92a6495c1c9ea42ae15fdbf2f1d0e48aeefe0",
+      "bytes": 156161
+    },
+    "images/photo-10-selfbar.jpg": {
+      "sha256": "c8d0451d2e1b653aa5182aff333f8306edcda811641d1fa12ba0f3dfa9932f2c",
+      "bytes": 208022
+    },
+    "images/photo-11-selfbar-tools.jpg": {
+      "sha256": "a2ea911ed33c93c6b0dcd43085d7c8d6c8fafd4b4c98446dfc1c13d87e89bbd7",
+      "bytes": 267947
+    },
+    "images/photo-12-origin-notice.jpg": {
+      "sha256": "81503c86db70bcc9c4bc1e20d6e93b277f8ab5f233369999fd03da1f4ebd8f11",
+      "bytes": 189408
+    },
+    "images/photo-13-kiosk-cart.jpg": {
+      "sha256": "ecd3ce7eb6bd2fe63698c29cafed42e812a301b6602fe5590f6dbb9edfa97179",
+      "bytes": 196858
+    },
+    "images/photo-14-order-ticket.jpg": {
+      "sha256": "2a66e4b19ccfb96819edf65e145947980ce0e8bbc1c074fec41aa8ca2330ea77",
+      "bytes": 139538
+    },
+    "images/photo-15-basic-side.jpg": {
+      "sha256": "9d31709b32249afed34326eca7a41a812a087402e96fb478af0bcf1d876e3d94",
+      "bytes": 372626
+    },
+    "images/photo-16-cutlet-set.jpg": {
+      "sha256": "69ebded2c17f001bca6801eeca9750966e2357193e8167751dd05a39f6545daa",
+      "bytes": 316742
+    },
+    "images/photo-17-cutlet-cut.jpg": {
+      "sha256": "602b16b4452a24863544a917033a73b895957343f92b6d0bc529f244acdb5f91",
+      "bytes": 284615
+    },
+    "images/photo-18-cutlet-vertical.jpg": {
+      "sha256": "152c50d4043728883c68c42b1306e9873d61db1a0309b6db90f7f4249816392e",
+      "bytes": 351981
+    },
+    "images/photo-19-bibim-guksi.jpg": {
+      "sha256": "8c18f7a7b8cb5dc7d0a5642928daa02d7781854b159210346bbee6c1127ad451",
+      "bytes": 216046
+    },
+    "images/photo-20-bibim-close.jpg": {
+      "sha256": "8bc7c3ea240921e548f77ae06e659caf27e8fd042bbffbd4f68c714b6e24d8ae",
+      "bytes": 307031
+    },
+    "images/photo-21-noodle-lift.jpg": {
+      "sha256": "52ec13055c9cdf9804b00deac0f85578f94ebbfa513a40b1ecb4979dd7257f62",
+      "bytes": 239380
+    },
+    "images/photo-22-table-two.jpg": {
+      "sha256": "b35df442b55469f1c7aa319b31aa41bccfbf04ef2a78a2676db25e80376b36ff",
+      "bytes": 344601
+    },
+    "assets/v02-cutlet-dip.mp4": {
+      "sha256": "f529b881b07a6374143c2f17c123c52152f8a414a71b2de541a4faebda2d27de",
+      "bytes": 754559
+    },
+    "assets/v01-noodle-lift.mp4": {
+      "sha256": "46b6ba96f16de17b467e960dfb6c1d64747b07a5bfd3f23083c3830410e80a50",
+      "bytes": 1511027
+    },
+    "assets/v03-table-pan.mp4": {
+      "sha256": "596814d58983455f6e125c2fe8cafca7d1a94b1225d0a688dde2e0c90dbad6dd",
+      "bytes": 2304689
+    }
+  }
+}
